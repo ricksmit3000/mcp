@@ -1,0 +1,12 @@
+services:
+  wiremock:
+    image: wiremock/wiremock:3.13.1
+    container_name: wiremock
+    ports:
+      - '8800:8080'
+    volumes:
+      - ./test/wiremock/mappings:/home/wiremock/mappings
+      - ./test/wiremock/__files:/home/wiremock/__files
+      - ./test/wiremock/extensions:/var/wiremock/extensions
+    environment:
+      - WIREMOCK_OPTIONS=-https-port 8800 --verbose --global-response-templating --extensions io.github.nilwurtz.GraphqlBodyMatcher

@@ -1,0 +1,506 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`Chargetrip MCP -> vehicles should return a list of 5 vehicles: vehicle_list 1`] = `
+{
+  "content": [
+    {
+      "text": "Here is the response of the API for the list:",
+      "type": "text",
+    },
+    {
+      "text": "- **Abarth 500e Convertible** (with vehicle ID: 646ca73f3f6beb1fcbdbdf70) has the following details:
+	- **Make**: Abarth
+	- **Model**: 500e
+	- **Version**: Convertible
+	- **Drivetrain Type**: Battery Electric Vehicle (BEV)
+	- **Connectors**:
+		- IEC 62196 Type 2 "Mennekes" (IEC_62196_T2) of 11 kWh
+		- Combo Type 2 based, DC CCS2 (IEC_62196_T2_COMBO) of 67 kWh
+	- **Battery**:
+		- **Full Capacity**: 42.2 kWh
+		- **Usable Capacity**: 37.8 kWh
+		- **Type**: lithium ion
+	- **Body**:
+		- **Seats**: 4
+	- **Availability Status**: available
+	- **Range**:
+		- **Chargetrip Range**:
+			- **Worst**: 173 kilometer
+			- **Best**: 193 kilometer
+	- **Region**: Europe, Oceania, Asia
+	- **Purpose**: passenger
+	- **Type**: car
+	- **Media**:
+		- **Image URL**: https://cars.chargetrip.io/646cad69aaf5a9205eafdd1a.png
+		- **Thumbnail URL**: https://cars.chargetrip.io/646cad69aaf5a9205eafdd1a-e09bde673cfb63561b9f0e35a2be489f30839a3e.png
+- **Abarth 500e Hatchback** (with vehicle ID: 646ca7235452611fc99432b0) has the following details:
+	- **Make**: Abarth
+	- **Model**: 500e
+	- **Version**: Hatchback
+	- **Drivetrain Type**: Battery Electric Vehicle (BEV)
+	- **Connectors**:
+		- IEC 62196 Type 2 "Mennekes" (IEC_62196_T2) of 11 kWh
+		- Combo Type 2 based, DC CCS2 (IEC_62196_T2_COMBO) of 67 kWh
+	- **Battery**:
+		- **Full Capacity**: 42.2 kWh
+		- **Usable Capacity**: 37.8 kWh
+		- **Type**: lithium ion
+	- **Body**:
+		- **Seats**: 4
+	- **Availability Status**: available
+	- **Range**:
+		- **Chargetrip Range**:
+			- **Worst**: 199 kilometer
+			- **Best**: 224 kilometer
+	- **Region**: Europe, Oceania, Asia
+	- **Purpose**: passenger
+	- **Type**: car
+	- **Media**:
+		- **Image URL**: https://cars.chargetrip.io/646cad57090bbf205ced291b.png
+		- **Thumbnail URL**: https://cars.chargetrip.io/646cad57090bbf205ced291b-188880bbb3365522700ed0b30bcabd14e9aa825b.png
+- **Abarth 500e Scorpionissima** (with vehicle ID: 638157687592b0f2c57fc08f) has the following details:
+	- **Make**: Abarth
+	- **Model**: 500e
+	- **Version**: Scorpionissima
+	- **Drivetrain Type**: Battery Electric Vehicle (BEV)
+	- **Connectors**:
+		- IEC 62196 Type 2 "Mennekes" (IEC_62196_T2) of 11 kWh
+		- Combo Type 2 based, DC CCS2 (IEC_62196_T2_COMBO) of 67 kWh
+	- **Battery**:
+		- **Full Capacity**: 42.2 kWh
+		- **Usable Capacity**: 37.8 kWh
+		- **Type**: lithium ion
+	- **Body**:
+		- **Seats**: 4
+	- **Availability Status**: no longer available
+	- **Range**:
+		- **Chargetrip Range**:
+			- **Worst**: 181 kilometer
+			- **Best**: 203 kilometer
+	- **Region**: Europe, Oceania, Asia
+	- **Purpose**: passenger
+	- **Type**: car
+	- **Media**:
+		- **Image URL**: https://cars.chargetrip.io/6385be4b150257d93e72d848.png
+		- **Thumbnail URL**: https://cars.chargetrip.io/6385be4b150257d93e72d848-f0e2178714a873acb2f18d8301694359e3b53ab1.png
+- **Abarth 600e Scorpionissima** (with vehicle ID: 6731c0d440e03449fc079914) has the following details:
+	- **Make**: Abarth
+	- **Model**: 600e
+	- **Version**: Scorpionissima
+	- **Drivetrain Type**: Battery Electric Vehicle (BEV)
+	- **Connectors**:
+		- IEC 62196 Type 2 "Mennekes" (IEC_62196_T2) of 11 kWh
+		- Combo Type 2 based, DC CCS2 (IEC_62196_T2_COMBO) of 79 kWh
+	- **Battery**:
+		- **Full Capacity**: 54 kWh
+		- **Usable Capacity**: 50.8 kWh
+		- **Type**: lithium ion
+	- **Body**:
+		- **Seats**: 5
+	- **Availability Status**: available
+	- **Range**:
+		- **Chargetrip Range**:
+			- **Worst**: 232 kilometer
+			- **Best**: 261 kilometer
+	- **Region**: Europe
+	- **Purpose**: passenger
+	- **Type**: car
+	- **Media**:
+		- **Image URL**: https://cars.chargetrip.io/673317fd1fe8b017cf6a8663.png
+		- **Thumbnail URL**: https://cars.chargetrip.io/673317fd1fe8b017cf6a8663-894d84db13cea8481c7c00021a4eebd781b7eff2.png
+- **Abarth 600e Turismo** (with vehicle ID: 6731c0d20e68fb49fcfcfc43) has the following details:
+	- **Make**: Abarth
+	- **Model**: 600e
+	- **Version**: Turismo
+	- **Drivetrain Type**: Battery Electric Vehicle (BEV)
+	- **Connectors**:
+		- IEC 62196 Type 2 "Mennekes" (IEC_62196_T2) of 11 kWh
+		- Combo Type 2 based, DC CCS2 (IEC_62196_T2_COMBO) of 79 kWh
+	- **Battery**:
+		- **Full Capacity**: 54 kWh
+		- **Usable Capacity**: 50.8 kWh
+		- **Type**: lithium ion
+	- **Body**:
+		- **Seats**: 5
+	- **Availability Status**: available
+	- **Range**:
+		- **Chargetrip Range**:
+			- **Worst**: 232 kilometer
+			- **Best**: 261 kilometer
+	- **Region**: Europe
+	- **Purpose**: passenger
+	- **Type**: car
+	- **Media**:
+		- **Image URL**: https://cars.chargetrip.io/67331802c3c63317cfc3de13.png
+		- **Thumbnail URL**: https://cars.chargetrip.io/67331802c3c63317cfc3de13-0cbbc812360c4a390c56daaf1c60fb5e28f300b3.png
+- **Acura ZDX A-Spec AWD** (with vehicle ID: 6707980511eb0435fbf01724) has the following details:
+	- **Make**: Acura
+	- **Model**: ZDX
+	- **Version**: A-Spec AWD
+	- **Drivetrain Type**: Battery Electric Vehicle (BEV)
+	- **Connectors**:
+		- IEC 62196 Type 2 "Mennekes" (IEC_62196_T2) of 11 kWh
+		- Combo Type 2 based, DC CCS2 (IEC_62196_T2_COMBO) of 190 kWh
+	- **Battery**:
+		- **Full Capacity**: 102 kWh
+		- **Usable Capacity**: 98 kWh
+		- **Type**: Not specified
+	- **Body**:
+		- **Seats**: 5
+	- **Availability Status**: available
+	- **Range**:
+		- **Chargetrip Range**:
+			- **Worst**: 387 kilometer
+			- **Best**: 432 kilometer
+	- **Region**: North America, Asia
+	- **Purpose**: passenger
+	- **Type**: car
+	- **Media**:
+		- **Image URL**: https://cars.chargetrip.io/6707b8f54a41b9560469f7e5.png
+		- **Thumbnail URL**: https://cars.chargetrip.io/6707b8f54a41b9560469f7e5-9945e59f6698b1ed13477fc817bdbefe8270a041.png
+- **Acura ZDX A-Spec RWD** (with vehicle ID: 670797fe2131fb35fb683c82) has the following details:
+	- **Make**: Acura
+	- **Model**: ZDX
+	- **Version**: A-Spec RWD
+	- **Drivetrain Type**: Battery Electric Vehicle (BEV)
+	- **Connectors**:
+		- IEC 62196 Type 2 "Mennekes" (IEC_62196_T2) of 11 kWh
+		- Combo Type 2 based, DC CCS2 (IEC_62196_T2_COMBO) of 190 kWh
+	- **Battery**:
+		- **Full Capacity**: 102 kWh
+		- **Usable Capacity**: 98 kWh
+		- **Type**: Not specified
+	- **Body**:
+		- **Seats**: 5
+	- **Availability Status**: available
+	- **Range**:
+		- **Chargetrip Range**:
+			- **Worst**: 384 kilometer
+			- **Best**: 428 kilometer
+	- **Region**: North America, Asia
+	- **Purpose**: passenger
+	- **Type**: car
+	- **Media**:
+		- **Image URL**: https://cars.chargetrip.io/6707b8ec2a272d560458c0c6.png
+		- **Thumbnail URL**: https://cars.chargetrip.io/6707b8ec2a272d560458c0c6-54e040d64df7582111c0a27ac6b43c7696dd3f8e.png
+- **Acura ZDX Type S** (with vehicle ID: 6707980ecf084e35fb8236f0) has the following details:
+	- **Make**: Acura
+	- **Model**: ZDX
+	- **Version**: Type S
+	- **Drivetrain Type**: Battery Electric Vehicle (BEV)
+	- **Connectors**:
+		- IEC 62196 Type 2 "Mennekes" (IEC_62196_T2) of 11 kWh
+		- Combo Type 2 based, DC CCS2 (IEC_62196_T2_COMBO) of 190 kWh
+	- **Battery**:
+		- **Full Capacity**: 102 kWh
+		- **Usable Capacity**: 98 kWh
+		- **Type**: Not specified
+	- **Body**:
+		- **Seats**: 5
+	- **Availability Status**: available
+	- **Range**:
+		- **Chargetrip Range**:
+			- **Worst**: 339 kilometer
+			- **Best**: 376 kilometer
+	- **Region**: North America, Asia
+	- **Purpose**: passenger
+	- **Type**: car
+	- **Media**:
+		- **Image URL**: https://cars.chargetrip.io/6707b8fbe40ff9560ed5a123.png
+		- **Thumbnail URL**: https://cars.chargetrip.io/6707b8fbe40ff9560ed5a123-4065c16ae18acaa32ec6704b10b63ccac052de14.png
+- **Aiways U5 63 kWh (2020 - 2022)** (with vehicle ID: 5f043da2bc262f1627fc0333) has the following details:
+	- **Make**: Aiways
+	- **Model**: U5
+	- **Version**: 63 kWh (2020 - 2022)
+	- **Drivetrain Type**: Battery Electric Vehicle (BEV)
+	- **Connectors**:
+		- IEC 62196 Type 2 "Mennekes" (IEC_62196_T2) of 6.6 kWh
+		- Combo Type 2 based, DC CCS2 (IEC_62196_T2_COMBO) of 78 kWh
+	- **Battery**:
+		- **Full Capacity**: 63 kWh
+		- **Usable Capacity**: 60 kWh
+		- **Type**: lithium ion
+	- **Body**:
+		- **Seats**: 5
+	- **Availability Status**: no longer available
+	- **Range**:
+		- **Chargetrip Range**:
+			- **Worst**: 280 kilometer
+			- **Best**: 314 kilometer
+	- **Region**: Asia, Europe
+	- **Purpose**: passenger
+	- **Type**: car
+	- **Media**:
+		- **Image URL**: https://cars.chargetrip.io/642d1f78b401be28fae31ff4.png
+		- **Thumbnail URL**: https://cars.chargetrip.io/642d1f78b401be28fae31ff4-b23533754d1063ca7c975f9edaf6b3265f2e4b33.png
+- **Aiways U5 63 kWh (2022 - present)** (with vehicle ID: 6261f0371b50697eb77bf4cd) has the following details:
+	- **Make**: Aiways
+	- **Model**: U5
+	- **Version**: 63 kWh (2022 - present)
+	- **Drivetrain Type**: Battery Electric Vehicle (BEV)
+	- **Connectors**:
+		- IEC 62196 Type 2 "Mennekes" (IEC_62196_T2) of 11 kWh
+		- Combo Type 2 based, DC CCS2 (IEC_62196_T2_COMBO) of 78 kWh
+	- **Battery**:
+		- **Full Capacity**: 63 kWh
+		- **Usable Capacity**: 60 kWh
+		- **Type**: lithium ion
+	- **Body**:
+		- **Seats**: 5
+	- **Availability Status**: available
+	- **Range**:
+		- **Chargetrip Range**:
+			- **Worst**: 280 kilometer
+			- **Best**: 314 kilometer
+	- **Region**: Europe, Asia
+	- **Purpose**: passenger
+	- **Type**: car
+	- **Media**:
+		- **Image URL**: https://cars.chargetrip.io/627492cbbf2e2c73dbc9bf72.png
+		- **Thumbnail URL**: https://cars.chargetrip.io/627492cbbf2e2c73dbc9bf72-052a1ecdf9acd75a9644a3737630bb9196c10585.png",
+      "type": "text",
+    },
+    {
+      "text": "Here is the query that was used to fetch the list:",
+      "type": "text",
+    },
+    {
+      "text": "Query: "query VehicleList(
+  $size: Int
+  $page: Int
+  $search: String
+  $country: CountryCodeAlpha2
+  $filter:VehicleListFilter
+  $distanceUnit: DistanceUnit
+) {
+  list: vehicleList(
+    country: $country
+    search: $search
+    size: $size
+    page: $page
+    filter: $filter
+  ) {
+    id
+    naming {
+      make
+      model
+      chargetrip_version
+    }
+    drivetrain {
+      type
+    }
+    connectors {
+      standard
+      power
+    }
+    adapters {
+      standard
+      power
+    }
+    battery {
+      full_kwh
+      usable_kwh
+      type
+    }
+    body {
+      seats
+    }
+    availability {
+      status
+    }
+    range {
+      chargetrip_range {
+        worst(unit: $distanceUnit)
+        best(unit: $distanceUnit)
+      }
+    }
+    media {
+      image {
+        url
+        thumbnail_url
+      }
+    }
+    routing {
+      fast_charging_support
+    }
+    connect {
+      providers
+    }
+    region
+    purpose
+    type
+  }
+}"
+Variables: "{
+  "size": 5,
+  "distanceUnit": "kilometer"
+}"",
+      "type": "text",
+    },
+  ],
+}
+`;
+
+exports[`Chargetrip MCP -> vehicles should return all details for vehicle with id \`646ca7235452611fc99432b0\`: vehicle_by_id_646ca7235452611fc99432b0 1`] = `
+{
+  "content": [
+    {
+      "text": "Here is the response of the API for the vehicle:",
+      "type": "text",
+    },
+    {
+      "text": "**Abarth 500e Convertible** (vehicle ID: _646ca73f3f6beb1fcbdbdf70_) has the following details:
+- **Make**: Abarth
+- **Model**: 500e
+- **Version**: Convertible
+- **Drivetrain Type**: Battery Electric Vehicle (BEV)
+- **Connectors**:
+	- A IEC 62196 Type 2 "Mennekes" (IEC_62196_T2) of 11 kWh
+	- A Combo Type 2 based, DC CCS2 (IEC_62196_T2_COMBO) of 67 kWh
+- **Battery**:
+	- **Full Capacity**: 42.2 kWh
+	- **Usable Capacity**: 37.8 kWh
+	- **Type**: lithium ion
+- **Body**:
+	- **Seats**: 4
+	- **Width**: 1683 millimeter
+	- **Height**: 1518 millimeter
+	- **Weight**: 
+		- **Nominal** - 1435 kilogram
+- **Availability Status**: available
+- **Performance**:
+	- **Acceleration**: 7 seconds to 100 kilometers per hour
+	- **Top Speed**: 155 kilometers per hour
+- **Range**:
+	- **Provider Range**: 225 kilometer
+	- **Worst Range**:
+		- **Highway**: 160 kilometer
+		- **City**: 225 kilometer
+		- **Combined**: 190 kilometer
+	- **Best Range**:
+		- **Highway**: 205 kilometer
+		- **City**: 340 kilometer
+		- **Combined**: 260 kilometer
+	- **Chargetrip Range**:
+		- **Worst**: 173 kilometer
+		- **Best**: 193 kilometer
+- **Routing**:
+	- **Fast Charging Support**: Yes
+- **Region**: Europe, Oceania, Asia
+- **Purpose**: passenger
+- **Type**: car
+- **Heat Pump**: Not available
+- **Media**:
+	- **Image URL**: https://cars.chargetrip.io/646cad69aaf5a9205eafdd1a.png
+	- **Thumbnail URL**: https://cars.chargetrip.io/646cad69aaf5a9205eafdd1a-e09bde673cfb63561b9f0e35a2be489f30839a3e.png",
+      "type": "text",
+    },
+    {
+      "text": "Here is the query that was used to fetch the vehicle:",
+      "type": "text",
+    },
+    {
+      "text": "Query: "query VehicleById(
+  $id:ID! 
+  $country: CountryCodeAlpha2 
+  $distanceUnit: DistanceUnit 
+  $measurementUnit: MeasurementUnit 
+  $weightUnit: WeightUnit
+  $accelerationUnit: AccelerationUnit
+  $speedUnit: SpeedUnit
+) {
+  item: vehicle(
+    id: $id
+    country: $country
+  ) {
+    id
+    naming {
+      make
+      model
+      chargetrip_version
+    }
+    drivetrain {
+      type
+    }
+    connectors {
+      standard
+      power
+    }
+    adapters {
+      standard
+      power
+    }    
+    battery {
+      full_kwh
+      usable_kwh
+      type
+    }
+    body {
+      seats
+      width(unit: $measurementUnit)
+      height(unit: $measurementUnit)
+      weight {
+        minimum(unit: $weightUnit)
+        nominal(unit: $weightUnit)
+        maximal(unit: $weightUnit)
+      }
+    }
+    availability {
+      status
+    }
+    performance {
+      acceleration(unit: $accelerationUnit)
+      top_speed(unit: $speedUnit)
+    }
+    range {
+      provider(unit: $distanceUnit)
+      provider_is_estimated
+      worst {
+        highway(unit: $distanceUnit)
+        city(unit: $distanceUnit)
+        combined(unit: $distanceUnit)
+      }
+      best {
+        highway(unit: $distanceUnit)
+        city(unit: $distanceUnit)
+        combined(unit: $distanceUnit)
+      }
+      chargetrip_range {
+        worst(unit: $distanceUnit)
+        best(unit: $distanceUnit)
+      }
+    }
+    routing {
+      fast_charging_support
+    }
+    connect {
+      providers
+    }
+    region
+    purpose
+    type
+    heat_pump {
+      is_available
+      is_standard_equipment
+    }
+    media {
+      image {
+        url
+        thumbnail_url
+      }
+    }
+  }
+}"
+Variables: "{
+  "id": "646ca7235452611fc99432b0",
+  "distanceUnit": "kilometer",
+  "measurementUnit": "millimeter",
+  "weightUnit": "kilogram",
+  "accelerationUnit": "seconds_to_100_kilometers_per_hour",
+  "speedUnit": "kilometers_per_hour"
+}"",
+      "type": "text",
+    },
+  ],
+}
+`;

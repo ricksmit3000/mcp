@@ -1,0 +1,29 @@
+{
+  "request": {
+    "method": "POST",
+    "url": "/graphql",
+    "bodyPatterns": [{ "contains": "getRouteEmissions(" }]
+  },
+  "response": {
+    "status": 200,
+    "jsonBody": {
+      "data": {
+        "item": {
+          "co2e_saved": 12002,
+          "gasoline_vehicle": {
+            "total": 177063.99604909596,
+            "iso_14083_2023": 124364.83428392265
+          },
+          "diesel_vehicle": {
+            "total": 198549.96556264814,
+            "iso_14083_2023": 145850.80379747483
+          },
+          "route_vehicle": {
+            "total": 165062.371595838,
+            "iso_14083_2023": 53022.8772
+          }
+        }
+      }
+    }
+  }
+}

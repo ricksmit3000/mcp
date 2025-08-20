@@ -1,0 +1,3120 @@
+{
+  "request": {
+    "method": "POST",
+    "url": "/graphql",
+    "bodyPatterns": [{ "contains": "station(" }]
+  },
+  "response": {
+    "status": 200,
+    "jsonBody": {
+      "data": {
+        "item": {
+          "access_type": "Public",
+          "address": "Nieuwezijds Voorburgwal 147",
+          "adhoc_authorisation_payment_method": [
+            "SERVICE_PROVIDER_RFID_CARD",
+            "TERMINAL_IN_APP",
+            "TERMINAL_QR_CODE",
+            "TERMINAL_SMS",
+            "TERMINAL_CREDIT_CARD"
+          ],
+          "amenities": {
+            "park": 5,
+            "restaurant": 5,
+            "museum": 5,
+            "coffee": 5,
+            "hotel": 5,
+            "shopping": 5,
+            "bathroom": 5,
+            "supermarket": 5,
+            "playground": 5,
+            "pharmacy": 5
+          },
+          "charging_behaviour": {
+            "code": null,
+            "description": null
+          },
+          "charging_when_closed": true,
+          "city": "Amsterdam",
+          "coordinates": {
+            "latitude": "52.37316716",
+            "longitude": "4.89104604"
+          },
+          "country": "NLD",
+          "country_code": "NL",
+          "elevation": 12,
+          "energy_mix": {
+            "energy_product_name": null,
+            "energy_sources": [],
+            "environ_impact": [],
+            "is_green_energy": null,
+            "supplier_name": null
+          },
+          "entrance_for_navigation": [
+            {
+              "latitude": null,
+              "longitude": null,
+              "name": null
+            }
+          ],
+          "evses": [
+            {
+              "capabilities": ["REMOTE_START_STOP_CAPABLE", "RFID_READER"],
+              "connectors": [
+                {
+                  "format": "SOCKET",
+                  "id": "1",
+                  "last_updated": "2025-07-24T00:49:27.000Z",
+                  "max_amperage": 32,
+                  "max_electric_power": 22000,
+                  "max_voltage": 230,
+                  "power": 22,
+                  "power_type": "AC_3_PHASE",
+                  "prices": [
+                    {
+                      "elements": [
+                        {
+                          "components": [
+                            {
+                              "price_excl_vat": 0.405,
+                              "step_size": 1,
+                              "type": "energy",
+                              "vat": 21
+                            },
+                            {
+                              "price_excl_vat": 3.4711,
+                              "step_size": 60,
+                              "type": "parking_time",
+                              "vat": 21
+                            }
+                          ],
+                          "restrictions": null
+                        }
+                      ],
+                      "external_id": "7e66b65897d80c172d31b79189258f2449c9404bbda81cf51476a6c6cce652c8",
+                      "last_updated": "2025-07-23T23:39:27.000Z",
+                      "partner": "Škoda",
+                      "partner_id": "b48d3638-cca7-11ed-9377-42010aa40fc0",
+                      "product": {
+                        "currency": "EUR",
+                        "description": "Für häufiges Laden - überall Festpreise",
+                        "name": "Charge Premium",
+                        "subscription_fee_excl_vat": 14.8678,
+                        "subscription_type": "monthly",
+                        "type": "msp"
+                      }
+                    },
+                    {
+                      "elements": [
+                        {
+                          "components": [
+                            {
+                              "price_excl_vat": 0.4793,
+                              "step_size": 1,
+                              "type": "energy",
+                              "vat": 21
+                            }
+                          ],
+                          "restrictions": null
+                        },
+                        {
+                          "components": [
+                            {
+                              "price_excl_vat": 0.4793,
+                              "step_size": 1,
+                              "type": "energy",
+                              "vat": 21
+                            },
+                            {
+                              "price_excl_vat": 4.9587,
+                              "step_size": 60,
+                              "type": "time",
+                              "vat": 21
+                            }
+                          ],
+                          "restrictions": {
+                            "day_of_week": [],
+                            "emsp_contract_date": null,
+                            "end_date": null,
+                            "end_time": null,
+                            "maximum_current": null,
+                            "maximum_duration": null,
+                            "maximum_kwh": null,
+                            "maximum_power": null,
+                            "maximum_price": null,
+                            "minimum_current": null,
+                            "minimum_duration": 21600,
+                            "minimum_kwh": null,
+                            "minimum_power": null,
+                            "minimum_price": null,
+                            "overstay_battery_percentage": null,
+                            "overstay_time": null,
+                            "reservation": null,
+                            "start_date": null,
+                            "start_time": null
+                          }
+                        }
+                      ],
+                      "external_id": "4b0ec3223b438dd2f7b2b7d9aa12587bf16c291b219cf4569b5ab1378bdd2513",
+                      "last_updated": "2025-04-22T09:39:49.000Z",
+                      "partner": "LichtBlick eMobility GmbH",
+                      "partner_id": "44183632-8dcc-11ee-9966-42010aa40fc0",
+                      "product": {
+                        "currency": "EUR",
+                        "description": "No blocking fee at the charging stations of Hamburger Energiewerke Mobil GmbH",
+                        "name": "LichtBlick Customer - Charging tariff S",
+                        "subscription_fee_excl_vat": 0,
+                        "subscription_type": "not_applicable",
+                        "type": "msp"
+                      }
+                    },
+                    {
+                      "elements": [
+                        {
+                          "components": [
+                            {
+                              "price_excl_vat": 0.2727,
+                              "step_size": 1,
+                              "type": "energy",
+                              "vat": 21
+                            },
+                            {
+                              "price_excl_vat": 0,
+                              "step_size": 60,
+                              "type": "time",
+                              "vat": 21
+                            },
+                            {
+                              "price_excl_vat": 0,
+                              "step_size": 1,
+                              "type": "flat",
+                              "vat": 21
+                            }
+                          ],
+                          "restrictions": null
+                        }
+                      ],
+                      "external_id": "b0c6a76a52dacd1833d63165168908fcb31b1190cdfbc8bad458b8d67124caea",
+                      "last_updated": "2025-07-22T00:20:11.000Z",
+                      "partner": "E-Flux",
+                      "partner_id": "a5076fe4-cca7-11ed-9d3b-42010aa40fc0",
+                      "product": {
+                        "currency": "EUR",
+                        "description": "",
+                        "name": "Comfort Charge Card",
+                        "subscription_fee_excl_vat": 2.6694,
+                        "subscription_type": "monthly",
+                        "type": "msp"
+                      }
+                    },
+                    {
+                      "elements": [
+                        {
+                          "components": [
+                            {
+                              "price_excl_vat": 0.4463,
+                              "step_size": 1,
+                              "type": "energy",
+                              "vat": 21
+                            },
+                            {
+                              "price_excl_vat": 0.3223,
+                              "step_size": 1,
+                              "type": "flat",
+                              "vat": 21
+                            }
+                          ],
+                          "restrictions": null
+                        }
+                      ],
+                      "external_id": "ec7b4b6003623256692b1020626915387be697022ef92d9773a2320a0979abfb",
+                      "last_updated": "2025-07-22T23:39:24.000Z",
+                      "partner": "Eneco",
+                      "partner_id": "9f3e3700-cca7-11ed-a810-42010aa40fc0",
+                      "product": {
+                        "currency": "EUR",
+                        "description": "Eneco eMobility, Parking Fees after 1 hour for DC and 3 hours for AC",
+                        "name": "Eneco eMobility",
+                        "subscription_fee_excl_vat": 2.4793,
+                        "subscription_type": "monthly",
+                        "type": "msp"
+                      }
+                    },
+                    {
+                      "elements": [
+                        {
+                          "components": [
+                            {
+                              "price_excl_vat": 0.2727,
+                              "step_size": 1,
+                              "type": "energy",
+                              "vat": 21
+                            },
+                            {
+                              "price_excl_vat": 0,
+                              "step_size": 60,
+                              "type": "time",
+                              "vat": 21
+                            },
+                            {
+                              "price_excl_vat": 0,
+                              "step_size": 1,
+                              "type": "flat",
+                              "vat": 21
+                            }
+                          ],
+                          "restrictions": null
+                        }
+                      ],
+                      "external_id": "bb07d2a142f523fd25a4ced3a787ce26090311100b40c316a38703bb9df43af4",
+                      "last_updated": "2025-07-12T22:33:04.000Z",
+                      "partner": "ChargePoint",
+                      "partner_id": "9f7bbe7c-cca7-11ed-b5f6-42010aa40fc0",
+                      "product": {
+                        "currency": "EUR",
+                        "description": "",
+                        "name": "be.ENERGISED",
+                        "subscription_fee_excl_vat": 0,
+                        "subscription_type": "not_applicable",
+                        "type": "msp"
+                      }
+                    },
+                    {
+                      "elements": [
+                        {
+                          "components": [
+                            {
+                              "price_excl_vat": 0.438,
+                              "step_size": 1,
+                              "type": "energy",
+                              "vat": 21
+                            }
+                          ],
+                          "restrictions": null
+                        }
+                      ],
+                      "external_id": "530a8f2a48d15304cc86500a8b5e90d9ac32f7da8bd87a96a0cf8db1c542e39d",
+                      "last_updated": "2024-12-23T08:36:31.000Z",
+                      "partner": "enviaM",
+                      "partner_id": "9f99f8ec-cca7-11ed-8d25-42010aa40fc0",
+                      "product": {
+                        "currency": "EUR",
+                        "description": "For regular charging on the go -Additional parking fees apply if the respective charging station operator charges a parking fee",
+                        "name": "Subscription - More",
+                        "subscription_fee_excl_vat": 0,
+                        "subscription_type": "not_applicable",
+                        "type": "msp"
+                      }
+                    },
+                    {
+                      "elements": [
+                        {
+                          "components": [
+                            {
+                              "price_excl_vat": 0.4876,
+                              "step_size": 1,
+                              "type": "energy",
+                              "vat": 21
+                            }
+                          ],
+                          "restrictions": null
+                        },
+                        {
+                          "components": [
+                            {
+                              "price_excl_vat": 0.4876,
+                              "step_size": 1,
+                              "type": "energy",
+                              "vat": 21
+                            },
+                            {
+                              "price_excl_vat": 4.9587,
+                              "step_size": 60,
+                              "type": "time",
+                              "vat": 21
+                            }
+                          ],
+                          "restrictions": {
+                            "day_of_week": [],
+                            "emsp_contract_date": null,
+                            "end_date": null,
+                            "end_time": null,
+                            "maximum_current": null,
+                            "maximum_duration": null,
+                            "maximum_kwh": null,
+                            "maximum_power": null,
+                            "maximum_price": null,
+                            "minimum_current": null,
+                            "minimum_duration": 21600,
+                            "minimum_kwh": null,
+                            "minimum_power": null,
+                            "minimum_price": null,
+                            "overstay_battery_percentage": null,
+                            "overstay_time": null,
+                            "reservation": null,
+                            "start_date": null,
+                            "start_time": null
+                          }
+                        }
+                      ],
+                      "external_id": "5da97ad500577a870a2f537beee805f203a151a3ff74645d0b01411dce3a1ae4",
+                      "last_updated": "2025-02-06T10:17:24.000Z",
+                      "partner": "LichtBlick eMobility GmbH",
+                      "partner_id": "44183632-8dcc-11ee-9966-42010aa40fc0",
+                      "product": {
+                        "currency": "EUR",
+                        "description": "No blocking fee at the charging stations of Hamburger Energiewerke Mobil GmbH",
+                        "name": "Non customer - Charging tariff S",
+                        "subscription_fee_excl_vat": 0,
+                        "subscription_type": "not_applicable",
+                        "type": "msp"
+                      }
+                    },
+                    {
+                      "elements": [
+                        {
+                          "components": [
+                            {
+                              "price_excl_vat": 0.27,
+                              "step_size": 1,
+                              "type": "energy",
+                              "vat": 21
+                            }
+                          ],
+                          "restrictions": null
+                        }
+                      ],
+                      "external_id": "99b7c55975a230eb87a88c5228c3d8952f5dcf26479084387ba28c13bfc885d6",
+                      "last_updated": "2025-07-22T22:38:40.000Z",
+                      "partner": "Shell Recharge",
+                      "partner_id": "9f305284-cca7-11ed-95a1-42010aa40fc0",
+                      "product": {
+                        "currency": "EUR",
+                        "description": "",
+                        "name": "Shell Recharge recharge card",
+                        "subscription_fee_excl_vat": 0,
+                        "subscription_type": "not_applicable",
+                        "type": "cpo_subscription"
+                      }
+                    },
+                    {
+                      "elements": [
+                        {
+                          "components": [
+                            {
+                              "price_excl_vat": 0.4215,
+                              "step_size": 1,
+                              "type": "energy",
+                              "vat": 21
+                            }
+                          ],
+                          "restrictions": null
+                        },
+                        {
+                          "components": [
+                            {
+                              "price_excl_vat": 0.4215,
+                              "step_size": 1,
+                              "type": "energy",
+                              "vat": 21
+                            },
+                            {
+                              "price_excl_vat": 4.9587,
+                              "step_size": 60,
+                              "type": "time",
+                              "vat": 21
+                            }
+                          ],
+                          "restrictions": {
+                            "day_of_week": [],
+                            "emsp_contract_date": null,
+                            "end_date": null,
+                            "end_time": null,
+                            "maximum_current": null,
+                            "maximum_duration": null,
+                            "maximum_kwh": null,
+                            "maximum_power": null,
+                            "maximum_price": null,
+                            "minimum_current": null,
+                            "minimum_duration": 21600,
+                            "minimum_kwh": null,
+                            "minimum_power": null,
+                            "minimum_price": null,
+                            "overstay_battery_percentage": null,
+                            "overstay_time": null,
+                            "reservation": null,
+                            "start_date": null,
+                            "start_time": null
+                          }
+                        }
+                      ],
+                      "external_id": "fa87ae01df8cda649a0a2188cca80de19cc0938f2e3aa4adad350f5c2d9b27c2",
+                      "last_updated": "2025-02-06T10:26:38.000Z",
+                      "partner": "LichtBlick eMobility GmbH",
+                      "partner_id": "44183632-8dcc-11ee-9966-42010aa40fc0",
+                      "product": {
+                        "currency": "EUR",
+                        "description": "No blocking fee at the charging stations of Hamburger Energiewerke Mobil GmbH",
+                        "name": "LichtBlick Customer - Charging tariff L",
+                        "subscription_fee_excl_vat": 0,
+                        "subscription_type": "not_applicable",
+                        "type": "msp"
+                      }
+                    },
+                    {
+                      "elements": [
+                        {
+                          "components": [
+                            {
+                              "price_excl_vat": 0.4711,
+                              "step_size": 1,
+                              "type": "energy",
+                              "vat": 21
+                            }
+                          ],
+                          "restrictions": null
+                        }
+                      ],
+                      "external_id": "7fb439224163a314868133156dba1c9eef7cb19b8168b84e10d66c7c68f1b985",
+                      "last_updated": "2025-02-14T10:38:50.000Z",
+                      "partner": "MKB brandstof",
+                      "partner_id": "a1b905f0-cca7-11ed-8269-42010aa40fc0",
+                      "product": {
+                        "currency": "EUR",
+                        "description": "",
+                        "name": "MKB brandstof Laadpas",
+                        "subscription_fee_excl_vat": 7.6,
+                        "subscription_type": "monthly",
+                        "type": "msp"
+                      }
+                    },
+                    {
+                      "elements": [
+                        {
+                          "components": [
+                            {
+                              "price_excl_vat": 0.545,
+                              "step_size": 1,
+                              "type": "energy",
+                              "vat": 21
+                            },
+                            {
+                              "price_excl_vat": 0.1,
+                              "step_size": 1,
+                              "type": "flat",
+                              "vat": 21
+                            }
+                          ],
+                          "restrictions": null
+                        }
+                      ],
+                      "external_id": "ff68c6f32a0c098d4176333356f09ab0fbf7b4cf2b487af0ef0134d9ed826c1c",
+                      "last_updated": "2025-03-11T19:21:54.000Z",
+                      "partner": "EDI",
+                      "partner_id": "1983b360-eabf-11ee-81fa-42010aa400b8",
+                      "product": {
+                        "currency": "EUR",
+                        "description": "Subscription",
+                        "name": "Charging Card",
+                        "subscription_fee_excl_vat": 0,
+                        "subscription_type": "not_applicable",
+                        "type": "msp"
+                      }
+                    },
+                    {
+                      "elements": [
+                        {
+                          "components": [
+                            {
+                              "price_excl_vat": 0.405,
+                              "step_size": 1,
+                              "type": "energy",
+                              "vat": 21
+                            },
+                            {
+                              "price_excl_vat": 3.4711,
+                              "step_size": 60,
+                              "type": "parking_time",
+                              "vat": 21
+                            }
+                          ],
+                          "restrictions": null
+                        }
+                      ],
+                      "external_id": "42af9c70fa7f13244c12bebae6963dd65470c550dd36a27dfa988b53ce12741a",
+                      "last_updated": "2025-07-23T20:16:40.000Z",
+                      "partner": "Seat",
+                      "partner_id": "b48e1dbe-cca7-11ed-bb81-42010aa40fc0",
+                      "product": {
+                        "currency": "EUR",
+                        "description": "Ideal für regelmäßiges Schnellladen auf Reisen zum Bestpreis",
+                        "name": "Premium",
+                        "subscription_fee_excl_vat": 14.8678,
+                        "subscription_type": "monthly",
+                        "type": "msp"
+                      }
+                    },
+                    {
+                      "elements": [
+                        {
+                          "components": [
+                            {
+                              "price_excl_vat": 0.4711,
+                              "step_size": 1,
+                              "type": "energy",
+                              "vat": 21
+                            },
+                            {
+                              "price_excl_vat": 0.3223,
+                              "step_size": 1,
+                              "type": "flat",
+                              "vat": 21
+                            }
+                          ],
+                          "restrictions": null
+                        }
+                      ],
+                      "external_id": "2ed75d2f95ec87546be8db48c080862e32577bb1e7c3790e00562b55f9d12629",
+                      "last_updated": "2025-02-14T10:44:22.000Z",
+                      "partner": "MKB brandstof",
+                      "partner_id": "a1b905f0-cca7-11ed-8269-42010aa40fc0",
+                      "product": {
+                        "currency": "EUR",
+                        "description": "Without subscription",
+                        "name": "MKB brandstof",
+                        "subscription_fee_excl_vat": 0,
+                        "subscription_type": "not_applicable",
+                        "type": "msp"
+                      }
+                    },
+                    {
+                      "elements": [
+                        {
+                          "components": [
+                            {
+                              "price_excl_vat": 0.2925,
+                              "step_size": 1,
+                              "type": "energy",
+                              "vat": 21
+                            },
+                            {
+                              "price_excl_vat": 0,
+                              "step_size": 60,
+                              "type": "time",
+                              "vat": 21
+                            },
+                            {
+                              "price_excl_vat": 0.2562,
+                              "step_size": 1,
+                              "type": "flat",
+                              "vat": 21
+                            }
+                          ],
+                          "restrictions": null
+                        }
+                      ],
+                      "external_id": "7a0a4a954c38c3f26f7ef5066098ec1a949ae7aadef36a553931cfa7058cb5ee",
+                      "last_updated": "2025-07-22T00:11:45.000Z",
+                      "partner": "E-Flux",
+                      "partner_id": "a5076fe4-cca7-11ed-9d3b-42010aa40fc0",
+                      "product": {
+                        "currency": "EUR",
+                        "description": "",
+                        "name": "Flex Charge Card",
+                        "subscription_fee_excl_vat": 8.2562,
+                        "subscription_type": "one_off",
+                        "type": "msp"
+                      }
+                    },
+                    {
+                      "elements": [
+                        {
+                          "components": [
+                            {
+                              "price_excl_vat": 0.5702,
+                              "step_size": 1,
+                              "type": "energy",
+                              "vat": 21
+                            }
+                          ],
+                          "restrictions": null
+                        }
+                      ],
+                      "external_id": "2c665ce577437f1e7936d42f79c3037bb3b744cb9525503230fae3d1b207e372",
+                      "last_updated": "2025-07-22T20:26:33.000Z",
+                      "partner": "Seat",
+                      "partner_id": "b48e1dbe-cca7-11ed-bb81-42010aa40fc0",
+                      "product": {
+                        "currency": "EUR",
+                        "description": "Keine monatliche Gebühr, für gelegentliches Laden im gesamten Netz",
+                        "name": "Free",
+                        "subscription_fee_excl_vat": 0,
+                        "subscription_type": "monthly",
+                        "type": "msp"
+                      }
+                    },
+                    {
+                      "elements": [
+                        {
+                          "components": [
+                            {
+                              "price_excl_vat": 0.4008,
+                              "step_size": 1,
+                              "type": "energy",
+                              "vat": 21
+                            }
+                          ],
+                          "restrictions": null
+                        }
+                      ],
+                      "external_id": "eb6c28714ad87f29ccb7b9e77a3c4b6bfb171bccb4ce12c6d0cc8eb69486a987",
+                      "last_updated": "2025-04-30T15:20:15.000Z",
+                      "partner": "Ecotap",
+                      "partner_id": "9f0ba54c-cca7-11ed-963a-42010aa40fc0",
+                      "product": {
+                        "currency": "EUR",
+                        "description": "",
+                        "name": "Ecotap",
+                        "subscription_fee_excl_vat": 0,
+                        "subscription_type": "not_applicable",
+                        "type": "msp"
+                      }
+                    },
+                    {
+                      "elements": [
+                        {
+                          "components": [
+                            {
+                              "price_excl_vat": 0.405,
+                              "step_size": 1,
+                              "type": "energy",
+                              "vat": 21
+                            },
+                            {
+                              "price_excl_vat": 3.4711,
+                              "step_size": 60,
+                              "type": "parking_time",
+                              "vat": 21
+                            }
+                          ],
+                          "restrictions": null
+                        }
+                      ],
+                      "external_id": "cf6632a85a48a9738248410c1dec840d56c41dc8582675de076e29b9e277a39b",
+                      "last_updated": "2025-07-23T23:31:55.000Z",
+                      "partner": "AUDI",
+                      "partner_id": "a71a630e-cca7-11ed-a826-42010aa40fc0",
+                      "product": {
+                        "currency": "EUR",
+                        "description": "Ein Jahr lang ohne Grundgebühr!",
+                        "name": "Audi charging pro",
+                        "subscription_fee_excl_vat": 14.8678,
+                        "subscription_type": "monthly",
+                        "type": "msp"
+                      }
+                    },
+                    {
+                      "elements": [
+                        {
+                          "components": [
+                            {
+                              "price_excl_vat": 0.405,
+                              "step_size": 1,
+                              "type": "energy",
+                              "vat": 21
+                            }
+                          ],
+                          "restrictions": null
+                        }
+                      ],
+                      "external_id": "976d8d46c0e37e0f8c391882a6929b9128cf99b77aac685a50419eb84b589ce5",
+                      "last_updated": "2025-07-24T01:28:39.000Z",
+                      "partner": "Seat",
+                      "partner_id": "b48e1dbe-cca7-11ed-bb81-42010aa40fc0",
+                      "product": {
+                        "currency": "EUR",
+                        "description": "Unsere besten Preise fürs Laden bei regelmäßiger Nutzung.",
+                        "name": "Power",
+                        "subscription_fee_excl_vat": 12.3884,
+                        "subscription_type": "monthly",
+                        "type": "msp"
+                      }
+                    },
+                    {
+                      "elements": [
+                        {
+                          "components": [
+                            {
+                              "price_excl_vat": 0.4876,
+                              "step_size": 1,
+                              "type": "energy",
+                              "vat": 21
+                            }
+                          ],
+                          "restrictions": null
+                        }
+                      ],
+                      "external_id": "2ee5e3b4e2fa47b9129615c2d79eaeebdb642ece1321c0462c6eb1d073c15e2d",
+                      "last_updated": "2025-01-02T15:16:33.000Z",
+                      "partner": "enviaM",
+                      "partner_id": "9f99f8ec-cca7-11ed-8d25-42010aa40fc0",
+                      "product": {
+                        "currency": "EUR",
+                        "description": "For occasional charging on the go",
+                        "name": "Subscription - Light",
+                        "subscription_fee_excl_vat": 0,
+                        "subscription_type": "not_applicable",
+                        "type": "msp"
+                      }
+                    },
+                    {
+                      "elements": [
+                        {
+                          "components": [
+                            {
+                              "price_excl_vat": 0.5702,
+                              "step_size": 1,
+                              "type": "energy",
+                              "vat": 21
+                            }
+                          ],
+                          "restrictions": null
+                        }
+                      ],
+                      "external_id": "cc834d84b8464fd37e530842394d77f7036b46ca3c61d11a4ab508802c41eed0",
+                      "last_updated": "2025-07-18T21:18:56.000Z",
+                      "partner": "Škoda",
+                      "partner_id": "b48d3638-cca7-11ed-9377-42010aa40fc0",
+                      "product": {
+                        "currency": "EUR",
+                        "description": "Für gelegentliches Laden ohne monatliche Gebühr.",
+                        "name": "Charge Free",
+                        "subscription_fee_excl_vat": 0,
+                        "subscription_type": "monthly",
+                        "type": "msp"
+                      }
+                    },
+                    {
+                      "elements": [
+                        {
+                          "components": [
+                            {
+                              "price_excl_vat": 0.465,
+                              "step_size": 1,
+                              "type": "energy",
+                              "vat": 21
+                            },
+                            {
+                              "price_excl_vat": 0,
+                              "step_size": 60,
+                              "type": "time",
+                              "vat": 21
+                            },
+                            {
+                              "price_excl_vat": 0,
+                              "step_size": 60,
+                              "type": "parking_time",
+                              "vat": 21
+                            }
+                          ],
+                          "restrictions": null
+                        }
+                      ],
+                      "external_id": "d5001ac71c06c6527c8d80adcbed8612437c97f50957d20d4012046ba9e99a2e",
+                      "last_updated": "2024-11-24T00:07:53.000Z",
+                      "partner": "Multi Tank Card",
+                      "partner_id": "a1a7f6d4-cca7-11ed-a003-42010aa40fc0",
+                      "product": {
+                        "currency": "EUR",
+                        "description": "Energy",
+                        "name": "Energy",
+                        "subscription_fee_excl_vat": 0,
+                        "subscription_type": "not_applicable",
+                        "type": "msp"
+                      }
+                    },
+                    {
+                      "elements": [
+                        {
+                          "components": [
+                            {
+                              "price_excl_vat": 0.4545,
+                              "step_size": 1,
+                              "type": "energy",
+                              "vat": 21
+                            },
+                            {
+                              "price_excl_vat": 3.4711,
+                              "step_size": 60,
+                              "type": "parking_time",
+                              "vat": 21
+                            }
+                          ],
+                          "restrictions": null
+                        }
+                      ],
+                      "external_id": "d23f8d258278a34d676a1af4bc8979618b389ff35897cbc8cdf7faa7ad94943e",
+                      "last_updated": "2025-07-22T20:23:36.000Z",
+                      "partner": "Škoda",
+                      "partner_id": "b48d3638-cca7-11ed-9377-42010aa40fc0",
+                      "product": {
+                        "currency": "EUR",
+                        "description": "Unsere besten Preise fürs Laden bei regelmäßiger Nutzung.",
+                        "name": "Charge Faster",
+                        "subscription_fee_excl_vat": 12.3884,
+                        "subscription_type": "monthly",
+                        "type": "msp"
+                      }
+                    },
+                    {
+                      "elements": [
+                        {
+                          "components": [
+                            {
+                              "price_excl_vat": 0.405,
+                              "step_size": 1,
+                              "type": "energy",
+                              "vat": 21
+                            },
+                            {
+                              "price_excl_vat": 3.4711,
+                              "step_size": 60,
+                              "type": "parking_time",
+                              "vat": 21
+                            }
+                          ],
+                          "restrictions": null
+                        }
+                      ],
+                      "external_id": "1ce1b5797e6f339e32e1aa68b4f5de12a8de52c1e7638ff74e85e63c25af6ec2",
+                      "last_updated": "2025-07-23T23:34:00.000Z",
+                      "partner": "Elli",
+                      "partner_id": "b467d74e-cca7-11ed-a1b8-42010aa40fc0",
+                      "product": {
+                        "currency": "EUR",
+                        "description": "Für sorgenfreies Laden zu Festpreisen",
+                        "name": "Premium",
+                        "subscription_fee_excl_vat": 14.8678,
+                        "subscription_type": "monthly",
+                        "type": "msp"
+                      }
+                    },
+                    {
+                      "elements": [
+                        {
+                          "components": [
+                            {
+                              "price_excl_vat": 0.5702,
+                              "step_size": 1,
+                              "type": "energy",
+                              "vat": 21
+                            },
+                            {
+                              "price_excl_vat": 0.0826,
+                              "step_size": 60,
+                              "type": "parking_time",
+                              "vat": 21
+                            }
+                          ],
+                          "restrictions": {
+                            "day_of_week": [],
+                            "emsp_contract_date": null,
+                            "end_date": null,
+                            "end_time": null,
+                            "maximum_current": null,
+                            "maximum_duration": null,
+                            "maximum_kwh": null,
+                            "maximum_power": null,
+                            "maximum_price": null,
+                            "minimum_current": null,
+                            "minimum_duration": 10800,
+                            "minimum_kwh": null,
+                            "minimum_power": null,
+                            "minimum_price": null,
+                            "overstay_battery_percentage": null,
+                            "overstay_time": null,
+                            "reservation": null,
+                            "start_date": null,
+                            "start_time": null
+                          }
+                        }
+                      ],
+                      "external_id": "43672185b88d687146c4fadfe680cad3cb1906f2494b8513fcbe859579a04b70",
+                      "last_updated": "2025-04-07T01:36:53.000Z",
+                      "partner": "Maingau Energie",
+                      "partner_id": "a09d3434-cca7-11ed-a8b4-42010aa40fc0",
+                      "product": {
+                        "currency": "EUR",
+                        "description": "",
+                        "name": "Regular Price",
+                        "subscription_fee_excl_vat": 0,
+                        "subscription_type": "not_applicable",
+                        "type": "msp"
+                      }
+                    },
+                    {
+                      "elements": [
+                        {
+                          "components": [
+                            {
+                              "price_excl_vat": 0.405,
+                              "step_size": 1,
+                              "type": "energy",
+                              "vat": 21
+                            },
+                            {
+                              "price_excl_vat": 3.4711,
+                              "step_size": 60,
+                              "type": "parking_time",
+                              "vat": 21
+                            }
+                          ],
+                          "restrictions": null
+                        }
+                      ],
+                      "external_id": "f89bbe37fb0f9825beac84cef6743904fce724822cbc347bb03e65aaaab6fa85",
+                      "last_updated": "2025-07-23T22:43:30.000Z",
+                      "partner": "Volkswagen",
+                      "partner_id": "a3013e28-cca7-11ed-a9b3-42010aa40fc0",
+                      "product": {
+                        "currency": "EUR",
+                        "description": "Sorgenfreies Premium-Laden zum Festpreis",
+                        "name": "We Charge Pro",
+                        "subscription_fee_excl_vat": 14.8678,
+                        "subscription_type": "monthly",
+                        "type": "msp"
+                      }
+                    },
+                    {
+                      "elements": [
+                        {
+                          "components": [
+                            {
+                              "price_excl_vat": 0.405,
+                              "step_size": 1,
+                              "type": "energy",
+                              "vat": 21
+                            },
+                            {
+                              "price_excl_vat": 0.0826,
+                              "step_size": 60,
+                              "type": "parking_time",
+                              "vat": 21
+                            }
+                          ],
+                          "restrictions": {
+                            "day_of_week": [],
+                            "emsp_contract_date": null,
+                            "end_date": null,
+                            "end_time": null,
+                            "maximum_current": null,
+                            "maximum_duration": null,
+                            "maximum_kwh": null,
+                            "maximum_power": null,
+                            "maximum_price": null,
+                            "minimum_current": null,
+                            "minimum_duration": 10800,
+                            "minimum_kwh": null,
+                            "minimum_power": null,
+                            "minimum_price": null,
+                            "overstay_battery_percentage": null,
+                            "overstay_time": null,
+                            "reservation": null,
+                            "start_date": null,
+                            "start_time": null
+                          }
+                        }
+                      ],
+                      "external_id": "0787ac557a36ea18206e66f84ff37bb294e18b93abb27e8b9c4cc5ef6b1861af",
+                      "last_updated": "2025-04-06T21:18:56.000Z",
+                      "partner": "Maingau Energie",
+                      "partner_id": "a09d3434-cca7-11ed-a8b4-42010aa40fc0",
+                      "product": {
+                        "currency": "EUR",
+                        "description": "Customers who have an active car electricity contract with MAINGAU",
+                        "name": "Special Price",
+                        "subscription_fee_excl_vat": 0,
+                        "subscription_type": "not_applicable",
+                        "type": "msp"
+                      }
+                    },
+                    {
+                      "elements": [
+                        {
+                          "components": [
+                            {
+                              "price_excl_vat": 0.4653,
+                              "step_size": 1,
+                              "type": "energy",
+                              "vat": 21
+                            }
+                          ],
+                          "restrictions": null
+                        }
+                      ],
+                      "external_id": "195698749f8dd498b5d682d9c4a0c5c3d56092943e732df8c9ac953779b5d8cf",
+                      "last_updated": "2025-07-22T17:32:37.000Z",
+                      "partner": "Octopus Electroverse",
+                      "partner_id": "adbb1c80-cca7-11ed-a94e-42010aa40fc0",
+                      "product": {
+                        "currency": "EUR",
+                        "description": "Charging App and Card",
+                        "name": "Octopus Energy",
+                        "subscription_fee_excl_vat": 0,
+                        "subscription_type": "not_applicable",
+                        "type": "msp"
+                      }
+                    },
+                    {
+                      "elements": [
+                        {
+                          "components": [
+                            {
+                              "price_excl_vat": 0.5124,
+                              "step_size": 1,
+                              "type": "energy",
+                              "vat": 21
+                            }
+                          ],
+                          "restrictions": null
+                        }
+                      ],
+                      "external_id": "fef7bd9e3800fcde94ba15b89fb101361294ce8cb7eb9cccc5594a8ebb93bbb1",
+                      "last_updated": "2025-07-14T14:34:35.000Z",
+                      "partner": "EWE Go",
+                      "partner_id": "a0019af6-cca7-11ed-86da-42010aa40fc0",
+                      "product": {
+                        "currency": "EUR",
+                        "description": "",
+                        "name": "EWE Go",
+                        "subscription_fee_excl_vat": 0,
+                        "subscription_type": "not_applicable",
+                        "type": "msp"
+                      }
+                    },
+                    {
+                      "elements": [
+                        {
+                          "components": [
+                            {
+                              "price_excl_vat": 0.5115,
+                              "step_size": 1,
+                              "type": "energy",
+                              "vat": 21
+                            }
+                          ],
+                          "restrictions": null
+                        }
+                      ],
+                      "external_id": "404824f00a5e05bfb9e151a9891b0273941b1413133d437288176aef4564449a",
+                      "last_updated": "2025-07-08T19:22:26.000Z",
+                      "partner": "Plugsurfing",
+                      "partner_id": "c55b3620-58ad-11ef-b8a5-42010aa400b8",
+                      "product": {
+                        "currency": "EUR",
+                        "description": "",
+                        "name": "Plugsurfing",
+                        "subscription_fee_excl_vat": 0,
+                        "subscription_type": "not_applicable",
+                        "type": "msp"
+                      }
+                    },
+                    {
+                      "elements": [
+                        {
+                          "components": [
+                            {
+                              "price_excl_vat": 0.4298,
+                              "step_size": 1,
+                              "type": "energy",
+                              "vat": 21
+                            },
+                            {
+                              "price_excl_vat": 4.9587,
+                              "step_size": 60,
+                              "type": "time",
+                              "vat": 21
+                            }
+                          ],
+                          "restrictions": {
+                            "day_of_week": [],
+                            "emsp_contract_date": null,
+                            "end_date": null,
+                            "end_time": null,
+                            "maximum_current": null,
+                            "maximum_duration": null,
+                            "maximum_kwh": null,
+                            "maximum_power": null,
+                            "maximum_price": null,
+                            "minimum_current": null,
+                            "minimum_duration": 21600,
+                            "minimum_kwh": null,
+                            "minimum_power": null,
+                            "minimum_price": null,
+                            "overstay_battery_percentage": null,
+                            "overstay_time": null,
+                            "reservation": null,
+                            "start_date": null,
+                            "start_time": null
+                          }
+                        },
+                        {
+                          "components": [
+                            {
+                              "price_excl_vat": 0.4298,
+                              "step_size": 1,
+                              "type": "energy",
+                              "vat": 21
+                            }
+                          ],
+                          "restrictions": null
+                        }
+                      ],
+                      "external_id": "52566f0f8d68fc684a40f5025787ac4ec3e6f81595ef5ee73fb802c953832e08",
+                      "last_updated": "2025-02-06T19:09:43.000Z",
+                      "partner": "LichtBlick eMobility GmbH",
+                      "partner_id": "44183632-8dcc-11ee-9966-42010aa40fc0",
+                      "product": {
+                        "currency": "EUR",
+                        "description": "No blocking fee at the charging stations of Hamburger Energiewerke Mobil GmbH",
+                        "name": "Non customer - Charging tariff L",
+                        "subscription_fee_excl_vat": 0,
+                        "subscription_type": "not_applicable",
+                        "type": "msp"
+                      }
+                    },
+                    {
+                      "elements": [
+                        {
+                          "components": [
+                            {
+                              "price_excl_vat": 0.2727,
+                              "step_size": 1,
+                              "type": "energy",
+                              "vat": 21
+                            },
+                            {
+                              "price_excl_vat": 0,
+                              "step_size": 60,
+                              "type": "time",
+                              "vat": 21
+                            },
+                            {
+                              "price_excl_vat": 0,
+                              "step_size": 1,
+                              "type": "flat",
+                              "vat": 21
+                            }
+                          ],
+                          "restrictions": null
+                        }
+                      ],
+                      "external_id": "6a188b50b4f5fb1d66afad2b771aa1c2b1ace606ea2d7c5a2afd3e3f9f1c71c7",
+                      "last_updated": "2024-06-09T00:44:49.000Z",
+                      "partner": "Community by Shell Recharge",
+                      "partner_id": "af8b42a6-cca7-11ed-a105-42010aa40fc0",
+                      "product": {
+                        "currency": "EUR",
+                        "description": "Adhoc price",
+                        "name": "Adhoc Price",
+                        "subscription_fee_excl_vat": 0,
+                        "subscription_type": "not_applicable",
+                        "type": "ad_hoc"
+                      }
+                    }
+                  ],
+                  "standard": "IEC_62196_T2",
+                  "tariff": [
+                    {
+                      "country_code": null,
+                      "currency": "EUR",
+                      "elements": [
+                        {
+                          "price_components": [
+                            {
+                              "price": 0.27,
+                              "step_size": 1,
+                              "type": "ENERGY",
+                              "vat": 0
+                            },
+                            {
+                              "price": 0,
+                              "step_size": 1,
+                              "type": "FLAT",
+                              "vat": 0
+                            },
+                            {
+                              "price": 0,
+                              "step_size": 60,
+                              "type": "TIME",
+                              "vat": 0
+                            }
+                          ],
+                          "restrictions": []
+                        }
+                      ],
+                      "end_date_time": null,
+                      "energy_mix": null,
+                      "id": "62d0af64f9bab1fda80fea36",
+                      "last_updated": "2023-09-15T07:41:30.000Z",
+                      "max_price": null,
+                      "min_price": null,
+                      "party_id": null,
+                      "start_date_time": null,
+                      "tariff_alt_text": [],
+                      "tariff_alt_url": null,
+                      "type": null
+                    }
+                  ],
+                  "terms_and_conditions": null
+                }
+              ],
+              "coordinates": {
+                "latitude": null,
+                "longitude": null
+              },
+              "cpo_external_id": null,
+              "evse_id": "NL*TNM*E04000927*0",
+              "floor_level": null,
+              "images": [],
+              "last_updated": "2025-07-24T00:49:27.000Z",
+              "parking_cost": null,
+              "parking_restrictions": null,
+              "physical_reference": "04000927",
+              "status": "AVAILABLE",
+              "status_schedule": [],
+              "uid": "04000927_1"
+            },
+            {
+              "capabilities": ["REMOTE_START_STOP_CAPABLE", "RFID_READER"],
+              "connectors": [
+                {
+                  "format": "SOCKET",
+                  "id": "1",
+                  "last_updated": "2025-07-24T00:49:27.000Z",
+                  "max_amperage": 32,
+                  "max_electric_power": 22000,
+                  "max_voltage": 230,
+                  "power": 22,
+                  "power_type": "AC_3_PHASE",
+                  "prices": [
+                    {
+                      "elements": [
+                        {
+                          "components": [
+                            {
+                              "price_excl_vat": 0.405,
+                              "step_size": 1,
+                              "type": "energy",
+                              "vat": 21
+                            },
+                            {
+                              "price_excl_vat": 3.4711,
+                              "step_size": 60,
+                              "type": "parking_time",
+                              "vat": 21
+                            }
+                          ],
+                          "restrictions": null
+                        }
+                      ],
+                      "external_id": "f89bbe37fb0f9825beac84cef6743904fce724822cbc347bb03e65aaaab6fa85",
+                      "last_updated": "2025-07-23T22:43:30.000Z",
+                      "partner": "Volkswagen",
+                      "partner_id": "a3013e28-cca7-11ed-a9b3-42010aa40fc0",
+                      "product": {
+                        "currency": "EUR",
+                        "description": "Sorgenfreies Premium-Laden zum Festpreis",
+                        "name": "We Charge Pro",
+                        "subscription_fee_excl_vat": 14.8678,
+                        "subscription_type": "monthly",
+                        "type": "msp"
+                      }
+                    },
+                    {
+                      "elements": [
+                        {
+                          "components": [
+                            {
+                              "price_excl_vat": 0.5702,
+                              "step_size": 1,
+                              "type": "energy",
+                              "vat": 21
+                            },
+                            {
+                              "price_excl_vat": 0.0826,
+                              "step_size": 60,
+                              "type": "parking_time",
+                              "vat": 21
+                            }
+                          ],
+                          "restrictions": {
+                            "day_of_week": [],
+                            "emsp_contract_date": null,
+                            "end_date": null,
+                            "end_time": null,
+                            "maximum_current": null,
+                            "maximum_duration": null,
+                            "maximum_kwh": null,
+                            "maximum_power": null,
+                            "maximum_price": null,
+                            "minimum_current": null,
+                            "minimum_duration": 10800,
+                            "minimum_kwh": null,
+                            "minimum_power": null,
+                            "minimum_price": null,
+                            "overstay_battery_percentage": null,
+                            "overstay_time": null,
+                            "reservation": null,
+                            "start_date": null,
+                            "start_time": null
+                          }
+                        }
+                      ],
+                      "external_id": "43672185b88d687146c4fadfe680cad3cb1906f2494b8513fcbe859579a04b70",
+                      "last_updated": "2025-04-07T01:36:53.000Z",
+                      "partner": "Maingau Energie",
+                      "partner_id": "a09d3434-cca7-11ed-a8b4-42010aa40fc0",
+                      "product": {
+                        "currency": "EUR",
+                        "description": "",
+                        "name": "Regular Price",
+                        "subscription_fee_excl_vat": 0,
+                        "subscription_type": "not_applicable",
+                        "type": "msp"
+                      }
+                    },
+                    {
+                      "elements": [
+                        {
+                          "components": [
+                            {
+                              "price_excl_vat": 0.405,
+                              "step_size": 1,
+                              "type": "energy",
+                              "vat": 21
+                            },
+                            {
+                              "price_excl_vat": 3.4711,
+                              "step_size": 60,
+                              "type": "parking_time",
+                              "vat": 21
+                            }
+                          ],
+                          "restrictions": null
+                        }
+                      ],
+                      "external_id": "1ce1b5797e6f339e32e1aa68b4f5de12a8de52c1e7638ff74e85e63c25af6ec2",
+                      "last_updated": "2025-07-23T23:34:00.000Z",
+                      "partner": "Elli",
+                      "partner_id": "b467d74e-cca7-11ed-a1b8-42010aa40fc0",
+                      "product": {
+                        "currency": "EUR",
+                        "description": "Für sorgenfreies Laden zu Festpreisen",
+                        "name": "Premium",
+                        "subscription_fee_excl_vat": 14.8678,
+                        "subscription_type": "monthly",
+                        "type": "msp"
+                      }
+                    },
+                    {
+                      "elements": [
+                        {
+                          "components": [
+                            {
+                              "price_excl_vat": 0.4545,
+                              "step_size": 1,
+                              "type": "energy",
+                              "vat": 21
+                            },
+                            {
+                              "price_excl_vat": 3.4711,
+                              "step_size": 60,
+                              "type": "parking_time",
+                              "vat": 21
+                            }
+                          ],
+                          "restrictions": null
+                        }
+                      ],
+                      "external_id": "d23f8d258278a34d676a1af4bc8979618b389ff35897cbc8cdf7faa7ad94943e",
+                      "last_updated": "2025-07-22T20:23:36.000Z",
+                      "partner": "Škoda",
+                      "partner_id": "b48d3638-cca7-11ed-9377-42010aa40fc0",
+                      "product": {
+                        "currency": "EUR",
+                        "description": "Unsere besten Preise fürs Laden bei regelmäßiger Nutzung.",
+                        "name": "Charge Faster",
+                        "subscription_fee_excl_vat": 12.3884,
+                        "subscription_type": "monthly",
+                        "type": "msp"
+                      }
+                    },
+                    {
+                      "elements": [
+                        {
+                          "components": [
+                            {
+                              "price_excl_vat": 0.5124,
+                              "step_size": 1,
+                              "type": "energy",
+                              "vat": 21
+                            }
+                          ],
+                          "restrictions": null
+                        }
+                      ],
+                      "external_id": "fef7bd9e3800fcde94ba15b89fb101361294ce8cb7eb9cccc5594a8ebb93bbb1",
+                      "last_updated": "2025-07-14T14:34:35.000Z",
+                      "partner": "EWE Go",
+                      "partner_id": "a0019af6-cca7-11ed-86da-42010aa40fc0",
+                      "product": {
+                        "currency": "EUR",
+                        "description": "",
+                        "name": "EWE Go",
+                        "subscription_fee_excl_vat": 0,
+                        "subscription_type": "not_applicable",
+                        "type": "msp"
+                      }
+                    },
+                    {
+                      "elements": [
+                        {
+                          "components": [
+                            {
+                              "price_excl_vat": 0.405,
+                              "step_size": 1,
+                              "type": "energy",
+                              "vat": 21
+                            },
+                            {
+                              "price_excl_vat": 0.0826,
+                              "step_size": 60,
+                              "type": "parking_time",
+                              "vat": 21
+                            }
+                          ],
+                          "restrictions": {
+                            "day_of_week": [],
+                            "emsp_contract_date": null,
+                            "end_date": null,
+                            "end_time": null,
+                            "maximum_current": null,
+                            "maximum_duration": null,
+                            "maximum_kwh": null,
+                            "maximum_power": null,
+                            "maximum_price": null,
+                            "minimum_current": null,
+                            "minimum_duration": 10800,
+                            "minimum_kwh": null,
+                            "minimum_power": null,
+                            "minimum_price": null,
+                            "overstay_battery_percentage": null,
+                            "overstay_time": null,
+                            "reservation": null,
+                            "start_date": null,
+                            "start_time": null
+                          }
+                        }
+                      ],
+                      "external_id": "0787ac557a36ea18206e66f84ff37bb294e18b93abb27e8b9c4cc5ef6b1861af",
+                      "last_updated": "2025-04-06T21:18:56.000Z",
+                      "partner": "Maingau Energie",
+                      "partner_id": "a09d3434-cca7-11ed-a8b4-42010aa40fc0",
+                      "product": {
+                        "currency": "EUR",
+                        "description": "Customers who have an active car electricity contract with MAINGAU",
+                        "name": "Special Price",
+                        "subscription_fee_excl_vat": 0,
+                        "subscription_type": "not_applicable",
+                        "type": "msp"
+                      }
+                    },
+                    {
+                      "elements": [
+                        {
+                          "components": [
+                            {
+                              "price_excl_vat": 0.4653,
+                              "step_size": 1,
+                              "type": "energy",
+                              "vat": 21
+                            }
+                          ],
+                          "restrictions": null
+                        }
+                      ],
+                      "external_id": "195698749f8dd498b5d682d9c4a0c5c3d56092943e732df8c9ac953779b5d8cf",
+                      "last_updated": "2025-07-22T17:32:37.000Z",
+                      "partner": "Octopus Electroverse",
+                      "partner_id": "adbb1c80-cca7-11ed-a94e-42010aa40fc0",
+                      "product": {
+                        "currency": "EUR",
+                        "description": "Charging App and Card",
+                        "name": "Octopus Energy",
+                        "subscription_fee_excl_vat": 0,
+                        "subscription_type": "not_applicable",
+                        "type": "msp"
+                      }
+                    },
+                    {
+                      "elements": [
+                        {
+                          "components": [
+                            {
+                              "price_excl_vat": 0.4298,
+                              "step_size": 1,
+                              "type": "energy",
+                              "vat": 21
+                            },
+                            {
+                              "price_excl_vat": 4.9587,
+                              "step_size": 60,
+                              "type": "time",
+                              "vat": 21
+                            }
+                          ],
+                          "restrictions": {
+                            "day_of_week": [],
+                            "emsp_contract_date": null,
+                            "end_date": null,
+                            "end_time": null,
+                            "maximum_current": null,
+                            "maximum_duration": null,
+                            "maximum_kwh": null,
+                            "maximum_power": null,
+                            "maximum_price": null,
+                            "minimum_current": null,
+                            "minimum_duration": 21600,
+                            "minimum_kwh": null,
+                            "minimum_power": null,
+                            "minimum_price": null,
+                            "overstay_battery_percentage": null,
+                            "overstay_time": null,
+                            "reservation": null,
+                            "start_date": null,
+                            "start_time": null
+                          }
+                        },
+                        {
+                          "components": [
+                            {
+                              "price_excl_vat": 0.4298,
+                              "step_size": 1,
+                              "type": "energy",
+                              "vat": 21
+                            }
+                          ],
+                          "restrictions": null
+                        }
+                      ],
+                      "external_id": "52566f0f8d68fc684a40f5025787ac4ec3e6f81595ef5ee73fb802c953832e08",
+                      "last_updated": "2025-02-06T19:09:43.000Z",
+                      "partner": "LichtBlick eMobility GmbH",
+                      "partner_id": "44183632-8dcc-11ee-9966-42010aa40fc0",
+                      "product": {
+                        "currency": "EUR",
+                        "description": "No blocking fee at the charging stations of Hamburger Energiewerke Mobil GmbH",
+                        "name": "Non customer - Charging tariff L",
+                        "subscription_fee_excl_vat": 0,
+                        "subscription_type": "not_applicable",
+                        "type": "msp"
+                      }
+                    },
+                    {
+                      "elements": [
+                        {
+                          "components": [
+                            {
+                              "price_excl_vat": 0.5115,
+                              "step_size": 1,
+                              "type": "energy",
+                              "vat": 21
+                            }
+                          ],
+                          "restrictions": null
+                        }
+                      ],
+                      "external_id": "404824f00a5e05bfb9e151a9891b0273941b1413133d437288176aef4564449a",
+                      "last_updated": "2025-07-08T19:22:26.000Z",
+                      "partner": "Plugsurfing",
+                      "partner_id": "c55b3620-58ad-11ef-b8a5-42010aa400b8",
+                      "product": {
+                        "currency": "EUR",
+                        "description": "",
+                        "name": "Plugsurfing",
+                        "subscription_fee_excl_vat": 0,
+                        "subscription_type": "not_applicable",
+                        "type": "msp"
+                      }
+                    },
+                    {
+                      "elements": [
+                        {
+                          "components": [
+                            {
+                              "price_excl_vat": 0.2925,
+                              "step_size": 1,
+                              "type": "energy",
+                              "vat": 21
+                            },
+                            {
+                              "price_excl_vat": 0.2562,
+                              "step_size": 1,
+                              "type": "flat",
+                              "vat": 21
+                            }
+                          ],
+                          "restrictions": null
+                        }
+                      ],
+                      "external_id": "0a950e6fe4e898a30839f8b89498f25be65569fc92b21fef511286bc2d6770ef",
+                      "last_updated": "2025-07-22T00:12:17.000Z",
+                      "partner": "E-Flux",
+                      "partner_id": "a5076fe4-cca7-11ed-9d3b-42010aa40fc0",
+                      "product": {
+                        "currency": "EUR",
+                        "description": "",
+                        "name": "Flex Charge Card",
+                        "subscription_fee_excl_vat": 8.2562,
+                        "subscription_type": "one_off",
+                        "type": "msp"
+                      }
+                    },
+                    {
+                      "elements": [
+                        {
+                          "components": [
+                            {
+                              "price_excl_vat": 0.4711,
+                              "step_size": 1,
+                              "type": "energy",
+                              "vat": 21
+                            },
+                            {
+                              "price_excl_vat": 0.3223,
+                              "step_size": 1,
+                              "type": "flat",
+                              "vat": 21
+                            }
+                          ],
+                          "restrictions": null
+                        }
+                      ],
+                      "external_id": "2ed75d2f95ec87546be8db48c080862e32577bb1e7c3790e00562b55f9d12629",
+                      "last_updated": "2025-02-14T10:44:22.000Z",
+                      "partner": "MKB brandstof",
+                      "partner_id": "a1b905f0-cca7-11ed-8269-42010aa40fc0",
+                      "product": {
+                        "currency": "EUR",
+                        "description": "Without subscription",
+                        "name": "MKB brandstof",
+                        "subscription_fee_excl_vat": 0,
+                        "subscription_type": "not_applicable",
+                        "type": "msp"
+                      }
+                    },
+                    {
+                      "elements": [
+                        {
+                          "components": [
+                            {
+                              "price_excl_vat": 0.2727,
+                              "step_size": 1,
+                              "type": "energy",
+                              "vat": 21
+                            }
+                          ],
+                          "restrictions": null
+                        }
+                      ],
+                      "external_id": "6924ba9afd9e941224ebe3216ad94660d62f0ce52c4cb85ec69bb6a34872a181",
+                      "last_updated": "2025-07-22T00:20:06.000Z",
+                      "partner": "E-Flux",
+                      "partner_id": "a5076fe4-cca7-11ed-9d3b-42010aa40fc0",
+                      "product": {
+                        "currency": "EUR",
+                        "description": "",
+                        "name": "Comfort Charge Card",
+                        "subscription_fee_excl_vat": 2.6694,
+                        "subscription_type": "monthly",
+                        "type": "msp"
+                      }
+                    },
+                    {
+                      "elements": [
+                        {
+                          "components": [
+                            {
+                              "price_excl_vat": 0.2727,
+                              "step_size": 1,
+                              "type": "energy",
+                              "vat": 21
+                            }
+                          ],
+                          "restrictions": null
+                        }
+                      ],
+                      "external_id": "eb6233a34603f34d0725377225dffe20e9c69b01f09bf147c2d8539c743e3612",
+                      "last_updated": "2025-07-12T22:33:19.000Z",
+                      "partner": "ChargePoint",
+                      "partner_id": "9f7bbe7c-cca7-11ed-b5f6-42010aa40fc0",
+                      "product": {
+                        "currency": "EUR",
+                        "description": "",
+                        "name": "be.ENERGISED",
+                        "subscription_fee_excl_vat": 0,
+                        "subscription_type": "not_applicable",
+                        "type": "msp"
+                      }
+                    },
+                    {
+                      "elements": [
+                        {
+                          "components": [
+                            {
+                              "price_excl_vat": 0.405,
+                              "step_size": 1,
+                              "type": "energy",
+                              "vat": 21
+                            },
+                            {
+                              "price_excl_vat": 3.4711,
+                              "step_size": 60,
+                              "type": "parking_time",
+                              "vat": 21
+                            }
+                          ],
+                          "restrictions": null
+                        }
+                      ],
+                      "external_id": "42af9c70fa7f13244c12bebae6963dd65470c550dd36a27dfa988b53ce12741a",
+                      "last_updated": "2025-07-23T20:16:40.000Z",
+                      "partner": "Seat",
+                      "partner_id": "b48e1dbe-cca7-11ed-bb81-42010aa40fc0",
+                      "product": {
+                        "currency": "EUR",
+                        "description": "Ideal für regelmäßiges Schnellladen auf Reisen zum Bestpreis",
+                        "name": "Premium",
+                        "subscription_fee_excl_vat": 14.8678,
+                        "subscription_type": "monthly",
+                        "type": "msp"
+                      }
+                    },
+                    {
+                      "elements": [
+                        {
+                          "components": [
+                            {
+                              "price_excl_vat": 0.545,
+                              "step_size": 1,
+                              "type": "energy",
+                              "vat": 21
+                            },
+                            {
+                              "price_excl_vat": 0.1,
+                              "step_size": 1,
+                              "type": "flat",
+                              "vat": 21
+                            }
+                          ],
+                          "restrictions": null
+                        }
+                      ],
+                      "external_id": "ff68c6f32a0c098d4176333356f09ab0fbf7b4cf2b487af0ef0134d9ed826c1c",
+                      "last_updated": "2025-03-11T19:21:54.000Z",
+                      "partner": "EDI",
+                      "partner_id": "1983b360-eabf-11ee-81fa-42010aa400b8",
+                      "product": {
+                        "currency": "EUR",
+                        "description": "Subscription",
+                        "name": "Charging Card",
+                        "subscription_fee_excl_vat": 0,
+                        "subscription_type": "not_applicable",
+                        "type": "msp"
+                      }
+                    },
+                    {
+                      "elements": [
+                        {
+                          "components": [
+                            {
+                              "price_excl_vat": 0.4711,
+                              "step_size": 1,
+                              "type": "energy",
+                              "vat": 21
+                            }
+                          ],
+                          "restrictions": null
+                        }
+                      ],
+                      "external_id": "7fb439224163a314868133156dba1c9eef7cb19b8168b84e10d66c7c68f1b985",
+                      "last_updated": "2025-02-14T10:38:50.000Z",
+                      "partner": "MKB brandstof",
+                      "partner_id": "a1b905f0-cca7-11ed-8269-42010aa40fc0",
+                      "product": {
+                        "currency": "EUR",
+                        "description": "",
+                        "name": "MKB brandstof Laadpas",
+                        "subscription_fee_excl_vat": 7.6,
+                        "subscription_type": "monthly",
+                        "type": "msp"
+                      }
+                    },
+                    {
+                      "elements": [
+                        {
+                          "components": [
+                            {
+                              "price_excl_vat": 0.4215,
+                              "step_size": 1,
+                              "type": "energy",
+                              "vat": 21
+                            }
+                          ],
+                          "restrictions": null
+                        },
+                        {
+                          "components": [
+                            {
+                              "price_excl_vat": 0.4215,
+                              "step_size": 1,
+                              "type": "energy",
+                              "vat": 21
+                            },
+                            {
+                              "price_excl_vat": 4.9587,
+                              "step_size": 60,
+                              "type": "time",
+                              "vat": 21
+                            }
+                          ],
+                          "restrictions": {
+                            "day_of_week": [],
+                            "emsp_contract_date": null,
+                            "end_date": null,
+                            "end_time": null,
+                            "maximum_current": null,
+                            "maximum_duration": null,
+                            "maximum_kwh": null,
+                            "maximum_power": null,
+                            "maximum_price": null,
+                            "minimum_current": null,
+                            "minimum_duration": 21600,
+                            "minimum_kwh": null,
+                            "minimum_power": null,
+                            "minimum_price": null,
+                            "overstay_battery_percentage": null,
+                            "overstay_time": null,
+                            "reservation": null,
+                            "start_date": null,
+                            "start_time": null
+                          }
+                        }
+                      ],
+                      "external_id": "fa87ae01df8cda649a0a2188cca80de19cc0938f2e3aa4adad350f5c2d9b27c2",
+                      "last_updated": "2025-02-06T10:26:38.000Z",
+                      "partner": "LichtBlick eMobility GmbH",
+                      "partner_id": "44183632-8dcc-11ee-9966-42010aa40fc0",
+                      "product": {
+                        "currency": "EUR",
+                        "description": "No blocking fee at the charging stations of Hamburger Energiewerke Mobil GmbH",
+                        "name": "LichtBlick Customer - Charging tariff L",
+                        "subscription_fee_excl_vat": 0,
+                        "subscription_type": "not_applicable",
+                        "type": "msp"
+                      }
+                    },
+                    {
+                      "elements": [
+                        {
+                          "components": [
+                            {
+                              "price_excl_vat": 0.27,
+                              "step_size": 1,
+                              "type": "energy",
+                              "vat": 21
+                            }
+                          ],
+                          "restrictions": null
+                        }
+                      ],
+                      "external_id": "99b7c55975a230eb87a88c5228c3d8952f5dcf26479084387ba28c13bfc885d6",
+                      "last_updated": "2025-07-22T22:38:40.000Z",
+                      "partner": "Shell Recharge",
+                      "partner_id": "9f305284-cca7-11ed-95a1-42010aa40fc0",
+                      "product": {
+                        "currency": "EUR",
+                        "description": "",
+                        "name": "Shell Recharge recharge card",
+                        "subscription_fee_excl_vat": 0,
+                        "subscription_type": "not_applicable",
+                        "type": "cpo_subscription"
+                      }
+                    },
+                    {
+                      "elements": [
+                        {
+                          "components": [
+                            {
+                              "price_excl_vat": 0.4876,
+                              "step_size": 1,
+                              "type": "energy",
+                              "vat": 21
+                            }
+                          ],
+                          "restrictions": null
+                        },
+                        {
+                          "components": [
+                            {
+                              "price_excl_vat": 0.4876,
+                              "step_size": 1,
+                              "type": "energy",
+                              "vat": 21
+                            },
+                            {
+                              "price_excl_vat": 4.9587,
+                              "step_size": 60,
+                              "type": "time",
+                              "vat": 21
+                            }
+                          ],
+                          "restrictions": {
+                            "day_of_week": [],
+                            "emsp_contract_date": null,
+                            "end_date": null,
+                            "end_time": null,
+                            "maximum_current": null,
+                            "maximum_duration": null,
+                            "maximum_kwh": null,
+                            "maximum_power": null,
+                            "maximum_price": null,
+                            "minimum_current": null,
+                            "minimum_duration": 21600,
+                            "minimum_kwh": null,
+                            "minimum_power": null,
+                            "minimum_price": null,
+                            "overstay_battery_percentage": null,
+                            "overstay_time": null,
+                            "reservation": null,
+                            "start_date": null,
+                            "start_time": null
+                          }
+                        }
+                      ],
+                      "external_id": "5da97ad500577a870a2f537beee805f203a151a3ff74645d0b01411dce3a1ae4",
+                      "last_updated": "2025-02-06T10:17:24.000Z",
+                      "partner": "LichtBlick eMobility GmbH",
+                      "partner_id": "44183632-8dcc-11ee-9966-42010aa40fc0",
+                      "product": {
+                        "currency": "EUR",
+                        "description": "No blocking fee at the charging stations of Hamburger Energiewerke Mobil GmbH",
+                        "name": "Non customer - Charging tariff S",
+                        "subscription_fee_excl_vat": 0,
+                        "subscription_type": "not_applicable",
+                        "type": "msp"
+                      }
+                    },
+                    {
+                      "elements": [
+                        {
+                          "components": [
+                            {
+                              "price_excl_vat": 0.438,
+                              "step_size": 1,
+                              "type": "energy",
+                              "vat": 21
+                            }
+                          ],
+                          "restrictions": null
+                        }
+                      ],
+                      "external_id": "530a8f2a48d15304cc86500a8b5e90d9ac32f7da8bd87a96a0cf8db1c542e39d",
+                      "last_updated": "2024-12-23T08:36:31.000Z",
+                      "partner": "enviaM",
+                      "partner_id": "9f99f8ec-cca7-11ed-8d25-42010aa40fc0",
+                      "product": {
+                        "currency": "EUR",
+                        "description": "For regular charging on the go -Additional parking fees apply if the respective charging station operator charges a parking fee",
+                        "name": "Subscription - More",
+                        "subscription_fee_excl_vat": 0,
+                        "subscription_type": "not_applicable",
+                        "type": "msp"
+                      }
+                    },
+                    {
+                      "elements": [
+                        {
+                          "components": [
+                            {
+                              "price_excl_vat": 0.4463,
+                              "step_size": 1,
+                              "type": "energy",
+                              "vat": 21
+                            },
+                            {
+                              "price_excl_vat": 0.3223,
+                              "step_size": 1,
+                              "type": "flat",
+                              "vat": 21
+                            }
+                          ],
+                          "restrictions": null
+                        }
+                      ],
+                      "external_id": "ec7b4b6003623256692b1020626915387be697022ef92d9773a2320a0979abfb",
+                      "last_updated": "2025-07-22T23:39:24.000Z",
+                      "partner": "Eneco",
+                      "partner_id": "9f3e3700-cca7-11ed-a810-42010aa40fc0",
+                      "product": {
+                        "currency": "EUR",
+                        "description": "Eneco eMobility, Parking Fees after 1 hour for DC and 3 hours for AC",
+                        "name": "Eneco eMobility",
+                        "subscription_fee_excl_vat": 2.4793,
+                        "subscription_type": "monthly",
+                        "type": "msp"
+                      }
+                    },
+                    {
+                      "elements": [
+                        {
+                          "components": [
+                            {
+                              "price_excl_vat": 0.4793,
+                              "step_size": 1,
+                              "type": "energy",
+                              "vat": 21
+                            }
+                          ],
+                          "restrictions": null
+                        },
+                        {
+                          "components": [
+                            {
+                              "price_excl_vat": 0.4793,
+                              "step_size": 1,
+                              "type": "energy",
+                              "vat": 21
+                            },
+                            {
+                              "price_excl_vat": 4.9587,
+                              "step_size": 60,
+                              "type": "time",
+                              "vat": 21
+                            }
+                          ],
+                          "restrictions": {
+                            "day_of_week": [],
+                            "emsp_contract_date": null,
+                            "end_date": null,
+                            "end_time": null,
+                            "maximum_current": null,
+                            "maximum_duration": null,
+                            "maximum_kwh": null,
+                            "maximum_power": null,
+                            "maximum_price": null,
+                            "minimum_current": null,
+                            "minimum_duration": 21600,
+                            "minimum_kwh": null,
+                            "minimum_power": null,
+                            "minimum_price": null,
+                            "overstay_battery_percentage": null,
+                            "overstay_time": null,
+                            "reservation": null,
+                            "start_date": null,
+                            "start_time": null
+                          }
+                        }
+                      ],
+                      "external_id": "4b0ec3223b438dd2f7b2b7d9aa12587bf16c291b219cf4569b5ab1378bdd2513",
+                      "last_updated": "2025-04-22T09:39:49.000Z",
+                      "partner": "LichtBlick eMobility GmbH",
+                      "partner_id": "44183632-8dcc-11ee-9966-42010aa40fc0",
+                      "product": {
+                        "currency": "EUR",
+                        "description": "No blocking fee at the charging stations of Hamburger Energiewerke Mobil GmbH",
+                        "name": "LichtBlick Customer - Charging tariff S",
+                        "subscription_fee_excl_vat": 0,
+                        "subscription_type": "not_applicable",
+                        "type": "msp"
+                      }
+                    },
+                    {
+                      "elements": [
+                        {
+                          "components": [
+                            {
+                              "price_excl_vat": 0.405,
+                              "step_size": 1,
+                              "type": "energy",
+                              "vat": 21
+                            },
+                            {
+                              "price_excl_vat": 3.4711,
+                              "step_size": 60,
+                              "type": "parking_time",
+                              "vat": 21
+                            }
+                          ],
+                          "restrictions": null
+                        }
+                      ],
+                      "external_id": "7e66b65897d80c172d31b79189258f2449c9404bbda81cf51476a6c6cce652c8",
+                      "last_updated": "2025-07-23T23:39:27.000Z",
+                      "partner": "Škoda",
+                      "partner_id": "b48d3638-cca7-11ed-9377-42010aa40fc0",
+                      "product": {
+                        "currency": "EUR",
+                        "description": "Für häufiges Laden - überall Festpreise",
+                        "name": "Charge Premium",
+                        "subscription_fee_excl_vat": 14.8678,
+                        "subscription_type": "monthly",
+                        "type": "msp"
+                      }
+                    },
+                    {
+                      "elements": [
+                        {
+                          "components": [
+                            {
+                              "price_excl_vat": 0.465,
+                              "step_size": 1,
+                              "type": "energy",
+                              "vat": 21
+                            },
+                            {
+                              "price_excl_vat": 0,
+                              "step_size": 60,
+                              "type": "time",
+                              "vat": 21
+                            },
+                            {
+                              "price_excl_vat": 0,
+                              "step_size": 60,
+                              "type": "parking_time",
+                              "vat": 21
+                            }
+                          ],
+                          "restrictions": null
+                        }
+                      ],
+                      "external_id": "d5001ac71c06c6527c8d80adcbed8612437c97f50957d20d4012046ba9e99a2e",
+                      "last_updated": "2024-11-24T00:07:53.000Z",
+                      "partner": "Multi Tank Card",
+                      "partner_id": "a1a7f6d4-cca7-11ed-a003-42010aa40fc0",
+                      "product": {
+                        "currency": "EUR",
+                        "description": "Energy",
+                        "name": "Energy",
+                        "subscription_fee_excl_vat": 0,
+                        "subscription_type": "not_applicable",
+                        "type": "msp"
+                      }
+                    },
+                    {
+                      "elements": [
+                        {
+                          "components": [
+                            {
+                              "price_excl_vat": 0.5702,
+                              "step_size": 1,
+                              "type": "energy",
+                              "vat": 21
+                            }
+                          ],
+                          "restrictions": null
+                        }
+                      ],
+                      "external_id": "cc834d84b8464fd37e530842394d77f7036b46ca3c61d11a4ab508802c41eed0",
+                      "last_updated": "2025-07-18T21:18:56.000Z",
+                      "partner": "Škoda",
+                      "partner_id": "b48d3638-cca7-11ed-9377-42010aa40fc0",
+                      "product": {
+                        "currency": "EUR",
+                        "description": "Für gelegentliches Laden ohne monatliche Gebühr.",
+                        "name": "Charge Free",
+                        "subscription_fee_excl_vat": 0,
+                        "subscription_type": "monthly",
+                        "type": "msp"
+                      }
+                    },
+                    {
+                      "elements": [
+                        {
+                          "components": [
+                            {
+                              "price_excl_vat": 0.4876,
+                              "step_size": 1,
+                              "type": "energy",
+                              "vat": 21
+                            }
+                          ],
+                          "restrictions": null
+                        }
+                      ],
+                      "external_id": "2ee5e3b4e2fa47b9129615c2d79eaeebdb642ece1321c0462c6eb1d073c15e2d",
+                      "last_updated": "2025-01-02T15:16:33.000Z",
+                      "partner": "enviaM",
+                      "partner_id": "9f99f8ec-cca7-11ed-8d25-42010aa40fc0",
+                      "product": {
+                        "currency": "EUR",
+                        "description": "For occasional charging on the go",
+                        "name": "Subscription - Light",
+                        "subscription_fee_excl_vat": 0,
+                        "subscription_type": "not_applicable",
+                        "type": "msp"
+                      }
+                    },
+                    {
+                      "elements": [
+                        {
+                          "components": [
+                            {
+                              "price_excl_vat": 0.405,
+                              "step_size": 1,
+                              "type": "energy",
+                              "vat": 21
+                            },
+                            {
+                              "price_excl_vat": 3.4711,
+                              "step_size": 60,
+                              "type": "parking_time",
+                              "vat": 21
+                            }
+                          ],
+                          "restrictions": null
+                        }
+                      ],
+                      "external_id": "cf6632a85a48a9738248410c1dec840d56c41dc8582675de076e29b9e277a39b",
+                      "last_updated": "2025-07-23T23:31:55.000Z",
+                      "partner": "AUDI",
+                      "partner_id": "a71a630e-cca7-11ed-a826-42010aa40fc0",
+                      "product": {
+                        "currency": "EUR",
+                        "description": "Ein Jahr lang ohne Grundgebühr!",
+                        "name": "Audi charging pro",
+                        "subscription_fee_excl_vat": 14.8678,
+                        "subscription_type": "monthly",
+                        "type": "msp"
+                      }
+                    },
+                    {
+                      "elements": [
+                        {
+                          "components": [
+                            {
+                              "price_excl_vat": 0.405,
+                              "step_size": 1,
+                              "type": "energy",
+                              "vat": 21
+                            }
+                          ],
+                          "restrictions": null
+                        }
+                      ],
+                      "external_id": "976d8d46c0e37e0f8c391882a6929b9128cf99b77aac685a50419eb84b589ce5",
+                      "last_updated": "2025-07-24T01:28:39.000Z",
+                      "partner": "Seat",
+                      "partner_id": "b48e1dbe-cca7-11ed-bb81-42010aa40fc0",
+                      "product": {
+                        "currency": "EUR",
+                        "description": "Unsere besten Preise fürs Laden bei regelmäßiger Nutzung.",
+                        "name": "Power",
+                        "subscription_fee_excl_vat": 12.3884,
+                        "subscription_type": "monthly",
+                        "type": "msp"
+                      }
+                    },
+                    {
+                      "elements": [
+                        {
+                          "components": [
+                            {
+                              "price_excl_vat": 0.4008,
+                              "step_size": 1,
+                              "type": "energy",
+                              "vat": 21
+                            }
+                          ],
+                          "restrictions": null
+                        }
+                      ],
+                      "external_id": "eb6c28714ad87f29ccb7b9e77a3c4b6bfb171bccb4ce12c6d0cc8eb69486a987",
+                      "last_updated": "2025-04-30T15:20:15.000Z",
+                      "partner": "Ecotap",
+                      "partner_id": "9f0ba54c-cca7-11ed-963a-42010aa40fc0",
+                      "product": {
+                        "currency": "EUR",
+                        "description": "",
+                        "name": "Ecotap",
+                        "subscription_fee_excl_vat": 0,
+                        "subscription_type": "not_applicable",
+                        "type": "msp"
+                      }
+                    },
+                    {
+                      "elements": [
+                        {
+                          "components": [
+                            {
+                              "price_excl_vat": 0.5702,
+                              "step_size": 1,
+                              "type": "energy",
+                              "vat": 21
+                            }
+                          ],
+                          "restrictions": null
+                        }
+                      ],
+                      "external_id": "2c665ce577437f1e7936d42f79c3037bb3b744cb9525503230fae3d1b207e372",
+                      "last_updated": "2025-07-22T20:26:33.000Z",
+                      "partner": "Seat",
+                      "partner_id": "b48e1dbe-cca7-11ed-bb81-42010aa40fc0",
+                      "product": {
+                        "currency": "EUR",
+                        "description": "Keine monatliche Gebühr, für gelegentliches Laden im gesamten Netz",
+                        "name": "Free",
+                        "subscription_fee_excl_vat": 0,
+                        "subscription_type": "monthly",
+                        "type": "msp"
+                      }
+                    },
+                    {
+                      "elements": [
+                        {
+                          "components": [
+                            {
+                              "price_excl_vat": 0.2727,
+                              "step_size": 1,
+                              "type": "energy",
+                              "vat": 21
+                            }
+                          ],
+                          "restrictions": null
+                        }
+                      ],
+                      "external_id": "89365f5be31c7bf39750dbe5957208c2de0160ff090433f27e996f645b9c0897",
+                      "last_updated": "2024-06-09T00:45:40.000Z",
+                      "partner": "Community by Shell Recharge",
+                      "partner_id": "af8b42a6-cca7-11ed-a105-42010aa40fc0",
+                      "product": {
+                        "currency": "EUR",
+                        "description": "Adhoc price",
+                        "name": "Adhoc Price",
+                        "subscription_fee_excl_vat": 0,
+                        "subscription_type": "not_applicable",
+                        "type": "ad_hoc"
+                      }
+                    }
+                  ],
+                  "standard": "IEC_62196_T2",
+                  "tariff": [
+                    {
+                      "country_code": null,
+                      "currency": "EUR",
+                      "elements": [
+                        {
+                          "price_components": [
+                            {
+                              "price": 0.27,
+                              "step_size": 1,
+                              "type": "ENERGY",
+                              "vat": 0
+                            }
+                          ],
+                          "restrictions": []
+                        }
+                      ],
+                      "end_date_time": null,
+                      "energy_mix": null,
+                      "id": "62d0af64f9bab1fda80fea39",
+                      "last_updated": "2023-09-15T07:41:44.000Z",
+                      "max_price": null,
+                      "min_price": null,
+                      "party_id": null,
+                      "start_date_time": null,
+                      "tariff_alt_text": [],
+                      "tariff_alt_url": null,
+                      "type": null
+                    }
+                  ],
+                  "terms_and_conditions": null
+                }
+              ],
+              "coordinates": {
+                "latitude": null,
+                "longitude": null
+              },
+              "cpo_external_id": null,
+              "evse_id": "NL*TNM*E04001487*0",
+              "floor_level": null,
+              "images": [],
+              "last_updated": "2025-07-24T00:49:27.000Z",
+              "parking_cost": null,
+              "parking_restrictions": null,
+              "physical_reference": "04001487",
+              "status": "AVAILABLE",
+              "status_schedule": [],
+              "uid": "04001487_1"
+            }
+          ],
+          "external_id": "291ced3e-89d4-11ed-ba98-42010aa4000b",
+          "facilities": [
+            "NATURE",
+            "RESTAURANT",
+            "MUSEUM",
+            "CAFE",
+            "HOTEL",
+            "MALL",
+            "SUPERMARKET",
+            "RECREATION_AREA"
+          ],
+          "heavy_vehicles_properties": {
+            "allows_dangerous_goods": null,
+            "allows_overnight_parking": null,
+            "allows_rigid_vehicles": null,
+            "facilities": [],
+            "is_dedicated": false,
+            "is_drive_through": null,
+            "is_trailer_accessible": null
+          },
+          "heavy_vehicles_restrictions": {
+            "allowed_types_EU": ["N1"],
+            "height": null,
+            "length": null,
+            "mass": null,
+            "width": null
+          },
+          "id": "63ea293ba4951b7f605791eb",
+          "images": [],
+          "last_updated": "2025-07-24T00:49:27.000Z",
+          "location": {
+            "coordinates": [4.89104604, 52.37316716],
+            "type": "Point"
+          },
+          "location_category": "shop",
+          "name": "Community by Shell Recharge Nieuwezijds Voorburgwal 147",
+          "opening_times": {
+            "exceptional_closings": [],
+            "exceptional_openings": [],
+            "regular_hours": [
+              {
+                "period_begin": null,
+                "period_end": null,
+                "weekday": 1
+              },
+              {
+                "period_begin": null,
+                "period_end": null,
+                "weekday": 2
+              },
+              {
+                "period_begin": null,
+                "period_end": null,
+                "weekday": 3
+              },
+              {
+                "period_begin": null,
+                "period_end": null,
+                "weekday": 4
+              },
+              {
+                "period_begin": null,
+                "period_end": null,
+                "weekday": 5
+              },
+              {
+                "period_begin": null,
+                "period_end": null,
+                "weekday": 6
+              },
+              {
+                "period_begin": null,
+                "period_end": null,
+                "weekday": 7
+              }
+            ],
+            "twentyfourseven": false
+          },
+          "operator": {
+            "id": "6236511a89ece637c44c1aca",
+            "name": "Community by Shell Recharge"
+          },
+          "owner": {
+            "id": "6236511a89ece637c44c1aca",
+            "name": "Community by Shell Recharge"
+          },
+          "parking_type": "ON_STREET",
+          "party_id": null,
+          "physical_address": {
+            "city": "Amsterdam",
+            "continent": "EU",
+            "country": "NL",
+            "county": null,
+            "formatted_address": [
+              "Nieuwezijds Voorburgwal, 147, 1012 RJ",
+              "Amsterdam",
+              "Netherlands"
+            ],
+            "municipality": null,
+            "number": "147",
+            "postal_code": "1012 RJ",
+            "state_province": null,
+            "street": "Nieuwezijds Voorburgwal"
+          },
+          "postal_code": "1012 RJ",
+          "power": {
+            "22": {
+              "total": 1,
+              "available": 1
+            }
+          },
+          "predicted_occupancy": [],
+          "realtime": false,
+          "related_locations": [
+            {
+              "latitude": "52.3736059",
+              "longitude": "4.8904782",
+              "name": {
+                "language": "nl",
+                "text": "ta toru (Restaurant)"
+              }
+            },
+            {
+              "latitude": "52.3725559",
+              "longitude": "4.8910089",
+              "name": {
+                "language": "nl",
+                "text": "Frites Huys (Fast food)"
+              }
+            },
+            {
+              "latitude": "52.3725793",
+              "longitude": "4.8912975",
+              "name": {
+                "language": "nl",
+                "text": "La Boca (Restaurant)"
+              }
+            },
+            {
+              "latitude": "52.3725959",
+              "longitude": "4.8915763",
+              "name": {
+                "language": "nl",
+                "text": "La Piazza (Restaurant)"
+              }
+            },
+            {
+              "latitude": "52.3725149",
+              "longitude": "4.8910962",
+              "name": {
+                "language": "nl",
+                "text": "Burger Bistro (Restaurant)"
+              }
+            }
+          ],
+          "reliability_score": null,
+          "roaming": [
+            {
+              "android_app_link": null,
+              "card": "Ecotap",
+              "ema_id": [],
+              "emsp": "Ecotap",
+              "ios_app_link": null,
+              "partner_id": "9f0ba54c-cca7-11ed-963a-42010aa40fc0"
+            },
+            {
+              "android_app_link": "https://play.google.com/store/apps/details?id=com.repower.plugnroll",
+              "card": "Plug'n Roll",
+              "ema_id": ["CH-REP"],
+              "emsp": "Plug'n Roll",
+              "ios_app_link": "https://apps.apple.com/ch/app/plugn-roll/id1122979339",
+              "partner_id": "9f0cab18-cca7-11ed-8eae-42010aa40fc0"
+            },
+            {
+              "android_app_link": null,
+              "card": "",
+              "ema_id": [],
+              "emsp": "CenEnergy",
+              "ios_app_link": null,
+              "partner_id": "9f23c910-cca7-11ed-9525-42010aa40fc0"
+            },
+            {
+              "android_app_link": "https://play.google.com/store/apps/details?id=com.thenewmotion.thenewmotion",
+              "card": "Shell Recharge",
+              "ema_id": [
+                "BE-TNM",
+                "NL-TNM",
+                "LU-TNM",
+                "BE-SHL",
+                "NL-SHL",
+                "LU-SHL",
+                "BE-SFS",
+                "NL-SFS",
+                "LU-SFS",
+                "LU-TNM",
+                "NL-TNM",
+                "NL-TNM",
+                "BE-TNM",
+                "ES-TNM",
+                "NO-TNM",
+                "IT-TNM",
+                "SE-TNM",
+                "DK-TNM",
+                "FR-TNM",
+                "GB-TNM",
+                "GB-TNM",
+                "IE-TNM",
+                "AT-SHE",
+                "AT-TNM"
+              ],
+              "emsp": "Shell Recharge",
+              "ios_app_link": "https://apps.apple.com/nl/app/shell-recharge/id549121633",
+              "partner_id": "9f305284-cca7-11ed-95a1-42010aa40fc0"
+            },
+            {
+              "android_app_link": "https://play.google.com/store/apps/details?id=com.enbw.ev",
+              "card": "EnBW mobility+",
+              "ema_id": ["DE-NBW"],
+              "emsp": "EnBW",
+              "ios_app_link": "https://apps.apple.com/de/app/enbw-mobility/id1232210521",
+              "partner_id": "9f315698-cca7-11ed-8d6b-42010aa40fc0"
+            },
+            {
+              "android_app_link": "https://play.google.com/store/apps/details?id=com.plugsurfing.nissan",
+              "card": "Nissan Charge",
+              "ema_id": ["DE-0PS"],
+              "emsp": "Nissan",
+              "ios_app_link": "https://apps.apple.com/gb/app/nissan-charge-ev-charging/id1445661114",
+              "partner_id": "9f33a362-cca7-11ed-80b9-42010aa40fc0"
+            },
+            {
+              "android_app_link": "https://play.google.com/store/apps/details?id=com.everon.evdriver.hey",
+              "card": "EVBox Charge",
+              "ema_id": ["BE-EVB", "NL-EVB", "LU-EVB", "IT-EVB", "FR-EVB", "GB-EVB"],
+              "emsp": "EVBox",
+              "ios_app_link": "https://apps.apple.com/nl/app/evbox-charge/id1439775428",
+              "partner_id": "9f3b3316-cca7-11ed-aa76-42010aa40fc0"
+            },
+            {
+              "android_app_link": "https://play.google.com/store/apps/details?id=com.afrogleap.eneco.myeneco&hl=en&gl=US",
+              "card": "Eneco",
+              "ema_id": ["NL-FLW", "NL-ENE", "BE-FLW", "LU-FLW", "BE-ENE", "LU-ENE"],
+              "emsp": "Eneco",
+              "ios_app_link": "https://apps.apple.com/nl/app/eneco/id827734058",
+              "partner_id": "9f3e3700-cca7-11ed-a810-42010aa40fc0"
+            },
+            {
+              "android_app_link": "https://play.google.com/store/apps/details?id=lu.enovos.electric",
+              "card": "Enodrive",
+              "ema_id": [],
+              "emsp": "Enovos",
+              "ios_app_link": "https://apps.apple.com/app/enodrive/id1533767518",
+              "partner_id": "9f43e33a-cca7-11ed-a473-42010aa40fc0"
+            },
+            {
+              "android_app_link": "https://play.google.com/store/apps/details?id=nl.vandebron.charging",
+              "card": "Vandebron",
+              "ema_id": ["NL-VDB"],
+              "emsp": "Vandebron",
+              "ios_app_link": "https://apps.apple.com/nl/app/slim-laden/id1247424900",
+              "partner_id": "9f6c5a4a-cca7-11ed-93a8-42010aa40fc0"
+            },
+            {
+              "android_app_link": null,
+              "card": "ChargePoint",
+              "ema_id": [
+                "NL-ALD",
+                "BE-ALD",
+                "LU-ALD",
+                "NL-CPI",
+                "BE-CPI",
+                "ES-CPI",
+                "IT-CPI",
+                "SE-CPI",
+                "FR-CPI",
+                "GB-CPI",
+                "IE-CPI",
+                "AT-CPI",
+                "DE-CPI",
+                "AT-CPI",
+                "AT-HTB"
+              ],
+              "emsp": "ChargePoint",
+              "ios_app_link": null,
+              "partner_id": "9f7bbe7c-cca7-11ed-b5f6-42010aa40fc0"
+            },
+            {
+              "android_app_link": "https://play.google.com/store/apps/details?id=com.fleetcor.travelcard&pli=1",
+              "card": "Travelcard Laadpas",
+              "ema_id": ["NL-TCE", "NL-TBE", "NL-TDE", "NL-TLU"],
+              "emsp": "Travel Card",
+              "ios_app_link": "https://apps.apple.com/nl/app/travelcard-app/id1634433556",
+              "partner_id": "9f819f18-cca7-11ed-80b4-42010aa40fc0"
+            },
+            {
+              "android_app_link": null,
+              "card": "",
+              "ema_id": ["DE-ENV"],
+              "emsp": "enviaM",
+              "ios_app_link": null,
+              "partner_id": "9f99f8ec-cca7-11ed-8d25-42010aa40fc0"
+            },
+            {
+              "android_app_link": "https://play.google.com/store/apps/details?id=de.ewe.emobility",
+              "card": "EWE Go",
+              "ema_id": ["DE-WAY"],
+              "emsp": "EWE Go",
+              "ios_app_link": "https://apps.apple.com/app/punktladung/id1195599772",
+              "partner_id": "a0019af6-cca7-11ed-86da-42010aa40fc0"
+            },
+            {
+              "android_app_link": "https://play.google.com/store/apps/details?id=de.chargecloud.maingau",
+              "card": "EinfachStromLaden",
+              "ema_id": ["DE-MEG"],
+              "emsp": "Maingau Energie",
+              "ios_app_link": "https://play.google.com/store/apps/details?id=de.chargecloud.maingau",
+              "partner_id": "a09d3434-cca7-11ed-a8b4-42010aa40fc0"
+            },
+            {
+              "android_app_link": "https://play.google.com/store/apps/details?id=com.freshmile.charge",
+              "card": "Freshmile Pass",
+              "ema_id": ["FR-FR1"],
+              "emsp": "Freshmile",
+              "ios_app_link": "https://apps.apple.com/fr/app/freshmile-charge/id1010662805",
+              "partner_id": "a145d846-cca7-11ed-a0dc-42010aa40fc0"
+            },
+            {
+              "android_app_link": "https://play.google.com/store/apps/details?id=com.digitalchargingsolutions.chargenow.bmw",
+              "card": "BMW Charging",
+              "ema_id": [],
+              "emsp": "BMW",
+              "ios_app_link": "https://apps.apple.com/de/app/bmw-charging/id1031680597",
+              "partner_id": "a15be7f8-cca7-11ed-a7db-42010aa40fc0"
+            },
+            {
+              "android_app_link": null,
+              "card": "",
+              "ema_id": ["NL-AVI"],
+              "emsp": "AVIA",
+              "ios_app_link": null,
+              "partner_id": "a15cb3a4-cca7-11ed-a02c-42010aa40fc0"
+            },
+            {
+              "android_app_link": "https://play.google.com/store/apps/details?id=com.outsystemsenterprise.mtc.MoveMove",
+              "card": "MoveMove",
+              "ema_id": ["NL-MTE", "NL-MTC"],
+              "emsp": "Multi Tank Card",
+              "ios_app_link": "https://apps.apple.com/nl/app/movemove/id1375987226",
+              "partner_id": "a1a7f6d4-cca7-11ed-a003-42010aa40fc0"
+            },
+            {
+              "android_app_link": null,
+              "card": "",
+              "ema_id": [],
+              "emsp": "MKB brandstof",
+              "ios_app_link": null,
+              "partner_id": "a1b905f0-cca7-11ed-8269-42010aa40fc0"
+            },
+            {
+              "android_app_link": "https://play.google.com/store/apps/details?id=com.toyota.oneapp.eu",
+              "card": "MyToyota",
+              "ema_id": ["DE-TDG"],
+              "emsp": "Toyota",
+              "ios_app_link": "https://apps.apple.com/app/id1617623127",
+              "partner_id": "a20671d2-cca7-11ed-bc4f-42010aa40fc0"
+            },
+            {
+              "android_app_link": null,
+              "card": "",
+              "ema_id": [],
+              "emsp": "Volvo",
+              "ios_app_link": null,
+              "partner_id": "a2f73950-cca7-11ed-b70d-42010aa40fc0"
+            },
+            {
+              "android_app_link": "https://play.google.com/store/apps/details?id=com.volkswagen.weconnect",
+              "card": "Volkswagen App",
+              "ema_id": [],
+              "emsp": "Volkswagen",
+              "ios_app_link": "https://apps.apple.com/de/app/id1517566572",
+              "partner_id": "a3013e28-cca7-11ed-a9b3-42010aa40fc0"
+            },
+            {
+              "android_app_link": "https://play.google.com/store/apps/details?id=com.digitalchargingsolutions.kia&hl=nl",
+              "card": "Kia Charge",
+              "ema_id": [],
+              "emsp": "Kia Hypercharge ",
+              "ios_app_link": "https://apps.apple.com/gb/app/kia-charge/id1504048621",
+              "partner_id": "a31a0b24-cca7-11ed-a807-42010aa40fc0"
+            },
+            {
+              "android_app_link": null,
+              "card": "",
+              "ema_id": ["DE-CON"],
+              "emsp": "GP Joule Connect GmbH",
+              "ios_app_link": null,
+              "partner_id": "a37cec62-cca7-11ed-b989-42010aa40fc0"
+            },
+            {
+              "android_app_link": "https://play.google.com/store/apps/details?id=com.dufercoenergia.dmobility",
+              "card": "D-Mobility",
+              "ema_id": [],
+              "emsp": "Duferco Energia",
+              "ios_app_link": "https://apps.apple.com/it/app/d-mobility/id1233588185",
+              "partner_id": "a3ebb9d0-cca7-11ed-a0ed-42010aa40fc0"
+            },
+            {
+              "android_app_link": "https://play.google.com/store/apps/details?id=com.eon.emobility",
+              "card": "E.ON Drive",
+              "ema_id": ["IT-EON", "GB-EON", "DE-EON", "DE-EDR", "HU-EON", "PL-FPK"],
+              "emsp": "E.ON Drive",
+              "ios_app_link": "https://apps.apple.com/de/app/drive-on/id1465865928",
+              "partner_id": "a458ddee-cca7-11ed-9cfe-42010aa40fc0"
+            },
+            {
+              "android_app_link": "https://play.google.com/store/apps/details?id=com.eflux.ev",
+              "card": "E-Flux",
+              "ema_id": ["NL-EFL", "BE-EFL", "LU-EFL"],
+              "emsp": "E-Flux",
+              "ios_app_link": "https://apps.apple.com/app/e-flux-ev/id1488299113",
+              "partner_id": "a5076fe4-cca7-11ed-9d3b-42010aa40fc0"
+            },
+            {
+              "android_app_link": "https://play.google.com/store/apps/details?id=com.renault.zesmartcharge&hl=en&gl=US",
+              "card": "Mobilize charge pass",
+              "ema_id": ["FR-E05"],
+              "emsp": "Renault",
+              "ios_app_link": "https://apps.apple.com/nl/app/mobilize-smart-charge/id1284448091",
+              "partner_id": "a5da9c34-cca7-11ed-97ca-42010aa40fc0"
+            },
+            {
+              "android_app_link": "https://play.google.com/store/apps/details?id=de.myaudi.mobile.assistant",
+              "card": "Audi e-tron Charging Service",
+              "ema_id": ["DE-AUC"],
+              "emsp": "AUDI",
+              "ios_app_link": "https://apps.apple.com/app/myaudi/id440464115",
+              "partner_id": "a71a630e-cca7-11ed-a826-42010aa40fc0"
+            },
+            {
+              "android_app_link": "https://play.google.com/store/apps/details?id=com.chargemap_beta.android",
+              "card": "Chargemap Pass",
+              "ema_id": [],
+              "emsp": "Chargemap",
+              "ios_app_link": "https://apps.apple.com/app/chargemap-charging-stations/id438176982",
+              "partner_id": "a8cee3fa-cca7-11ed-9f12-42010aa40fc0"
+            },
+            {
+              "android_app_link": null,
+              "card": "",
+              "ema_id": ["DE-MBC"],
+              "emsp": "Mercedes",
+              "ios_app_link": null,
+              "partner_id": "a93f3844-cca7-11ed-9f85-42010aa40fc0"
+            },
+            {
+              "android_app_link": null,
+              "card": "Aral Pulse Fuel & Charge Ladekarte",
+              "ema_id": ["DE-BPE", "NL-BPE"],
+              "emsp": "Aral Pulse",
+              "ios_app_link": null,
+              "partner_id": "a958f202-cca7-11ed-b980-42010aa40fc0"
+            },
+            {
+              "android_app_link": "https://play.google.com/store/apps/details?id=eu.optimile.mobiflow.MobilityApp",
+              "card": "Mobiflow",
+              "ema_id": ["BE-OPT"],
+              "emsp": "Mobiflow",
+              "ios_app_link": "https://apps.apple.com/be/app/mobiflow/id1247533064",
+              "partner_id": "a96dddb6-cca7-11ed-b650-42010aa40fc0"
+            },
+            {
+              "android_app_link": "https://play.google.com/store/apps/details?id=com.digitalchargingsolutions.hyundai",
+              "card": "Charge myHyundai",
+              "ema_id": ["GB-HYU"],
+              "emsp": "Hyundai",
+              "ios_app_link": "https://apps.apple.com/app/id1504048610",
+              "partner_id": "ab0921b2-cca7-11ed-bac6-42010aa40fc0"
+            },
+            {
+              "android_app_link": null,
+              "card": "",
+              "ema_id": ["FR-SE1"],
+              "emsp": "stations-e",
+              "ios_app_link": null,
+              "partner_id": "ab14b90a-cca7-11ed-9e01-42010aa40fc0"
+            },
+            {
+              "android_app_link": null,
+              "card": "NEXTCHARGE card",
+              "ema_id": [],
+              "emsp": "NextCharge",
+              "ios_app_link": null,
+              "partner_id": "ab2e4fbe-cca7-11ed-8a5f-42010aa40fc0"
+            },
+            {
+              "android_app_link": null,
+              "card": "Corpay Card",
+              "ema_id": [],
+              "emsp": "Corpay",
+              "ios_app_link": null,
+              "partner_id": "abcc0358-cca7-11ed-93ed-42010aa40fc0"
+            },
+            {
+              "android_app_link": "https://play.google.com/store/apps/details?id=com.digitalchargingsolutions.b2c&hl=nl&gl=US",
+              "card": "ChargeNow Laadkaart",
+              "ema_id": [],
+              "emsp": "Digital Charging Solutions",
+              "ios_app_link": "https://apps.apple.com/gb/app/charge-now/id1553255617",
+              "partner_id": "acd96056-cca7-11ed-a5a8-42010aa40fc0"
+            },
+            {
+              "android_app_link": null,
+              "card": "",
+              "ema_id": ["ES-ZUN"],
+              "emsp": "Zunder",
+              "ios_app_link": null,
+              "partner_id": "adae86fa-cca7-11ed-8943-42010aa40fc0"
+            },
+            {
+              "android_app_link": null,
+              "card": "Octopus Electroverse",
+              "ema_id": ["GB-OCT", "IE-OCT"],
+              "emsp": "Octopus Electroverse",
+              "ios_app_link": null,
+              "partner_id": "adbb1c80-cca7-11ed-a94e-42010aa40fc0"
+            },
+            {
+              "android_app_link": null,
+              "card": "",
+              "ema_id": ["NL-CON", "BE-CON"],
+              "emsp": "ConnectNed",
+              "ios_app_link": null,
+              "partner_id": "adc314a8-cca7-11ed-89de-42010aa40fc0"
+            },
+            {
+              "android_app_link": null,
+              "card": "",
+              "ema_id": [],
+              "emsp": "JLR Charging",
+              "ios_app_link": null,
+              "partner_id": "b138a08a-cca7-11ed-a1b7-42010aa40fc0"
+            },
+            {
+              "android_app_link": null,
+              "card": "APP - Zapmap: EV charging in the UK ",
+              "ema_id": [],
+              "emsp": "ZapMap",
+              "ios_app_link": null,
+              "partner_id": "b1b2027c-cca7-11ed-981a-42010aa40fc0"
+            },
+            {
+              "android_app_link": null,
+              "card": "",
+              "ema_id": ["BE-TAP", "NL-TAP"],
+              "emsp": "Tap Electric",
+              "ios_app_link": null,
+              "partner_id": "b45512bc-cca7-11ed-a833-42010aa40fc0"
+            },
+            {
+              "android_app_link": null,
+              "card": "Elli",
+              "ema_id": [],
+              "emsp": "Elli",
+              "ios_app_link": null,
+              "partner_id": "b467d74e-cca7-11ed-a1b8-42010aa40fc0"
+            },
+            {
+              "android_app_link": null,
+              "card": "MyŠkoda",
+              "ema_id": [],
+              "emsp": "Škoda",
+              "ios_app_link": null,
+              "partner_id": "b48d3638-cca7-11ed-9377-42010aa40fc0"
+            },
+            {
+              "android_app_link": "https://play.google.com/store/apps/details?id=com.seat.easycharging&hl=en&gl=US",
+              "card": "SEAT Easy Charging app",
+              "ema_id": [],
+              "emsp": "Seat",
+              "ios_app_link": "https://apps.apple.com/gb/app/easy-charging/id1478278224",
+              "partner_id": "b48e1dbe-cca7-11ed-bb81-42010aa40fc0"
+            },
+            {
+              "android_app_link": null,
+              "card": "CHARGE&FUEL CARD ",
+              "ema_id": [],
+              "emsp": "LOGPAY",
+              "ios_app_link": null,
+              "partner_id": "78477ee8-ef0e-11ed-a7eb-42010aa40fc0"
+            },
+            {
+              "android_app_link": null,
+              "card": "LichtBlick",
+              "ema_id": ["DE-BDP"],
+              "emsp": "LichtBlick eMobility GmbH",
+              "ios_app_link": null,
+              "partner_id": "44183632-8dcc-11ee-9966-42010aa40fc0"
+            },
+            {
+              "android_app_link": null,
+              "card": "D'Ieteren Energy",
+              "ema_id": [],
+              "emsp": "EDI",
+              "ios_app_link": null,
+              "partner_id": "1983b360-eabf-11ee-81fa-42010aa400b8"
+            },
+            {
+              "android_app_link": "https://play.google.com/store/apps/details?id=com.lexus.oneapp.eu",
+              "card": "Lexus Electrified",
+              "ema_id": [],
+              "emsp": "Lexus",
+              "ios_app_link": "https://apps.apple.com/app/id1618744308",
+              "partner_id": "5ca14b0a-eb58-11ee-bb94-42010aa400b8"
+            },
+            {
+              "android_app_link": null,
+              "card": "Subaru care",
+              "ema_id": [],
+              "emsp": "Subaru",
+              "ios_app_link": null,
+              "partner_id": "d2647eb6-ec4d-11ee-acf2-42010aa400b8"
+            },
+            {
+              "android_app_link": null,
+              "card": "",
+              "ema_id": ["DE-8PS"],
+              "emsp": "Plugsurfing",
+              "ios_app_link": null,
+              "partner_id": "c55b3620-58ad-11ef-b8a5-42010aa400b8"
+            },
+            {
+              "android_app_link": null,
+              "card": "Polestar Charge",
+              "ema_id": [],
+              "emsp": "Polestar",
+              "ios_app_link": null,
+              "partner_id": "f782e4d6-9782-11ef-8cfc-42010aa400b8"
+            }
+          ],
+          "speed": "slow",
+          "state": null,
+          "status": "free",
+          "suboperator": {
+            "id": "6236511a89ece637c44c1aca",
+            "name": "Community by Shell Recharge"
+          },
+          "support_phone_number": "+(31)-(88)-0109500",
+          "time_zone": "Europe/Amsterdam",
+          "vehicle_restrictions": {
+            "height": null,
+            "length": null,
+            "mass": null,
+            "width": null
+          }
+        }
+      }
+    }
+  }
+}

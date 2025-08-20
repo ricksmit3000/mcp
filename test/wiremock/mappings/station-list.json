@@ -1,0 +1,166 @@
+{
+  "request": {
+    "method": "POST",
+    "url": "/graphql",
+    "bodyPatterns": [{ "contains": "stationList(" }]
+  },
+  "response": {
+    "status": 200,
+    "jsonBody": {
+      "data": {
+        "list": [
+          {
+            "id": "5e9476420edd6469d1a1bce7",
+            "name": "NLD, Henry Woodstraat 60, 7558 CP, Hengelo",
+            "country_code": "NL",
+            "party_id": null,
+            "location": {
+              "type": "Point",
+              "coordinates": [6.82858858, 52.28504804]
+            },
+            "speed": "slow",
+            "operator": {
+              "id": "5e9475cb0edd64c323a1b7eb",
+              "name": "Allego"
+            }
+          },
+          {
+            "id": "5e9476400edd64a9cda1bcd4",
+            "name": "NLD, Bonkenhavestraat 174, Zwolle",
+            "country_code": "NL",
+            "party_id": null,
+            "location": {
+              "type": "Point",
+              "coordinates": [6.04042642, 52.53701201]
+            },
+            "speed": "slow",
+            "operator": {
+              "id": "5e9475cb0edd64c323a1b7eb",
+              "name": "Allego"
+            }
+          },
+          {
+            "id": "5e94761f0edd641a54a1bb00",
+            "name": "Madernolaan 1 - 1",
+            "country_code": "NL",
+            "party_id": null,
+            "location": {
+              "type": "Point",
+              "coordinates": [5.4599009, 51.46668068]
+            },
+            "speed": "slow",
+            "operator": {
+              "id": "66a204bd15c98b4bf4595e25",
+              "name": "Qwello Benelux BV"
+            }
+          },
+          {
+            "id": "5e9476100edd648203a1ba58",
+            "name": "Bergschot 322 - 1",
+            "country_code": "NL",
+            "party_id": null,
+            "location": {
+              "type": "Point",
+              "coordinates": [4.8227097, 51.59226226]
+            },
+            "speed": "slow",
+            "operator": {
+              "id": "66a204bd15c98b4bf4595e25",
+              "name": "Qwello Benelux BV"
+            }
+          },
+          {
+            "id": "5e9476410edd64aa04a1bcd9",
+            "name": "Schimmelpenninckkade 2, 3813 AD, Amersfoort",
+            "country_code": "NL",
+            "party_id": null,
+            "location": {
+              "type": "Point",
+              "coordinates": [5.38569769, 52.1595035]
+            },
+            "speed": "slow",
+            "operator": {
+              "id": "5e9475cb0edd64c323a1b7eb",
+              "name": "Allego"
+            }
+          },
+          {
+            "id": "5e9476410edd6450d4a1bcd7",
+            "name": "NLD, Maastricht, Boschstraat 80",
+            "country_code": "NL",
+            "party_id": null,
+            "location": {
+              "type": "Point",
+              "coordinates": [5.68999999, 50.85298798]
+            },
+            "speed": "slow",
+            "operator": {
+              "id": "5e9475cb0edd64c323a1b7eb",
+              "name": "Allego"
+            }
+          },
+          {
+            "id": "5e9476390edd64f253a1bc87",
+            "name": "NL*NUO*EALF*0061374*2",
+            "country_code": "NL",
+            "party_id": null,
+            "location": {
+              "type": "Point",
+              "coordinates": [4.87077377, 51.69495195]
+            },
+            "speed": "slow",
+            "operator": {
+              "id": "62da03b2732c1ca4b59d8a41",
+              "name": "Vattenfall InCharge"
+            }
+          },
+          {
+            "id": "5e9476400edd644963a1bcd2",
+            "name": "Ingrid Mariegaarde 24, 3824 BM, Amersfoort",
+            "country_code": "NL",
+            "party_id": null,
+            "location": {
+              "type": "Point",
+              "coordinates": [5.37427727, 52.19713413]
+            },
+            "speed": "slow",
+            "operator": {
+              "id": "5e9475cb0edd64c323a1b7eb",
+              "name": "Allego"
+            }
+          },
+          {
+            "id": "5e94761b0edd6419a9a1badf",
+            "name": "Zwanenveld 5301 - 1",
+            "country_code": "NL",
+            "party_id": null,
+            "location": {
+              "type": "Point",
+              "coordinates": [5.79899799, 51.82414614]
+            },
+            "speed": "slow",
+            "operator": {
+              "id": "66a204bd15c98b4bf4595e25",
+              "name": "Qwello Benelux BV"
+            }
+          },
+          {
+            "id": "5e9476430edd640210a1bcef",
+            "name": "NLD, Merwestraat 30, 3361 HL, Sliedrecht",
+            "country_code": "NL",
+            "party_id": null,
+            "location": {
+              "type": "Point",
+              "coordinates": [4.76891091, 51.81814214]
+            },
+            "speed": "slow",
+            "operator": {
+              "id": "5e9475cb0edd64c323a1b7eb",
+              "name": "Allego"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

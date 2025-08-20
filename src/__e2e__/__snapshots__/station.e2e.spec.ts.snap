@@ -1,0 +1,1848 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`Chargetrip MCP -> stations should return a list of 10 stations: station_list 1`] = `
+{
+  "content": [
+    {
+      "text": "Here is the response of the API for the list:",
+      "type": "text",
+    },
+    {
+      "text": "- **NLD, Henry Woodstraat 60, 7558 CP, Hengelo** (station ID: 5e9476420edd6469d1a1bce7) has the following details:
+	- **Country Code**: NL
+	- **Party ID**: Not specified
+	- **Location**: [6.82858858, 52.28504804]
+	- **Speed**: slow
+	- **Operator**: Allego (ID: 5e9475cb0edd64c323a1b7eb)
+- **NLD, Bonkenhavestraat 174, Zwolle** (station ID: 5e9476400edd64a9cda1bcd4) has the following details:
+	- **Country Code**: NL
+	- **Party ID**: Not specified
+	- **Location**: [6.04042642, 52.53701201]
+	- **Speed**: slow
+	- **Operator**: Allego (ID: 5e9475cb0edd64c323a1b7eb)
+- **Madernolaan 1 - 1** (station ID: 5e94761f0edd641a54a1bb00) has the following details:
+	- **Country Code**: NL
+	- **Party ID**: Not specified
+	- **Location**: [5.4599009, 51.46668068]
+	- **Speed**: slow
+	- **Operator**: Qwello Benelux BV (ID: 66a204bd15c98b4bf4595e25)
+- **Bergschot 322 - 1** (station ID: 5e9476100edd648203a1ba58) has the following details:
+	- **Country Code**: NL
+	- **Party ID**: Not specified
+	- **Location**: [4.8227097, 51.59226226]
+	- **Speed**: slow
+	- **Operator**: Qwello Benelux BV (ID: 66a204bd15c98b4bf4595e25)
+- **Schimmelpenninckkade 2, 3813 AD, Amersfoort** (station ID: 5e9476410edd64aa04a1bcd9) has the following details:
+	- **Country Code**: NL
+	- **Party ID**: Not specified
+	- **Location**: [5.38569769, 52.1595035]
+	- **Speed**: slow
+	- **Operator**: Allego (ID: 5e9475cb0edd64c323a1b7eb)
+- **NLD, Maastricht, Boschstraat 80** (station ID: 5e9476410edd6450d4a1bcd7) has the following details:
+	- **Country Code**: NL
+	- **Party ID**: Not specified
+	- **Location**: [5.68999999, 50.85298798]
+	- **Speed**: slow
+	- **Operator**: Allego (ID: 5e9475cb0edd64c323a1b7eb)
+- **NL*NUO*EALF*0061374*2** (station ID: 5e9476390edd64f253a1bc87) has the following details:
+	- **Country Code**: NL
+	- **Party ID**: Not specified
+	- **Location**: [4.87077377, 51.69495195]
+	- **Speed**: slow
+	- **Operator**: Vattenfall InCharge (ID: 62da03b2732c1ca4b59d8a41)
+- **Ingrid Mariegaarde 24, 3824 BM, Amersfoort** (station ID: 5e9476400edd644963a1bcd2) has the following details:
+	- **Country Code**: NL
+	- **Party ID**: Not specified
+	- **Location**: [5.37427727, 52.19713413]
+	- **Speed**: slow
+	- **Operator**: Allego (ID: 5e9475cb0edd64c323a1b7eb)
+- **Zwanenveld 5301 - 1** (station ID: 5e94761b0edd6419a9a1badf) has the following details:
+	- **Country Code**: NL
+	- **Party ID**: Not specified
+	- **Location**: [5.79899799, 51.82414614]
+	- **Speed**: slow
+	- **Operator**: Qwello Benelux BV (ID: 66a204bd15c98b4bf4595e25)
+- **NLD, Merwestraat 30, 3361 HL, Sliedrecht** (station ID: 5e9476430edd640210a1bcef) has the following details:
+	- **Country Code**: NL
+	- **Party ID**: Not specified
+	- **Location**: [4.76891091, 51.81814214]
+	- **Speed**: slow
+	- **Operator**: Allego (ID: 5e9475cb0edd64c323a1b7eb)",
+      "type": "text",
+    },
+    {
+      "text": "Here is the query that was used to fetch the list:",
+      "type": "text",
+    },
+    {
+      "text": "Query: "query StationList(
+  $size: Int
+  $page: Int
+  $search: String
+	$filter: StationListFilter 
+) {
+  list: stationList(
+    size: $size
+    page: $page
+    search: $search
+    filter: $filter
+  ) {
+    id
+    name
+    country_code
+    party_id
+    location {
+      type
+      coordinates
+    }
+    speed
+    operator {
+      id
+      name
+    }
+  }
+}"
+Variables: "{
+  "size": 10
+}"",
+      "type": "text",
+    },
+  ],
+}
+`;
+
+exports[`Chargetrip MCP -> stations should return a list of stations around Amsterdam: station_around 1`] = `
+{
+  "content": [
+    {
+      "text": "Here is the response of the API for the list:",
+      "type": "text",
+    },
+    {
+      "text": "- **Community by Shell Recharge Nieuwezijds Voorburgwal 147** (station ID: 63ea293ba4951b7f605791eb) has the following details:
+	- **Country Code**: NL
+	- **Party ID**: Not specified
+	- **Location**: [4.89104604, 52.37316716]
+	- **Speed**: slow
+	- **Operator**: Community by Shell Recharge (ID: 6236511a89ece637c44c1aca)
+- **NH Grand Hotel Krasnapolsky - Dam 9 1012JS Amsterdam** (station ID: 634b6c91f669c522b60c0c77) has the following details:
+	- **Country Code**: NL
+	- **Party ID**: Not specified
+	- **Location**: [4.89438038, 52.37273073]
+	- **Speed**: slow
+	- **Operator**: Eneco (ID: 5e9a7005bf761c02e3166997)
+- **P21 AMS lader** (station ID: 6356014a27555af188bc6b93) has the following details:
+	- **Country Code**: NL
+	- **Party ID**: Not specified
+	- **Location**: [4.893005, 52.37163063]
+	- **Speed**: slow
+	- **Operator**: Allego (ID: 5e9475cb0edd64c323a1b7eb)
+- **Q-Park Amsterdam de Bijenkorf** (station ID: 67f3fd11b09c6a2458bcf0d9) has the following details:
+	- **Country Code**: NL
+	- **Party ID**: Not specified
+	- **Location**: [4.89512812, 52.3739039]
+	- **Speed**: slow
+	- **Operator**: Q-Park Netherlands (ID: 67b35250e46944a49a7b215c)
+- **Paleisstraat 14** (station ID: 5e9a710abf761c6dea167960) has the following details:
+	- **Country Code**: NL
+	- **Party ID**: Not specified
+	- **Location**: [4.88924124, 52.37228528]
+	- **Speed**: slow
+	- **Operator**: EQUANS (ID: 62a037da6473aef26c312d51)
+- **Van Leeuwen Nes 76** (station ID: 65f42d623d3971880703d0e8) has the following details:
+	- **Country Code**: NL
+	- **Party ID**: Not specified
+	- **Location**: [4.89339839, 52.37097897]
+	- **Speed**: slow
+	- **Operator**: Van Leeuwen (ID: 5e9a82babf761c4dd31727dc)
+- **Oudezijds Voorburgwal 266** (station ID: 664c719ce1dcb3d385f8faf9) has the following details:
+	- **Country Code**: NL
+	- **Party ID**: Not specified
+	- **Location**: [4.89516216, 52.37142242]
+	- **Speed**: slow
+	- **Operator**: EQUANS (ID: 62a037da6473aef26c312d51)
+- **Singel 214** (station ID: 6601441321ac25fac76c10c7) has the following details:
+	- **Country Code**: NL
+	- **Party ID**: Not specified
+	- **Location**: [4.88872172, 52.37362862]
+	- **Speed**: slow
+	- **Operator**: EQUANS (ID: 62a037da6473aef26c312d51)
+- **Community by Shell Recharge Beursstraat 39** (station ID: 67657edee02947a25c33db6f) has the following details:
+	- **Country Code**: NL
+	- **Party ID**: Not specified
+	- **Location**: [4.8958008, 52.3744014]
+	- **Speed**: fast
+	- **Operator**: Community by Shell Recharge (ID: 6236511a89ece637c44c1aca)
+- **Singel 250** (station ID: 609e6b76aaddcde6b08c32b5) has the following details:
+	- **Country Code**: NL
+	- **Party ID**: Not specified
+	- **Location**: [4.88842242, 52.37293293]
+	- **Speed**: slow
+	- **Operator**: EQUANS (ID: 62a037da6473aef26c312d51)",
+      "type": "text",
+    },
+    {
+      "text": "Here is the query that was used to fetch the list:",
+      "type": "text",
+    },
+    {
+      "text": "Query: "query StationAround(
+  $size: Int
+  $page: Int
+  $search: String
+	$filter: StationAroundFilter 
+) {
+  list: stationAround(
+    size: $size
+    page: $page
+    search: $search
+    filter: $filter
+  ) {
+    id
+    name
+    country_code
+    party_id
+    location {
+      type
+      coordinates
+    }
+    speed
+    operator {
+      id
+      name
+    }
+  }
+}"
+Variables: "{
+  "filter": {
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        4.8924534,
+        52.3730796
+      ]
+    },
+    "distance": 1000
+  }
+}"",
+      "type": "text",
+    },
+  ],
+}
+`;
+
+exports[`Chargetrip MCP -> stations should return all details for station with id \`63ea293ba4951b7f605791eb\`: station_by_id 1`] = `
+{
+  "content": [
+    {
+      "text": "Here is the response of the API for the station:",
+      "type": "text",
+    },
+    {
+      "text": "**Community by Shell Recharge Nieuwezijds Voorburgwal 147** (charging station ID: _63ea293ba4951b7f605791eb_) has the following details:
+- **Party ID**: Not specified
+- **Country Code**: NL
+- **Address**:
+	- **Continent**: EU
+	- **Country**: NL
+	- **City**: Amsterdam
+	- **Street**: Nieuwezijds Voorburgwal
+	- **Number of street**: 147
+	- **Postal code**: 1012 RJ
+- **Access type**: Public
+- **Coordinates**: [4.89104604, 52.37316716]
+- **Elevation**: 12 kilometer
+- **Last Updated**: 2025-07-24T00:49:27.000Z
+- **Location Category**: shop
+- **Facilities**: NATURE, RESTAURANT, MUSEUM, CAFE, HOTEL, MALL, SUPERMARKET, RECREATION_AREA
+- **Amenities**:
+	- 5 parks
+	- 5 restaurants
+	- 5 museums
+	- 5 coffees
+	- 5 hotels
+	- 5 shoppings
+	- 5 bathrooms
+	- 5 supermarkets
+	- 5 playgrounds
+	- 5 pharmacys
+- **Heavy Vehicles Properties**:
+	- Does not allow Dangerous Goods
+	- Does not allow Overnight Parking
+	- Does not allow Rigid Vehicles
+	- Is not dedicated
+	- Is not drive through
+	- Is not trailer accessible
+- **Heavy Vehicles Restrictions**:
+	- **European category**: N1
+- **Opening Times**:
+	- **24/7**: No
+	- **Regular hours**:
+		- **Monday**:  - 
+		- **Tuesday**:  - 
+		- **Wednesday**:  - 
+		- **Thursday**:  - 
+		- **Friday**:  - 
+		- **Saturday**:  - 
+		- **Sunday**:  - 
+- **Support Phone Number**: +(31)-(88)-0109500
+- **Charging when closed**: Yes
+- **Operator**: Community by Shell Recharge (ID: 6236511a89ece637c44c1aca)
+- **SubOperator**: Community by Shell Recharge (ID: 6236511a89ece637c44c1aca)
+- **Owner**: Community by Shell Recharge (ID: 6236511a89ece637c44c1aca)
+- **Parking Type**: ON_STREET
+- **Realtime**: No
+- **Related locations**:
+	- ta toru (Restaurant) [52.3736059, 4.8904782]
+	- Frites Huys (Fast food) [52.3725559, 4.8910089]
+	- La Boca (Restaurant) [52.3725793, 4.8912975]
+	- La Piazza (Restaurant) [52.3725959, 4.8915763]
+	- Burger Bistro (Restaurant) [52.3725149, 4.8910962]
+- **Roaming**:
+	- **Partner ID**: 9f0ba54c-cca7-11ed-963a-42010aa40fc0
+		- **EMSP**: Ecotap
+		- **Card**: Ecotap
+		- **Android App Link**: Not specified
+		- **iOS App Link**: Not specified
+	- **Partner ID**: 9f0cab18-cca7-11ed-8eae-42010aa40fc0
+		- **EMSP**: Plug'n Roll
+		- **Card**: Plug'n Roll
+		- **Android App Link**: https://play.google.com/store/apps/details?id=com.repower.plugnroll
+		- **iOS App Link**: https://apps.apple.com/ch/app/plugn-roll/id1122979339
+	- **Partner ID**: 9f23c910-cca7-11ed-9525-42010aa40fc0
+		- **EMSP**: CenEnergy
+		- **Card**: 
+		- **Android App Link**: Not specified
+		- **iOS App Link**: Not specified
+	- **Partner ID**: 9f305284-cca7-11ed-95a1-42010aa40fc0
+		- **EMSP**: Shell Recharge
+		- **Card**: Shell Recharge
+		- **Android App Link**: https://play.google.com/store/apps/details?id=com.thenewmotion.thenewmotion
+		- **iOS App Link**: https://apps.apple.com/nl/app/shell-recharge/id549121633
+	- **Partner ID**: 9f315698-cca7-11ed-8d6b-42010aa40fc0
+		- **EMSP**: EnBW
+		- **Card**: EnBW mobility+
+		- **Android App Link**: https://play.google.com/store/apps/details?id=com.enbw.ev
+		- **iOS App Link**: https://apps.apple.com/de/app/enbw-mobility/id1232210521
+	- **Partner ID**: 9f33a362-cca7-11ed-80b9-42010aa40fc0
+		- **EMSP**: Nissan
+		- **Card**: Nissan Charge
+		- **Android App Link**: https://play.google.com/store/apps/details?id=com.plugsurfing.nissan
+		- **iOS App Link**: https://apps.apple.com/gb/app/nissan-charge-ev-charging/id1445661114
+	- **Partner ID**: 9f3b3316-cca7-11ed-aa76-42010aa40fc0
+		- **EMSP**: EVBox
+		- **Card**: EVBox Charge
+		- **Android App Link**: https://play.google.com/store/apps/details?id=com.everon.evdriver.hey
+		- **iOS App Link**: https://apps.apple.com/nl/app/evbox-charge/id1439775428
+	- **Partner ID**: 9f3e3700-cca7-11ed-a810-42010aa40fc0
+		- **EMSP**: Eneco
+		- **Card**: Eneco
+		- **Android App Link**: https://play.google.com/store/apps/details?id=com.afrogleap.eneco.myeneco&hl=en&gl=US
+		- **iOS App Link**: https://apps.apple.com/nl/app/eneco/id827734058
+	- **Partner ID**: 9f43e33a-cca7-11ed-a473-42010aa40fc0
+		- **EMSP**: Enovos
+		- **Card**: Enodrive
+		- **Android App Link**: https://play.google.com/store/apps/details?id=lu.enovos.electric
+		- **iOS App Link**: https://apps.apple.com/app/enodrive/id1533767518
+	- **Partner ID**: 9f6c5a4a-cca7-11ed-93a8-42010aa40fc0
+		- **EMSP**: Vandebron
+		- **Card**: Vandebron
+		- **Android App Link**: https://play.google.com/store/apps/details?id=nl.vandebron.charging
+		- **iOS App Link**: https://apps.apple.com/nl/app/slim-laden/id1247424900
+	- **Partner ID**: 9f7bbe7c-cca7-11ed-b5f6-42010aa40fc0
+		- **EMSP**: ChargePoint
+		- **Card**: ChargePoint
+		- **Android App Link**: Not specified
+		- **iOS App Link**: Not specified
+	- **Partner ID**: 9f819f18-cca7-11ed-80b4-42010aa40fc0
+		- **EMSP**: Travel Card
+		- **Card**: Travelcard Laadpas
+		- **Android App Link**: https://play.google.com/store/apps/details?id=com.fleetcor.travelcard&pli=1
+		- **iOS App Link**: https://apps.apple.com/nl/app/travelcard-app/id1634433556
+	- **Partner ID**: 9f99f8ec-cca7-11ed-8d25-42010aa40fc0
+		- **EMSP**: enviaM
+		- **Card**: 
+		- **Android App Link**: Not specified
+		- **iOS App Link**: Not specified
+	- **Partner ID**: a0019af6-cca7-11ed-86da-42010aa40fc0
+		- **EMSP**: EWE Go
+		- **Card**: EWE Go
+		- **Android App Link**: https://play.google.com/store/apps/details?id=de.ewe.emobility
+		- **iOS App Link**: https://apps.apple.com/app/punktladung/id1195599772
+	- **Partner ID**: a09d3434-cca7-11ed-a8b4-42010aa40fc0
+		- **EMSP**: Maingau Energie
+		- **Card**: EinfachStromLaden
+		- **Android App Link**: https://play.google.com/store/apps/details?id=de.chargecloud.maingau
+		- **iOS App Link**: https://play.google.com/store/apps/details?id=de.chargecloud.maingau
+	- **Partner ID**: a145d846-cca7-11ed-a0dc-42010aa40fc0
+		- **EMSP**: Freshmile
+		- **Card**: Freshmile Pass
+		- **Android App Link**: https://play.google.com/store/apps/details?id=com.freshmile.charge
+		- **iOS App Link**: https://apps.apple.com/fr/app/freshmile-charge/id1010662805
+	- **Partner ID**: a15be7f8-cca7-11ed-a7db-42010aa40fc0
+		- **EMSP**: BMW
+		- **Card**: BMW Charging
+		- **Android App Link**: https://play.google.com/store/apps/details?id=com.digitalchargingsolutions.chargenow.bmw
+		- **iOS App Link**: https://apps.apple.com/de/app/bmw-charging/id1031680597
+	- **Partner ID**: a15cb3a4-cca7-11ed-a02c-42010aa40fc0
+		- **EMSP**: AVIA
+		- **Card**: 
+		- **Android App Link**: Not specified
+		- **iOS App Link**: Not specified
+	- **Partner ID**: a1a7f6d4-cca7-11ed-a003-42010aa40fc0
+		- **EMSP**: Multi Tank Card
+		- **Card**: MoveMove
+		- **Android App Link**: https://play.google.com/store/apps/details?id=com.outsystemsenterprise.mtc.MoveMove
+		- **iOS App Link**: https://apps.apple.com/nl/app/movemove/id1375987226
+	- **Partner ID**: a1b905f0-cca7-11ed-8269-42010aa40fc0
+		- **EMSP**: MKB brandstof
+		- **Card**: 
+		- **Android App Link**: Not specified
+		- **iOS App Link**: Not specified
+	- **Partner ID**: a20671d2-cca7-11ed-bc4f-42010aa40fc0
+		- **EMSP**: Toyota
+		- **Card**: MyToyota
+		- **Android App Link**: https://play.google.com/store/apps/details?id=com.toyota.oneapp.eu
+		- **iOS App Link**: https://apps.apple.com/app/id1617623127
+	- **Partner ID**: a2f73950-cca7-11ed-b70d-42010aa40fc0
+		- **EMSP**: Volvo
+		- **Card**: 
+		- **Android App Link**: Not specified
+		- **iOS App Link**: Not specified
+	- **Partner ID**: a3013e28-cca7-11ed-a9b3-42010aa40fc0
+		- **EMSP**: Volkswagen
+		- **Card**: Volkswagen App
+		- **Android App Link**: https://play.google.com/store/apps/details?id=com.volkswagen.weconnect
+		- **iOS App Link**: https://apps.apple.com/de/app/id1517566572
+	- **Partner ID**: a31a0b24-cca7-11ed-a807-42010aa40fc0
+		- **EMSP**: Kia Hypercharge 
+		- **Card**: Kia Charge
+		- **Android App Link**: https://play.google.com/store/apps/details?id=com.digitalchargingsolutions.kia&hl=nl
+		- **iOS App Link**: https://apps.apple.com/gb/app/kia-charge/id1504048621
+	- **Partner ID**: a37cec62-cca7-11ed-b989-42010aa40fc0
+		- **EMSP**: GP Joule Connect GmbH
+		- **Card**: 
+		- **Android App Link**: Not specified
+		- **iOS App Link**: Not specified
+	- **Partner ID**: a3ebb9d0-cca7-11ed-a0ed-42010aa40fc0
+		- **EMSP**: Duferco Energia
+		- **Card**: D-Mobility
+		- **Android App Link**: https://play.google.com/store/apps/details?id=com.dufercoenergia.dmobility
+		- **iOS App Link**: https://apps.apple.com/it/app/d-mobility/id1233588185
+	- **Partner ID**: a458ddee-cca7-11ed-9cfe-42010aa40fc0
+		- **EMSP**: E.ON Drive
+		- **Card**: E.ON Drive
+		- **Android App Link**: https://play.google.com/store/apps/details?id=com.eon.emobility
+		- **iOS App Link**: https://apps.apple.com/de/app/drive-on/id1465865928
+	- **Partner ID**: a5076fe4-cca7-11ed-9d3b-42010aa40fc0
+		- **EMSP**: E-Flux
+		- **Card**: E-Flux
+		- **Android App Link**: https://play.google.com/store/apps/details?id=com.eflux.ev
+		- **iOS App Link**: https://apps.apple.com/app/e-flux-ev/id1488299113
+	- **Partner ID**: a5da9c34-cca7-11ed-97ca-42010aa40fc0
+		- **EMSP**: Renault
+		- **Card**: Mobilize charge pass
+		- **Android App Link**: https://play.google.com/store/apps/details?id=com.renault.zesmartcharge&hl=en&gl=US
+		- **iOS App Link**: https://apps.apple.com/nl/app/mobilize-smart-charge/id1284448091
+	- **Partner ID**: a71a630e-cca7-11ed-a826-42010aa40fc0
+		- **EMSP**: AUDI
+		- **Card**: Audi e-tron Charging Service
+		- **Android App Link**: https://play.google.com/store/apps/details?id=de.myaudi.mobile.assistant
+		- **iOS App Link**: https://apps.apple.com/app/myaudi/id440464115
+	- **Partner ID**: a8cee3fa-cca7-11ed-9f12-42010aa40fc0
+		- **EMSP**: Chargemap
+		- **Card**: Chargemap Pass
+		- **Android App Link**: https://play.google.com/store/apps/details?id=com.chargemap_beta.android
+		- **iOS App Link**: https://apps.apple.com/app/chargemap-charging-stations/id438176982
+	- **Partner ID**: a93f3844-cca7-11ed-9f85-42010aa40fc0
+		- **EMSP**: Mercedes
+		- **Card**: 
+		- **Android App Link**: Not specified
+		- **iOS App Link**: Not specified
+	- **Partner ID**: a958f202-cca7-11ed-b980-42010aa40fc0
+		- **EMSP**: Aral Pulse
+		- **Card**: Aral Pulse Fuel & Charge Ladekarte
+		- **Android App Link**: Not specified
+		- **iOS App Link**: Not specified
+	- **Partner ID**: a96dddb6-cca7-11ed-b650-42010aa40fc0
+		- **EMSP**: Mobiflow
+		- **Card**: Mobiflow
+		- **Android App Link**: https://play.google.com/store/apps/details?id=eu.optimile.mobiflow.MobilityApp
+		- **iOS App Link**: https://apps.apple.com/be/app/mobiflow/id1247533064
+	- **Partner ID**: ab0921b2-cca7-11ed-bac6-42010aa40fc0
+		- **EMSP**: Hyundai
+		- **Card**: Charge myHyundai
+		- **Android App Link**: https://play.google.com/store/apps/details?id=com.digitalchargingsolutions.hyundai
+		- **iOS App Link**: https://apps.apple.com/app/id1504048610
+	- **Partner ID**: ab14b90a-cca7-11ed-9e01-42010aa40fc0
+		- **EMSP**: stations-e
+		- **Card**: 
+		- **Android App Link**: Not specified
+		- **iOS App Link**: Not specified
+	- **Partner ID**: ab2e4fbe-cca7-11ed-8a5f-42010aa40fc0
+		- **EMSP**: NextCharge
+		- **Card**: NEXTCHARGE card
+		- **Android App Link**: Not specified
+		- **iOS App Link**: Not specified
+	- **Partner ID**: abcc0358-cca7-11ed-93ed-42010aa40fc0
+		- **EMSP**: Corpay
+		- **Card**: Corpay Card
+		- **Android App Link**: Not specified
+		- **iOS App Link**: Not specified
+	- **Partner ID**: acd96056-cca7-11ed-a5a8-42010aa40fc0
+		- **EMSP**: Digital Charging Solutions
+		- **Card**: ChargeNow Laadkaart
+		- **Android App Link**: https://play.google.com/store/apps/details?id=com.digitalchargingsolutions.b2c&hl=nl&gl=US
+		- **iOS App Link**: https://apps.apple.com/gb/app/charge-now/id1553255617
+	- **Partner ID**: adae86fa-cca7-11ed-8943-42010aa40fc0
+		- **EMSP**: Zunder
+		- **Card**: 
+		- **Android App Link**: Not specified
+		- **iOS App Link**: Not specified
+	- **Partner ID**: adbb1c80-cca7-11ed-a94e-42010aa40fc0
+		- **EMSP**: Octopus Electroverse
+		- **Card**: Octopus Electroverse
+		- **Android App Link**: Not specified
+		- **iOS App Link**: Not specified
+	- **Partner ID**: adc314a8-cca7-11ed-89de-42010aa40fc0
+		- **EMSP**: ConnectNed
+		- **Card**: 
+		- **Android App Link**: Not specified
+		- **iOS App Link**: Not specified
+	- **Partner ID**: b138a08a-cca7-11ed-a1b7-42010aa40fc0
+		- **EMSP**: JLR Charging
+		- **Card**: 
+		- **Android App Link**: Not specified
+		- **iOS App Link**: Not specified
+	- **Partner ID**: b1b2027c-cca7-11ed-981a-42010aa40fc0
+		- **EMSP**: ZapMap
+		- **Card**: APP - Zapmap: EV charging in the UK 
+		- **Android App Link**: Not specified
+		- **iOS App Link**: Not specified
+	- **Partner ID**: b45512bc-cca7-11ed-a833-42010aa40fc0
+		- **EMSP**: Tap Electric
+		- **Card**: 
+		- **Android App Link**: Not specified
+		- **iOS App Link**: Not specified
+	- **Partner ID**: b467d74e-cca7-11ed-a1b8-42010aa40fc0
+		- **EMSP**: Elli
+		- **Card**: Elli
+		- **Android App Link**: Not specified
+		- **iOS App Link**: Not specified
+	- **Partner ID**: b48d3638-cca7-11ed-9377-42010aa40fc0
+		- **EMSP**: Škoda
+		- **Card**: MyŠkoda
+		- **Android App Link**: Not specified
+		- **iOS App Link**: Not specified
+	- **Partner ID**: b48e1dbe-cca7-11ed-bb81-42010aa40fc0
+		- **EMSP**: Seat
+		- **Card**: SEAT Easy Charging app
+		- **Android App Link**: https://play.google.com/store/apps/details?id=com.seat.easycharging&hl=en&gl=US
+		- **iOS App Link**: https://apps.apple.com/gb/app/easy-charging/id1478278224
+	- **Partner ID**: 78477ee8-ef0e-11ed-a7eb-42010aa40fc0
+		- **EMSP**: LOGPAY
+		- **Card**: CHARGE&FUEL CARD 
+		- **Android App Link**: Not specified
+		- **iOS App Link**: Not specified
+	- **Partner ID**: 44183632-8dcc-11ee-9966-42010aa40fc0
+		- **EMSP**: LichtBlick eMobility GmbH
+		- **Card**: LichtBlick
+		- **Android App Link**: Not specified
+		- **iOS App Link**: Not specified
+	- **Partner ID**: 1983b360-eabf-11ee-81fa-42010aa400b8
+		- **EMSP**: EDI
+		- **Card**: D'Ieteren Energy
+		- **Android App Link**: Not specified
+		- **iOS App Link**: Not specified
+	- **Partner ID**: 5ca14b0a-eb58-11ee-bb94-42010aa400b8
+		- **EMSP**: Lexus
+		- **Card**: Lexus Electrified
+		- **Android App Link**: https://play.google.com/store/apps/details?id=com.lexus.oneapp.eu
+		- **iOS App Link**: https://apps.apple.com/app/id1618744308
+	- **Partner ID**: d2647eb6-ec4d-11ee-acf2-42010aa400b8
+		- **EMSP**: Subaru
+		- **Card**: Subaru care
+		- **Android App Link**: Not specified
+		- **iOS App Link**: Not specified
+	- **Partner ID**: c55b3620-58ad-11ef-b8a5-42010aa400b8
+		- **EMSP**: Plugsurfing
+		- **Card**: 
+		- **Android App Link**: Not specified
+		- **iOS App Link**: Not specified
+	- **Partner ID**: f782e4d6-9782-11ef-8cfc-42010aa400b8
+		- **EMSP**: Polestar
+		- **Card**: Polestar Charge
+		- **Android App Link**: Not specified
+		- **iOS App Link**: Not specified
+- **Maximum charging speed**: slow
+- **Best availability status**: free
+- **Time Zone**: Europe/Amsterdam
+- **Adhoc authorisation payment methods**:
+	- SERVICE_PROVIDER_RFID_CARD
+	- TERMINAL_IN_APP
+	- TERMINAL_QR_CODE
+	- TERMINAL_SMS
+	- TERMINAL_CREDIT_CARD
+- **Charging behavior**: Not specified - No description
+- **EVSEs**:
+	- **UID**: 04000927_1
+		- **EVSE ID**: NL*TNM*E04000927*0
+		- **Status**: AVAILABLE
+		- **Capabilities**:
+			- REMOTE_START_STOP_CAPABLE
+			- RFID_READER
+		- **Last Updated**: 2025-07-24T00:49:27.000Z
+		- **Physical reference**: 04000927
+		- **Connectors**:
+			- **ID**: 1
+				- **Standard**: IEC 62196 Type 2 "Mennekes" (IEC_62196_T2)
+				- **Power**: 22 kWh
+				- **Max amperage**: 32 A
+				- **Max electric power**: 22000 Wh
+				- **Max voltage**: 230 V
+				- **Power type**: AC_3_PHASE
+				- **Format**: SOCKET
+				- **Last Updated**: 2025-07-24T00:49:27.000Z
+				- **Prices**:
+					- **Partner**: Škoda
+						- **Partner ID**: b48d3638-cca7-11ed-9377-42010aa40fc0
+						- **Product**:
+							- **Name**: Charge Premium
+							- **Type**: msp
+							- **Description**: Für häufiges Laden - überall Festpreise
+							- **Currency**: EUR
+							- **Subscription type**: monthly
+							- **Subscription fee excluding VAT**: 14.8678
+						- **Last updated**: 2025-07-23T23:39:27.000Z
+						- **Elements**:
+							- **Components**:
+								- **energy**: 0.405 EUR + 21% VAT (step size: 1)
+								- **parking time**: 3.4711 EUR + 21% VAT (step size: 60)
+					- **Partner**: LichtBlick eMobility GmbH
+						- **Partner ID**: 44183632-8dcc-11ee-9966-42010aa40fc0
+						- **Product**:
+							- **Name**: LichtBlick Customer - Charging tariff S
+							- **Type**: msp
+							- **Description**: No blocking fee at the charging stations of Hamburger Energiewerke Mobil GmbH
+							- **Currency**: EUR
+							- **Subscription type**: not applicable
+							- **Subscription fee excluding VAT**: 0
+						- **Last updated**: 2025-04-22T09:39:49.000Z
+						- **Elements**:
+							- **Components**:
+								- **energy**: 0.4793 EUR + 21% VAT (step size: 1)
+							- **Components**:
+								- **energy**: 0.4793 EUR + 21% VAT (step size: 1)
+								- **time**: 4.9587 EUR + 21% VAT (step size: 60)
+							- **Restrictions**:
+								- **Minimum duration**: 21600 seconds
+					- **Partner**: E-Flux
+						- **Partner ID**: a5076fe4-cca7-11ed-9d3b-42010aa40fc0
+						- **Product**:
+							- **Name**: Comfort Charge Card
+							- **Type**: msp
+							- **Currency**: EUR
+							- **Subscription type**: monthly
+							- **Subscription fee excluding VAT**: 2.6694
+						- **Last updated**: 2025-07-22T00:20:11.000Z
+						- **Elements**:
+							- **Components**:
+								- **energy**: 0.2727 EUR + 21% VAT (step size: 1)
+								- **time**: 0 EUR + 21% VAT (step size: 60)
+								- **flat**: 0 EUR + 21% VAT (step size: 1)
+					- **Partner**: Eneco
+						- **Partner ID**: 9f3e3700-cca7-11ed-a810-42010aa40fc0
+						- **Product**:
+							- **Name**: Eneco eMobility
+							- **Type**: msp
+							- **Description**: Eneco eMobility, Parking Fees after 1 hour for DC and 3 hours for AC
+							- **Currency**: EUR
+							- **Subscription type**: monthly
+							- **Subscription fee excluding VAT**: 2.4793
+						- **Last updated**: 2025-07-22T23:39:24.000Z
+						- **Elements**:
+							- **Components**:
+								- **energy**: 0.4463 EUR + 21% VAT (step size: 1)
+								- **flat**: 0.3223 EUR + 21% VAT (step size: 1)
+					- **Partner**: ChargePoint
+						- **Partner ID**: 9f7bbe7c-cca7-11ed-b5f6-42010aa40fc0
+						- **Product**:
+							- **Name**: be.ENERGISED
+							- **Type**: msp
+							- **Currency**: EUR
+							- **Subscription type**: not applicable
+							- **Subscription fee excluding VAT**: 0
+						- **Last updated**: 2025-07-12T22:33:04.000Z
+						- **Elements**:
+							- **Components**:
+								- **energy**: 0.2727 EUR + 21% VAT (step size: 1)
+								- **time**: 0 EUR + 21% VAT (step size: 60)
+								- **flat**: 0 EUR + 21% VAT (step size: 1)
+					- **Partner**: enviaM
+						- **Partner ID**: 9f99f8ec-cca7-11ed-8d25-42010aa40fc0
+						- **Product**:
+							- **Name**: Subscription - More
+							- **Type**: msp
+							- **Description**: For regular charging on the go -Additional parking fees apply if the respective charging station operator charges a parking fee
+							- **Currency**: EUR
+							- **Subscription type**: not applicable
+							- **Subscription fee excluding VAT**: 0
+						- **Last updated**: 2024-12-23T08:36:31.000Z
+						- **Elements**:
+							- **Components**:
+								- **energy**: 0.438 EUR + 21% VAT (step size: 1)
+					- **Partner**: LichtBlick eMobility GmbH
+						- **Partner ID**: 44183632-8dcc-11ee-9966-42010aa40fc0
+						- **Product**:
+							- **Name**: Non customer - Charging tariff S
+							- **Type**: msp
+							- **Description**: No blocking fee at the charging stations of Hamburger Energiewerke Mobil GmbH
+							- **Currency**: EUR
+							- **Subscription type**: not applicable
+							- **Subscription fee excluding VAT**: 0
+						- **Last updated**: 2025-02-06T10:17:24.000Z
+						- **Elements**:
+							- **Components**:
+								- **energy**: 0.4876 EUR + 21% VAT (step size: 1)
+							- **Components**:
+								- **energy**: 0.4876 EUR + 21% VAT (step size: 1)
+								- **time**: 4.9587 EUR + 21% VAT (step size: 60)
+							- **Restrictions**:
+								- **Minimum duration**: 21600 seconds
+					- **Partner**: Shell Recharge
+						- **Partner ID**: 9f305284-cca7-11ed-95a1-42010aa40fc0
+						- **Product**:
+							- **Name**: Shell Recharge recharge card
+							- **Type**: cpo_subscription
+							- **Currency**: EUR
+							- **Subscription type**: not applicable
+							- **Subscription fee excluding VAT**: 0
+						- **Last updated**: 2025-07-22T22:38:40.000Z
+						- **Elements**:
+							- **Components**:
+								- **energy**: 0.27 EUR + 21% VAT (step size: 1)
+					- **Partner**: LichtBlick eMobility GmbH
+						- **Partner ID**: 44183632-8dcc-11ee-9966-42010aa40fc0
+						- **Product**:
+							- **Name**: LichtBlick Customer - Charging tariff L
+							- **Type**: msp
+							- **Description**: No blocking fee at the charging stations of Hamburger Energiewerke Mobil GmbH
+							- **Currency**: EUR
+							- **Subscription type**: not applicable
+							- **Subscription fee excluding VAT**: 0
+						- **Last updated**: 2025-02-06T10:26:38.000Z
+						- **Elements**:
+							- **Components**:
+								- **energy**: 0.4215 EUR + 21% VAT (step size: 1)
+							- **Components**:
+								- **energy**: 0.4215 EUR + 21% VAT (step size: 1)
+								- **time**: 4.9587 EUR + 21% VAT (step size: 60)
+							- **Restrictions**:
+								- **Minimum duration**: 21600 seconds
+					- **Partner**: MKB brandstof
+						- **Partner ID**: a1b905f0-cca7-11ed-8269-42010aa40fc0
+						- **Product**:
+							- **Name**: MKB brandstof Laadpas
+							- **Type**: msp
+							- **Currency**: EUR
+							- **Subscription type**: monthly
+							- **Subscription fee excluding VAT**: 7.6
+						- **Last updated**: 2025-02-14T10:38:50.000Z
+						- **Elements**:
+							- **Components**:
+								- **energy**: 0.4711 EUR + 21% VAT (step size: 1)
+					- **Partner**: EDI
+						- **Partner ID**: 1983b360-eabf-11ee-81fa-42010aa400b8
+						- **Product**:
+							- **Name**: Charging Card
+							- **Type**: msp
+							- **Description**: Subscription
+							- **Currency**: EUR
+							- **Subscription type**: not applicable
+							- **Subscription fee excluding VAT**: 0
+						- **Last updated**: 2025-03-11T19:21:54.000Z
+						- **Elements**:
+							- **Components**:
+								- **energy**: 0.545 EUR + 21% VAT (step size: 1)
+								- **flat**: 0.1 EUR + 21% VAT (step size: 1)
+					- **Partner**: Seat
+						- **Partner ID**: b48e1dbe-cca7-11ed-bb81-42010aa40fc0
+						- **Product**:
+							- **Name**: Premium
+							- **Type**: msp
+							- **Description**: Ideal für regelmäßiges Schnellladen auf Reisen zum Bestpreis
+							- **Currency**: EUR
+							- **Subscription type**: monthly
+							- **Subscription fee excluding VAT**: 14.8678
+						- **Last updated**: 2025-07-23T20:16:40.000Z
+						- **Elements**:
+							- **Components**:
+								- **energy**: 0.405 EUR + 21% VAT (step size: 1)
+								- **parking time**: 3.4711 EUR + 21% VAT (step size: 60)
+					- **Partner**: MKB brandstof
+						- **Partner ID**: a1b905f0-cca7-11ed-8269-42010aa40fc0
+						- **Product**:
+							- **Name**: MKB brandstof
+							- **Type**: msp
+							- **Description**: Without subscription
+							- **Currency**: EUR
+							- **Subscription type**: not applicable
+							- **Subscription fee excluding VAT**: 0
+						- **Last updated**: 2025-02-14T10:44:22.000Z
+						- **Elements**:
+							- **Components**:
+								- **energy**: 0.4711 EUR + 21% VAT (step size: 1)
+								- **flat**: 0.3223 EUR + 21% VAT (step size: 1)
+					- **Partner**: E-Flux
+						- **Partner ID**: a5076fe4-cca7-11ed-9d3b-42010aa40fc0
+						- **Product**:
+							- **Name**: Flex Charge Card
+							- **Type**: msp
+							- **Currency**: EUR
+							- **Subscription type**: one off
+							- **Subscription fee excluding VAT**: 8.2562
+						- **Last updated**: 2025-07-22T00:11:45.000Z
+						- **Elements**:
+							- **Components**:
+								- **energy**: 0.2925 EUR + 21% VAT (step size: 1)
+								- **time**: 0 EUR + 21% VAT (step size: 60)
+								- **flat**: 0.2562 EUR + 21% VAT (step size: 1)
+					- **Partner**: Seat
+						- **Partner ID**: b48e1dbe-cca7-11ed-bb81-42010aa40fc0
+						- **Product**:
+							- **Name**: Free
+							- **Type**: msp
+							- **Description**: Keine monatliche Gebühr, für gelegentliches Laden im gesamten Netz
+							- **Currency**: EUR
+							- **Subscription type**: monthly
+							- **Subscription fee excluding VAT**: 0
+						- **Last updated**: 2025-07-22T20:26:33.000Z
+						- **Elements**:
+							- **Components**:
+								- **energy**: 0.5702 EUR + 21% VAT (step size: 1)
+					- **Partner**: Ecotap
+						- **Partner ID**: 9f0ba54c-cca7-11ed-963a-42010aa40fc0
+						- **Product**:
+							- **Name**: Ecotap
+							- **Type**: msp
+							- **Currency**: EUR
+							- **Subscription type**: not applicable
+							- **Subscription fee excluding VAT**: 0
+						- **Last updated**: 2025-04-30T15:20:15.000Z
+						- **Elements**:
+							- **Components**:
+								- **energy**: 0.4008 EUR + 21% VAT (step size: 1)
+					- **Partner**: AUDI
+						- **Partner ID**: a71a630e-cca7-11ed-a826-42010aa40fc0
+						- **Product**:
+							- **Name**: Audi charging pro
+							- **Type**: msp
+							- **Description**: Ein Jahr lang ohne Grundgebühr!
+							- **Currency**: EUR
+							- **Subscription type**: monthly
+							- **Subscription fee excluding VAT**: 14.8678
+						- **Last updated**: 2025-07-23T23:31:55.000Z
+						- **Elements**:
+							- **Components**:
+								- **energy**: 0.405 EUR + 21% VAT (step size: 1)
+								- **parking time**: 3.4711 EUR + 21% VAT (step size: 60)
+					- **Partner**: Seat
+						- **Partner ID**: b48e1dbe-cca7-11ed-bb81-42010aa40fc0
+						- **Product**:
+							- **Name**: Power
+							- **Type**: msp
+							- **Description**: Unsere besten Preise fürs Laden bei regelmäßiger Nutzung.
+							- **Currency**: EUR
+							- **Subscription type**: monthly
+							- **Subscription fee excluding VAT**: 12.3884
+						- **Last updated**: 2025-07-24T01:28:39.000Z
+						- **Elements**:
+							- **Components**:
+								- **energy**: 0.405 EUR + 21% VAT (step size: 1)
+					- **Partner**: enviaM
+						- **Partner ID**: 9f99f8ec-cca7-11ed-8d25-42010aa40fc0
+						- **Product**:
+							- **Name**: Subscription - Light
+							- **Type**: msp
+							- **Description**: For occasional charging on the go
+							- **Currency**: EUR
+							- **Subscription type**: not applicable
+							- **Subscription fee excluding VAT**: 0
+						- **Last updated**: 2025-01-02T15:16:33.000Z
+						- **Elements**:
+							- **Components**:
+								- **energy**: 0.4876 EUR + 21% VAT (step size: 1)
+					- **Partner**: Škoda
+						- **Partner ID**: b48d3638-cca7-11ed-9377-42010aa40fc0
+						- **Product**:
+							- **Name**: Charge Free
+							- **Type**: msp
+							- **Description**: Für gelegentliches Laden ohne monatliche Gebühr.
+							- **Currency**: EUR
+							- **Subscription type**: monthly
+							- **Subscription fee excluding VAT**: 0
+						- **Last updated**: 2025-07-18T21:18:56.000Z
+						- **Elements**:
+							- **Components**:
+								- **energy**: 0.5702 EUR + 21% VAT (step size: 1)
+					- **Partner**: Multi Tank Card
+						- **Partner ID**: a1a7f6d4-cca7-11ed-a003-42010aa40fc0
+						- **Product**:
+							- **Name**: Energy
+							- **Type**: msp
+							- **Description**: Energy
+							- **Currency**: EUR
+							- **Subscription type**: not applicable
+							- **Subscription fee excluding VAT**: 0
+						- **Last updated**: 2024-11-24T00:07:53.000Z
+						- **Elements**:
+							- **Components**:
+								- **energy**: 0.465 EUR + 21% VAT (step size: 1)
+								- **time**: 0 EUR + 21% VAT (step size: 60)
+								- **parking time**: 0 EUR + 21% VAT (step size: 60)
+					- **Partner**: Škoda
+						- **Partner ID**: b48d3638-cca7-11ed-9377-42010aa40fc0
+						- **Product**:
+							- **Name**: Charge Faster
+							- **Type**: msp
+							- **Description**: Unsere besten Preise fürs Laden bei regelmäßiger Nutzung.
+							- **Currency**: EUR
+							- **Subscription type**: monthly
+							- **Subscription fee excluding VAT**: 12.3884
+						- **Last updated**: 2025-07-22T20:23:36.000Z
+						- **Elements**:
+							- **Components**:
+								- **energy**: 0.4545 EUR + 21% VAT (step size: 1)
+								- **parking time**: 3.4711 EUR + 21% VAT (step size: 60)
+					- **Partner**: Elli
+						- **Partner ID**: b467d74e-cca7-11ed-a1b8-42010aa40fc0
+						- **Product**:
+							- **Name**: Premium
+							- **Type**: msp
+							- **Description**: Für sorgenfreies Laden zu Festpreisen
+							- **Currency**: EUR
+							- **Subscription type**: monthly
+							- **Subscription fee excluding VAT**: 14.8678
+						- **Last updated**: 2025-07-23T23:34:00.000Z
+						- **Elements**:
+							- **Components**:
+								- **energy**: 0.405 EUR + 21% VAT (step size: 1)
+								- **parking time**: 3.4711 EUR + 21% VAT (step size: 60)
+					- **Partner**: Maingau Energie
+						- **Partner ID**: a09d3434-cca7-11ed-a8b4-42010aa40fc0
+						- **Product**:
+							- **Name**: Regular Price
+							- **Type**: msp
+							- **Currency**: EUR
+							- **Subscription type**: not applicable
+							- **Subscription fee excluding VAT**: 0
+						- **Last updated**: 2025-04-07T01:36:53.000Z
+						- **Elements**:
+							- **Components**:
+								- **energy**: 0.5702 EUR + 21% VAT (step size: 1)
+								- **parking time**: 0.0826 EUR + 21% VAT (step size: 60)
+							- **Restrictions**:
+								- **Minimum duration**: 10800 seconds
+					- **Partner**: Volkswagen
+						- **Partner ID**: a3013e28-cca7-11ed-a9b3-42010aa40fc0
+						- **Product**:
+							- **Name**: We Charge Pro
+							- **Type**: msp
+							- **Description**: Sorgenfreies Premium-Laden zum Festpreis
+							- **Currency**: EUR
+							- **Subscription type**: monthly
+							- **Subscription fee excluding VAT**: 14.8678
+						- **Last updated**: 2025-07-23T22:43:30.000Z
+						- **Elements**:
+							- **Components**:
+								- **energy**: 0.405 EUR + 21% VAT (step size: 1)
+								- **parking time**: 3.4711 EUR + 21% VAT (step size: 60)
+					- **Partner**: Maingau Energie
+						- **Partner ID**: a09d3434-cca7-11ed-a8b4-42010aa40fc0
+						- **Product**:
+							- **Name**: Special Price
+							- **Type**: msp
+							- **Description**: Customers who have an active car electricity contract with MAINGAU
+							- **Currency**: EUR
+							- **Subscription type**: not applicable
+							- **Subscription fee excluding VAT**: 0
+						- **Last updated**: 2025-04-06T21:18:56.000Z
+						- **Elements**:
+							- **Components**:
+								- **energy**: 0.405 EUR + 21% VAT (step size: 1)
+								- **parking time**: 0.0826 EUR + 21% VAT (step size: 60)
+							- **Restrictions**:
+								- **Minimum duration**: 10800 seconds
+					- **Partner**: Octopus Electroverse
+						- **Partner ID**: adbb1c80-cca7-11ed-a94e-42010aa40fc0
+						- **Product**:
+							- **Name**: Octopus Energy
+							- **Type**: msp
+							- **Description**: Charging App and Card
+							- **Currency**: EUR
+							- **Subscription type**: not applicable
+							- **Subscription fee excluding VAT**: 0
+						- **Last updated**: 2025-07-22T17:32:37.000Z
+						- **Elements**:
+							- **Components**:
+								- **energy**: 0.4653 EUR + 21% VAT (step size: 1)
+					- **Partner**: EWE Go
+						- **Partner ID**: a0019af6-cca7-11ed-86da-42010aa40fc0
+						- **Product**:
+							- **Name**: EWE Go
+							- **Type**: msp
+							- **Currency**: EUR
+							- **Subscription type**: not applicable
+							- **Subscription fee excluding VAT**: 0
+						- **Last updated**: 2025-07-14T14:34:35.000Z
+						- **Elements**:
+							- **Components**:
+								- **energy**: 0.5124 EUR + 21% VAT (step size: 1)
+					- **Partner**: Plugsurfing
+						- **Partner ID**: c55b3620-58ad-11ef-b8a5-42010aa400b8
+						- **Product**:
+							- **Name**: Plugsurfing
+							- **Type**: msp
+							- **Currency**: EUR
+							- **Subscription type**: not applicable
+							- **Subscription fee excluding VAT**: 0
+						- **Last updated**: 2025-07-08T19:22:26.000Z
+						- **Elements**:
+							- **Components**:
+								- **energy**: 0.5115 EUR + 21% VAT (step size: 1)
+					- **Partner**: LichtBlick eMobility GmbH
+						- **Partner ID**: 44183632-8dcc-11ee-9966-42010aa40fc0
+						- **Product**:
+							- **Name**: Non customer - Charging tariff L
+							- **Type**: msp
+							- **Description**: No blocking fee at the charging stations of Hamburger Energiewerke Mobil GmbH
+							- **Currency**: EUR
+							- **Subscription type**: not applicable
+							- **Subscription fee excluding VAT**: 0
+						- **Last updated**: 2025-02-06T19:09:43.000Z
+						- **Elements**:
+							- **Components**:
+								- **energy**: 0.4298 EUR + 21% VAT (step size: 1)
+								- **time**: 4.9587 EUR + 21% VAT (step size: 60)
+							- **Restrictions**:
+								- **Minimum duration**: 21600 seconds
+							- **Components**:
+								- **energy**: 0.4298 EUR + 21% VAT (step size: 1)
+					- **Partner**: Community by Shell Recharge
+						- **Partner ID**: af8b42a6-cca7-11ed-a105-42010aa40fc0
+						- **Product**:
+							- **Name**: Adhoc Price
+							- **Type**: ad_hoc
+							- **Description**: Adhoc price
+							- **Currency**: EUR
+							- **Subscription type**: not applicable
+							- **Subscription fee excluding VAT**: 0
+						- **Last updated**: 2024-06-09T00:44:49.000Z
+						- **Elements**:
+							- **Components**:
+								- **energy**: 0.2727 EUR + 21% VAT (step size: 1)
+								- **time**: 0 EUR + 21% VAT (step size: 60)
+								- **flat**: 0 EUR + 21% VAT (step size: 1)
+				- **Tariffs**:
+					- **ID**: 62d0af64f9bab1fda80fea36
+						- **Currency**: EUR
+						- **Last Updated**: 2023-09-15T07:41:30.000Z
+						- **Tariff Elements**:
+							- **Price Components**:
+								- **ENERGY**: 0.27 EUR + 0% VAT (step size: 1)
+								- **FLAT**: 0 EUR + 0% VAT (step size: 1)
+								- **TIME**: 0 EUR + 0% VAT (step size: 60)
+	- **UID**: 04001487_1
+		- **EVSE ID**: NL*TNM*E04001487*0
+		- **Status**: AVAILABLE
+		- **Capabilities**:
+			- REMOTE_START_STOP_CAPABLE
+			- RFID_READER
+		- **Last Updated**: 2025-07-24T00:49:27.000Z
+		- **Physical reference**: 04001487
+		- **Connectors**:
+			- **ID**: 1
+				- **Standard**: IEC 62196 Type 2 "Mennekes" (IEC_62196_T2)
+				- **Power**: 22 kWh
+				- **Max amperage**: 32 A
+				- **Max electric power**: 22000 Wh
+				- **Max voltage**: 230 V
+				- **Power type**: AC_3_PHASE
+				- **Format**: SOCKET
+				- **Last Updated**: 2025-07-24T00:49:27.000Z
+				- **Prices**:
+					- **Partner**: Volkswagen
+						- **Partner ID**: a3013e28-cca7-11ed-a9b3-42010aa40fc0
+						- **Product**:
+							- **Name**: We Charge Pro
+							- **Type**: msp
+							- **Description**: Sorgenfreies Premium-Laden zum Festpreis
+							- **Currency**: EUR
+							- **Subscription type**: monthly
+							- **Subscription fee excluding VAT**: 14.8678
+						- **Last updated**: 2025-07-23T22:43:30.000Z
+						- **Elements**:
+							- **Components**:
+								- **energy**: 0.405 EUR + 21% VAT (step size: 1)
+								- **parking time**: 3.4711 EUR + 21% VAT (step size: 60)
+					- **Partner**: Maingau Energie
+						- **Partner ID**: a09d3434-cca7-11ed-a8b4-42010aa40fc0
+						- **Product**:
+							- **Name**: Regular Price
+							- **Type**: msp
+							- **Currency**: EUR
+							- **Subscription type**: not applicable
+							- **Subscription fee excluding VAT**: 0
+						- **Last updated**: 2025-04-07T01:36:53.000Z
+						- **Elements**:
+							- **Components**:
+								- **energy**: 0.5702 EUR + 21% VAT (step size: 1)
+								- **parking time**: 0.0826 EUR + 21% VAT (step size: 60)
+							- **Restrictions**:
+								- **Minimum duration**: 10800 seconds
+					- **Partner**: Elli
+						- **Partner ID**: b467d74e-cca7-11ed-a1b8-42010aa40fc0
+						- **Product**:
+							- **Name**: Premium
+							- **Type**: msp
+							- **Description**: Für sorgenfreies Laden zu Festpreisen
+							- **Currency**: EUR
+							- **Subscription type**: monthly
+							- **Subscription fee excluding VAT**: 14.8678
+						- **Last updated**: 2025-07-23T23:34:00.000Z
+						- **Elements**:
+							- **Components**:
+								- **energy**: 0.405 EUR + 21% VAT (step size: 1)
+								- **parking time**: 3.4711 EUR + 21% VAT (step size: 60)
+					- **Partner**: Škoda
+						- **Partner ID**: b48d3638-cca7-11ed-9377-42010aa40fc0
+						- **Product**:
+							- **Name**: Charge Faster
+							- **Type**: msp
+							- **Description**: Unsere besten Preise fürs Laden bei regelmäßiger Nutzung.
+							- **Currency**: EUR
+							- **Subscription type**: monthly
+							- **Subscription fee excluding VAT**: 12.3884
+						- **Last updated**: 2025-07-22T20:23:36.000Z
+						- **Elements**:
+							- **Components**:
+								- **energy**: 0.4545 EUR + 21% VAT (step size: 1)
+								- **parking time**: 3.4711 EUR + 21% VAT (step size: 60)
+					- **Partner**: EWE Go
+						- **Partner ID**: a0019af6-cca7-11ed-86da-42010aa40fc0
+						- **Product**:
+							- **Name**: EWE Go
+							- **Type**: msp
+							- **Currency**: EUR
+							- **Subscription type**: not applicable
+							- **Subscription fee excluding VAT**: 0
+						- **Last updated**: 2025-07-14T14:34:35.000Z
+						- **Elements**:
+							- **Components**:
+								- **energy**: 0.5124 EUR + 21% VAT (step size: 1)
+					- **Partner**: Maingau Energie
+						- **Partner ID**: a09d3434-cca7-11ed-a8b4-42010aa40fc0
+						- **Product**:
+							- **Name**: Special Price
+							- **Type**: msp
+							- **Description**: Customers who have an active car electricity contract with MAINGAU
+							- **Currency**: EUR
+							- **Subscription type**: not applicable
+							- **Subscription fee excluding VAT**: 0
+						- **Last updated**: 2025-04-06T21:18:56.000Z
+						- **Elements**:
+							- **Components**:
+								- **energy**: 0.405 EUR + 21% VAT (step size: 1)
+								- **parking time**: 0.0826 EUR + 21% VAT (step size: 60)
+							- **Restrictions**:
+								- **Minimum duration**: 10800 seconds
+					- **Partner**: Octopus Electroverse
+						- **Partner ID**: adbb1c80-cca7-11ed-a94e-42010aa40fc0
+						- **Product**:
+							- **Name**: Octopus Energy
+							- **Type**: msp
+							- **Description**: Charging App and Card
+							- **Currency**: EUR
+							- **Subscription type**: not applicable
+							- **Subscription fee excluding VAT**: 0
+						- **Last updated**: 2025-07-22T17:32:37.000Z
+						- **Elements**:
+							- **Components**:
+								- **energy**: 0.4653 EUR + 21% VAT (step size: 1)
+					- **Partner**: LichtBlick eMobility GmbH
+						- **Partner ID**: 44183632-8dcc-11ee-9966-42010aa40fc0
+						- **Product**:
+							- **Name**: Non customer - Charging tariff L
+							- **Type**: msp
+							- **Description**: No blocking fee at the charging stations of Hamburger Energiewerke Mobil GmbH
+							- **Currency**: EUR
+							- **Subscription type**: not applicable
+							- **Subscription fee excluding VAT**: 0
+						- **Last updated**: 2025-02-06T19:09:43.000Z
+						- **Elements**:
+							- **Components**:
+								- **energy**: 0.4298 EUR + 21% VAT (step size: 1)
+								- **time**: 4.9587 EUR + 21% VAT (step size: 60)
+							- **Restrictions**:
+								- **Minimum duration**: 21600 seconds
+							- **Components**:
+								- **energy**: 0.4298 EUR + 21% VAT (step size: 1)
+					- **Partner**: Plugsurfing
+						- **Partner ID**: c55b3620-58ad-11ef-b8a5-42010aa400b8
+						- **Product**:
+							- **Name**: Plugsurfing
+							- **Type**: msp
+							- **Currency**: EUR
+							- **Subscription type**: not applicable
+							- **Subscription fee excluding VAT**: 0
+						- **Last updated**: 2025-07-08T19:22:26.000Z
+						- **Elements**:
+							- **Components**:
+								- **energy**: 0.5115 EUR + 21% VAT (step size: 1)
+					- **Partner**: E-Flux
+						- **Partner ID**: a5076fe4-cca7-11ed-9d3b-42010aa40fc0
+						- **Product**:
+							- **Name**: Flex Charge Card
+							- **Type**: msp
+							- **Currency**: EUR
+							- **Subscription type**: one off
+							- **Subscription fee excluding VAT**: 8.2562
+						- **Last updated**: 2025-07-22T00:12:17.000Z
+						- **Elements**:
+							- **Components**:
+								- **energy**: 0.2925 EUR + 21% VAT (step size: 1)
+								- **flat**: 0.2562 EUR + 21% VAT (step size: 1)
+					- **Partner**: MKB brandstof
+						- **Partner ID**: a1b905f0-cca7-11ed-8269-42010aa40fc0
+						- **Product**:
+							- **Name**: MKB brandstof
+							- **Type**: msp
+							- **Description**: Without subscription
+							- **Currency**: EUR
+							- **Subscription type**: not applicable
+							- **Subscription fee excluding VAT**: 0
+						- **Last updated**: 2025-02-14T10:44:22.000Z
+						- **Elements**:
+							- **Components**:
+								- **energy**: 0.4711 EUR + 21% VAT (step size: 1)
+								- **flat**: 0.3223 EUR + 21% VAT (step size: 1)
+					- **Partner**: E-Flux
+						- **Partner ID**: a5076fe4-cca7-11ed-9d3b-42010aa40fc0
+						- **Product**:
+							- **Name**: Comfort Charge Card
+							- **Type**: msp
+							- **Currency**: EUR
+							- **Subscription type**: monthly
+							- **Subscription fee excluding VAT**: 2.6694
+						- **Last updated**: 2025-07-22T00:20:06.000Z
+						- **Elements**:
+							- **Components**:
+								- **energy**: 0.2727 EUR + 21% VAT (step size: 1)
+					- **Partner**: ChargePoint
+						- **Partner ID**: 9f7bbe7c-cca7-11ed-b5f6-42010aa40fc0
+						- **Product**:
+							- **Name**: be.ENERGISED
+							- **Type**: msp
+							- **Currency**: EUR
+							- **Subscription type**: not applicable
+							- **Subscription fee excluding VAT**: 0
+						- **Last updated**: 2025-07-12T22:33:19.000Z
+						- **Elements**:
+							- **Components**:
+								- **energy**: 0.2727 EUR + 21% VAT (step size: 1)
+					- **Partner**: Seat
+						- **Partner ID**: b48e1dbe-cca7-11ed-bb81-42010aa40fc0
+						- **Product**:
+							- **Name**: Premium
+							- **Type**: msp
+							- **Description**: Ideal für regelmäßiges Schnellladen auf Reisen zum Bestpreis
+							- **Currency**: EUR
+							- **Subscription type**: monthly
+							- **Subscription fee excluding VAT**: 14.8678
+						- **Last updated**: 2025-07-23T20:16:40.000Z
+						- **Elements**:
+							- **Components**:
+								- **energy**: 0.405 EUR + 21% VAT (step size: 1)
+								- **parking time**: 3.4711 EUR + 21% VAT (step size: 60)
+					- **Partner**: EDI
+						- **Partner ID**: 1983b360-eabf-11ee-81fa-42010aa400b8
+						- **Product**:
+							- **Name**: Charging Card
+							- **Type**: msp
+							- **Description**: Subscription
+							- **Currency**: EUR
+							- **Subscription type**: not applicable
+							- **Subscription fee excluding VAT**: 0
+						- **Last updated**: 2025-03-11T19:21:54.000Z
+						- **Elements**:
+							- **Components**:
+								- **energy**: 0.545 EUR + 21% VAT (step size: 1)
+								- **flat**: 0.1 EUR + 21% VAT (step size: 1)
+					- **Partner**: MKB brandstof
+						- **Partner ID**: a1b905f0-cca7-11ed-8269-42010aa40fc0
+						- **Product**:
+							- **Name**: MKB brandstof Laadpas
+							- **Type**: msp
+							- **Currency**: EUR
+							- **Subscription type**: monthly
+							- **Subscription fee excluding VAT**: 7.6
+						- **Last updated**: 2025-02-14T10:38:50.000Z
+						- **Elements**:
+							- **Components**:
+								- **energy**: 0.4711 EUR + 21% VAT (step size: 1)
+					- **Partner**: LichtBlick eMobility GmbH
+						- **Partner ID**: 44183632-8dcc-11ee-9966-42010aa40fc0
+						- **Product**:
+							- **Name**: LichtBlick Customer - Charging tariff L
+							- **Type**: msp
+							- **Description**: No blocking fee at the charging stations of Hamburger Energiewerke Mobil GmbH
+							- **Currency**: EUR
+							- **Subscription type**: not applicable
+							- **Subscription fee excluding VAT**: 0
+						- **Last updated**: 2025-02-06T10:26:38.000Z
+						- **Elements**:
+							- **Components**:
+								- **energy**: 0.4215 EUR + 21% VAT (step size: 1)
+							- **Components**:
+								- **energy**: 0.4215 EUR + 21% VAT (step size: 1)
+								- **time**: 4.9587 EUR + 21% VAT (step size: 60)
+							- **Restrictions**:
+								- **Minimum duration**: 21600 seconds
+					- **Partner**: Shell Recharge
+						- **Partner ID**: 9f305284-cca7-11ed-95a1-42010aa40fc0
+						- **Product**:
+							- **Name**: Shell Recharge recharge card
+							- **Type**: cpo_subscription
+							- **Currency**: EUR
+							- **Subscription type**: not applicable
+							- **Subscription fee excluding VAT**: 0
+						- **Last updated**: 2025-07-22T22:38:40.000Z
+						- **Elements**:
+							- **Components**:
+								- **energy**: 0.27 EUR + 21% VAT (step size: 1)
+					- **Partner**: LichtBlick eMobility GmbH
+						- **Partner ID**: 44183632-8dcc-11ee-9966-42010aa40fc0
+						- **Product**:
+							- **Name**: Non customer - Charging tariff S
+							- **Type**: msp
+							- **Description**: No blocking fee at the charging stations of Hamburger Energiewerke Mobil GmbH
+							- **Currency**: EUR
+							- **Subscription type**: not applicable
+							- **Subscription fee excluding VAT**: 0
+						- **Last updated**: 2025-02-06T10:17:24.000Z
+						- **Elements**:
+							- **Components**:
+								- **energy**: 0.4876 EUR + 21% VAT (step size: 1)
+							- **Components**:
+								- **energy**: 0.4876 EUR + 21% VAT (step size: 1)
+								- **time**: 4.9587 EUR + 21% VAT (step size: 60)
+							- **Restrictions**:
+								- **Minimum duration**: 21600 seconds
+					- **Partner**: enviaM
+						- **Partner ID**: 9f99f8ec-cca7-11ed-8d25-42010aa40fc0
+						- **Product**:
+							- **Name**: Subscription - More
+							- **Type**: msp
+							- **Description**: For regular charging on the go -Additional parking fees apply if the respective charging station operator charges a parking fee
+							- **Currency**: EUR
+							- **Subscription type**: not applicable
+							- **Subscription fee excluding VAT**: 0
+						- **Last updated**: 2024-12-23T08:36:31.000Z
+						- **Elements**:
+							- **Components**:
+								- **energy**: 0.438 EUR + 21% VAT (step size: 1)
+					- **Partner**: Eneco
+						- **Partner ID**: 9f3e3700-cca7-11ed-a810-42010aa40fc0
+						- **Product**:
+							- **Name**: Eneco eMobility
+							- **Type**: msp
+							- **Description**: Eneco eMobility, Parking Fees after 1 hour for DC and 3 hours for AC
+							- **Currency**: EUR
+							- **Subscription type**: monthly
+							- **Subscription fee excluding VAT**: 2.4793
+						- **Last updated**: 2025-07-22T23:39:24.000Z
+						- **Elements**:
+							- **Components**:
+								- **energy**: 0.4463 EUR + 21% VAT (step size: 1)
+								- **flat**: 0.3223 EUR + 21% VAT (step size: 1)
+					- **Partner**: LichtBlick eMobility GmbH
+						- **Partner ID**: 44183632-8dcc-11ee-9966-42010aa40fc0
+						- **Product**:
+							- **Name**: LichtBlick Customer - Charging tariff S
+							- **Type**: msp
+							- **Description**: No blocking fee at the charging stations of Hamburger Energiewerke Mobil GmbH
+							- **Currency**: EUR
+							- **Subscription type**: not applicable
+							- **Subscription fee excluding VAT**: 0
+						- **Last updated**: 2025-04-22T09:39:49.000Z
+						- **Elements**:
+							- **Components**:
+								- **energy**: 0.4793 EUR + 21% VAT (step size: 1)
+							- **Components**:
+								- **energy**: 0.4793 EUR + 21% VAT (step size: 1)
+								- **time**: 4.9587 EUR + 21% VAT (step size: 60)
+							- **Restrictions**:
+								- **Minimum duration**: 21600 seconds
+					- **Partner**: Škoda
+						- **Partner ID**: b48d3638-cca7-11ed-9377-42010aa40fc0
+						- **Product**:
+							- **Name**: Charge Premium
+							- **Type**: msp
+							- **Description**: Für häufiges Laden - überall Festpreise
+							- **Currency**: EUR
+							- **Subscription type**: monthly
+							- **Subscription fee excluding VAT**: 14.8678
+						- **Last updated**: 2025-07-23T23:39:27.000Z
+						- **Elements**:
+							- **Components**:
+								- **energy**: 0.405 EUR + 21% VAT (step size: 1)
+								- **parking time**: 3.4711 EUR + 21% VAT (step size: 60)
+					- **Partner**: Multi Tank Card
+						- **Partner ID**: a1a7f6d4-cca7-11ed-a003-42010aa40fc0
+						- **Product**:
+							- **Name**: Energy
+							- **Type**: msp
+							- **Description**: Energy
+							- **Currency**: EUR
+							- **Subscription type**: not applicable
+							- **Subscription fee excluding VAT**: 0
+						- **Last updated**: 2024-11-24T00:07:53.000Z
+						- **Elements**:
+							- **Components**:
+								- **energy**: 0.465 EUR + 21% VAT (step size: 1)
+								- **time**: 0 EUR + 21% VAT (step size: 60)
+								- **parking time**: 0 EUR + 21% VAT (step size: 60)
+					- **Partner**: Škoda
+						- **Partner ID**: b48d3638-cca7-11ed-9377-42010aa40fc0
+						- **Product**:
+							- **Name**: Charge Free
+							- **Type**: msp
+							- **Description**: Für gelegentliches Laden ohne monatliche Gebühr.
+							- **Currency**: EUR
+							- **Subscription type**: monthly
+							- **Subscription fee excluding VAT**: 0
+						- **Last updated**: 2025-07-18T21:18:56.000Z
+						- **Elements**:
+							- **Components**:
+								- **energy**: 0.5702 EUR + 21% VAT (step size: 1)
+					- **Partner**: enviaM
+						- **Partner ID**: 9f99f8ec-cca7-11ed-8d25-42010aa40fc0
+						- **Product**:
+							- **Name**: Subscription - Light
+							- **Type**: msp
+							- **Description**: For occasional charging on the go
+							- **Currency**: EUR
+							- **Subscription type**: not applicable
+							- **Subscription fee excluding VAT**: 0
+						- **Last updated**: 2025-01-02T15:16:33.000Z
+						- **Elements**:
+							- **Components**:
+								- **energy**: 0.4876 EUR + 21% VAT (step size: 1)
+					- **Partner**: AUDI
+						- **Partner ID**: a71a630e-cca7-11ed-a826-42010aa40fc0
+						- **Product**:
+							- **Name**: Audi charging pro
+							- **Type**: msp
+							- **Description**: Ein Jahr lang ohne Grundgebühr!
+							- **Currency**: EUR
+							- **Subscription type**: monthly
+							- **Subscription fee excluding VAT**: 14.8678
+						- **Last updated**: 2025-07-23T23:31:55.000Z
+						- **Elements**:
+							- **Components**:
+								- **energy**: 0.405 EUR + 21% VAT (step size: 1)
+								- **parking time**: 3.4711 EUR + 21% VAT (step size: 60)
+					- **Partner**: Seat
+						- **Partner ID**: b48e1dbe-cca7-11ed-bb81-42010aa40fc0
+						- **Product**:
+							- **Name**: Power
+							- **Type**: msp
+							- **Description**: Unsere besten Preise fürs Laden bei regelmäßiger Nutzung.
+							- **Currency**: EUR
+							- **Subscription type**: monthly
+							- **Subscription fee excluding VAT**: 12.3884
+						- **Last updated**: 2025-07-24T01:28:39.000Z
+						- **Elements**:
+							- **Components**:
+								- **energy**: 0.405 EUR + 21% VAT (step size: 1)
+					- **Partner**: Ecotap
+						- **Partner ID**: 9f0ba54c-cca7-11ed-963a-42010aa40fc0
+						- **Product**:
+							- **Name**: Ecotap
+							- **Type**: msp
+							- **Currency**: EUR
+							- **Subscription type**: not applicable
+							- **Subscription fee excluding VAT**: 0
+						- **Last updated**: 2025-04-30T15:20:15.000Z
+						- **Elements**:
+							- **Components**:
+								- **energy**: 0.4008 EUR + 21% VAT (step size: 1)
+					- **Partner**: Seat
+						- **Partner ID**: b48e1dbe-cca7-11ed-bb81-42010aa40fc0
+						- **Product**:
+							- **Name**: Free
+							- **Type**: msp
+							- **Description**: Keine monatliche Gebühr, für gelegentliches Laden im gesamten Netz
+							- **Currency**: EUR
+							- **Subscription type**: monthly
+							- **Subscription fee excluding VAT**: 0
+						- **Last updated**: 2025-07-22T20:26:33.000Z
+						- **Elements**:
+							- **Components**:
+								- **energy**: 0.5702 EUR + 21% VAT (step size: 1)
+					- **Partner**: Community by Shell Recharge
+						- **Partner ID**: af8b42a6-cca7-11ed-a105-42010aa40fc0
+						- **Product**:
+							- **Name**: Adhoc Price
+							- **Type**: ad_hoc
+							- **Description**: Adhoc price
+							- **Currency**: EUR
+							- **Subscription type**: not applicable
+							- **Subscription fee excluding VAT**: 0
+						- **Last updated**: 2024-06-09T00:45:40.000Z
+						- **Elements**:
+							- **Components**:
+								- **energy**: 0.2727 EUR + 21% VAT (step size: 1)
+				- **Tariffs**:
+					- **ID**: 62d0af64f9bab1fda80fea39
+						- **Currency**: EUR
+						- **Last Updated**: 2023-09-15T07:41:44.000Z
+						- **Tariff Elements**:
+							- **Price Components**:
+								- **ENERGY**: 0.27 EUR + 0% VAT (step size: 1)",
+      "type": "text",
+    },
+    {
+      "text": "Here is the query that was used to fetch the station:",
+      "type": "text",
+    },
+    {
+      "text": "Query: "query StationById(
+  $id:ID! 
+  $evse_id: String
+  $dimensionUnit: DimensionUnit
+  $weightUnit: WeightUnit
+) {
+  item: station(
+    id: $id
+    evse_id: $evse_id
+  ) {
+    access_type
+    address
+    adhoc_authorisation_payment_method
+    amenities
+    charging_behaviour {
+      code
+      description
+    }
+    charging_when_closed
+    city
+    coordinates {
+      latitude
+      longitude
+    }
+    country
+    country_code
+    elevation
+    energy_mix {
+      energy_product_name
+      energy_sources {
+        percentage
+        source
+      }
+      environ_impact {
+        amount
+        category
+      }
+      is_green_energy
+      supplier_name
+    }
+    entrance_for_navigation {
+      latitude
+      longitude
+      name {
+        language
+        text
+      }
+    }
+    evses {
+      capabilities
+      connectors {
+        format
+        id
+        last_updated
+        max_amperage
+        max_electric_power
+        max_voltage
+        power
+        power_type
+        prices {
+          elements {
+            components {
+              price_excl_vat
+              step_size
+              type
+              vat
+            }
+            restrictions {
+              day_of_week
+              emsp_contract_date {
+                from
+                name
+                to
+              }
+              end_date
+              end_time
+              maximum_current
+              maximum_duration
+              maximum_kwh
+              maximum_power
+              maximum_price
+              minimum_current
+              minimum_duration
+              minimum_kwh
+              minimum_power
+              minimum_price
+              overstay_battery_percentage {
+                maximum
+                minimum
+                unit
+              }
+              overstay_time {
+                maximum
+                minimum
+                unit
+              }
+              reservation
+              start_date
+              start_time
+            }
+          }
+          external_id
+          last_updated
+          partner
+          partner_id
+          product {
+            currency
+            description
+            name
+            subscription_fee_excl_vat
+            subscription_type
+            type
+          }
+        }
+        standard
+        tariff {
+          country_code
+          currency
+          elements {
+            price_components {
+              price
+              step_size
+              type
+              vat
+            }
+            restrictions {
+              day_of_week
+              end_date
+              end_time
+              max_current
+              max_duration
+              max_kwh
+              max_power
+              min_current
+              min_duration
+              min_kwh
+              min_power
+              reservation
+              start_date
+              start_time
+            }
+          }
+          end_date_time
+          energy_mix {
+            energy_product_name
+            energy_sources {
+              percentage
+              source
+            }
+            environ_impact {
+              amount
+              category
+            }
+            is_green_energy
+            supplier_name
+          }
+          id
+          last_updated
+          max_price {
+            excl_vat
+            incl_vat
+          }
+          min_price {
+            excl_vat
+            incl_vat
+          }
+          party_id
+          start_date_time
+          tariff_alt_text {
+            language
+            text
+          }
+          tariff_alt_url
+          type
+        }
+        terms_and_conditions
+      }
+      coordinates {
+        latitude
+        longitude
+      }
+      cpo_external_id
+      evse_id
+      floor_level
+      images {
+        category
+        height
+        thumbnail
+        type
+        url
+        width
+      }
+      last_updated
+      parking_cost
+      parking_restrictions
+      physical_reference
+      status
+      status_schedule {
+        period_begin
+        period_end
+        status
+      }
+      uid
+    }
+    external_id
+    facilities
+    heavy_vehicles_properties {
+      allows_dangerous_goods
+      allows_overnight_parking
+      allows_rigid_vehicles
+      facilities
+      is_dedicated
+      is_drive_through
+      is_trailer_accessible
+    }
+    heavy_vehicles_restrictions {
+      allowed_types_EU
+      height(unit: $dimensionUnit)
+      length(unit: $dimensionUnit)
+      mass(unit: $weightUnit)
+      width(unit: $dimensionUnit)
+    }
+    id
+    images {
+      category
+      height
+      thumbnail
+      type
+      url
+      width
+    }
+    last_updated
+    location {
+      coordinates
+      type
+    }
+    location_category
+    name
+    opening_times {
+      exceptional_closings {
+        period_begin
+        period_end
+      }
+      exceptional_openings {
+        period_begin
+        period_end
+      }
+      regular_hours {
+        period_begin
+        period_end
+        weekday
+      }
+      twentyfourseven
+    }
+    operator {
+      id
+      name
+    }
+    owner {
+      id
+      name
+    }
+    parking_type
+    party_id
+    physical_address {
+      city
+      continent
+      country
+      county
+      formatted_address
+      municipality
+      number
+      postal_code
+      state_province
+      street
+    }
+    postal_code
+    power
+    predicted_occupancy {
+      occupancy
+      period_begin
+      period_end
+      weekday
+    }
+    realtime
+    related_locations {
+      latitude
+      longitude
+      name {
+        language
+        text
+      }
+    }
+    reliability_score
+    roaming {
+      android_app_link
+      card
+      ema_id
+      emsp
+      ios_app_link
+      partner_id
+    }
+    speed
+    state
+    status
+    suboperator {
+      id
+      name
+    }
+    support_phone_number
+    time_zone
+    vehicle_restrictions {
+      height(unit: $dimensionUnit)
+      length(unit: $dimensionUnit)
+      mass(unit: $weightUnit)
+      width(unit: $dimensionUnit)
+    }
+  }
+}"
+Variables: "{
+  "id": "63ea293ba4951b7f605791eb",
+  "distanceUnit": "kilometer",
+  "weightUnit": "kilogram"
+}"",
+      "type": "text",
+    },
+  ],
+}
+`;

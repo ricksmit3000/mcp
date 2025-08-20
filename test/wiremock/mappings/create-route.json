@@ -1,0 +1,11 @@
+{
+  "request": {
+    "method": "POST",
+    "url": "/graphql",
+    "bodyPatterns": [{ "contains": "createRoute(" }]
+  },
+  "response": {
+    "status": 200,
+    "jsonBody": { "data": { "item": "e4568f10-7da1-11f0-880d-28eb7d82c15b" } }
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "request": {
+    "method": "POST",
+    "url": "/graphql",
+    "bodyPatterns": [{ "contains": "stationAround(" }]
+  },
+  "response": {
+    "status": 200,
+    "jsonBody": {
+      "data": {
+        "list": [
+          {
+            "id": "63ea293ba4951b7f605791eb",
+            "name": "Community by Shell Recharge Nieuwezijds Voorburgwal 147",
+            "country_code": "NL",
+            "party_id": null,
+            "location": {
+              "type": "Point",
+              "coordinates": [4.89104604, 52.37316716]
+            },
+            "speed": "slow",
+            "operator": {
+              "id": "6236511a89ece637c44c1aca",
+              "name": "Community by Shell Recharge"
+            }
+          },
+          {
+            "id": "634b6c91f669c522b60c0c77",
+            "name": "NH Grand Hotel Krasnapolsky - Dam 9 1012JS Amsterdam",
+            "country_code": "NL",
+            "party_id": null,
+            "location": {
+              "type": "Point",
+              "coordinates": [4.89438038, 52.37273073]
+            },
+            "speed": "slow",
+            "operator": {
+              "id": "5e9a7005bf761c02e3166997",
+              "name": "Eneco"
+            }
+          },
+          {
+            "id": "6356014a27555af188bc6b93",
+            "name": "P21 AMS lader",
+            "country_code": "NL",
+            "party_id": null,
+            "location": {
+              "type": "Point",
+              "coordinates": [4.893005, 52.37163063]
+            },
+            "speed": "slow",
+            "operator": {
+              "id": "5e9475cb0edd64c323a1b7eb",
+              "name": "Allego"
+            }
+          },
+          {
+            "id": "67f3fd11b09c6a2458bcf0d9",
+            "name": "Q-Park Amsterdam de Bijenkorf",
+            "country_code": "NL",
+            "party_id": null,
+            "location": {
+              "type": "Point",
+              "coordinates": [4.89512812, 52.3739039]
+            },
+            "speed": "slow",
+            "operator": {
+              "id": "67b35250e46944a49a7b215c",
+              "name": "Q-Park Netherlands"
+            }
+          },
+          {
+            "id": "5e9a710abf761c6dea167960",
+            "name": "Paleisstraat 14",
+            "country_code": "NL",
+            "party_id": null,
+            "location": {
+              "type": "Point",
+              "coordinates": [4.88924124, 52.37228528]
+            },
+            "speed": "slow",
+            "operator": {
+              "id": "62a037da6473aef26c312d51",
+              "name": "EQUANS"
+            }
+          },
+          {
+            "id": "65f42d623d3971880703d0e8",
+            "name": "Van Leeuwen Nes 76",
+            "country_code": "NL",
+            "party_id": null,
+            "location": {
+              "type": "Point",
+              "coordinates": [4.89339839, 52.37097897]
+            },
+            "speed": "slow",
+            "operator": {
+              "id": "5e9a82babf761c4dd31727dc",
+              "name": "Van Leeuwen"
+            }
+          },
+          {
+            "id": "664c719ce1dcb3d385f8faf9",
+            "name": "Oudezijds Voorburgwal 266",
+            "country_code": "NL",
+            "party_id": null,
+            "location": {
+              "type": "Point",
+              "coordinates": [4.89516216, 52.37142242]
+            },
+            "speed": "slow",
+            "operator": {
+              "id": "62a037da6473aef26c312d51",
+              "name": "EQUANS"
+            }
+          },
+          {
+            "id": "6601441321ac25fac76c10c7",
+            "name": "Singel 214",
+            "country_code": "NL",
+            "party_id": null,
+            "location": {
+              "type": "Point",
+              "coordinates": [4.88872172, 52.37362862]
+            },
+            "speed": "slow",
+            "operator": {
+              "id": "62a037da6473aef26c312d51",
+              "name": "EQUANS"
+            }
+          },
+          {
+            "id": "67657edee02947a25c33db6f",
+            "name": "Community by Shell Recharge Beursstraat 39",
+            "country_code": "NL",
+            "party_id": null,
+            "location": {
+              "type": "Point",
+              "coordinates": [4.8958008, 52.3744014]
+            },
+            "speed": "fast",
+            "operator": {
+              "id": "6236511a89ece637c44c1aca",
+              "name": "Community by Shell Recharge"
+            }
+          },
+          {
+            "id": "609e6b76aaddcde6b08c32b5",
+            "name": "Singel 250",
+            "country_code": "NL",
+            "party_id": null,
+            "location": {
+              "type": "Point",
+              "coordinates": [4.88842242, 52.37293293]
+            },
+            "speed": "slow",
+            "operator": {
+              "id": "62a037da6473aef26c312d51",
+              "name": "EQUANS"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

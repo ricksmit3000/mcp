@@ -1,0 +1,556 @@
+{
+  "request": {
+    "method": "POST",
+    "url": "/graphql",
+    "bodyPatterns": [{ "contains": "vehicleList(" }]
+  },
+  "response": {
+    "status": 200,
+    "jsonBody": {
+      "data": {
+        "list": [
+          {
+            "id": "646ca73f3f6beb1fcbdbdf70",
+            "naming": {
+              "make": "Abarth",
+              "model": "500e",
+              "chargetrip_version": "Convertible"
+            },
+            "drivetrain": {
+              "type": "BEV"
+            },
+            "connectors": [
+              {
+                "standard": "IEC_62196_T2",
+                "power": 11
+              },
+              {
+                "standard": "IEC_62196_T2_COMBO",
+                "power": 67
+              }
+            ],
+            "adapters": [],
+            "battery": {
+              "full_kwh": 42.2,
+              "usable_kwh": 37.8,
+              "type": "lithium_ion"
+            },
+            "body": {
+              "seats": 4
+            },
+            "availability": {
+              "status": "available"
+            },
+            "range": {
+              "chargetrip_range": {
+                "worst": 173,
+                "best": 193
+              }
+            },
+            "media": {
+              "image": {
+                "url": "https://cars.chargetrip.io/646cad69aaf5a9205eafdd1a.png",
+                "thumbnail_url": "https://cars.chargetrip.io/646cad69aaf5a9205eafdd1a-e09bde673cfb63561b9f0e35a2be489f30839a3e.png"
+              }
+            },
+            "routing": {
+              "fast_charging_support": true
+            },
+            "connect": {
+              "providers": []
+            },
+            "region": ["EU", "OC", "AS"],
+            "purpose": "passenger",
+            "type": "car"
+          },
+          {
+            "id": "646ca7235452611fc99432b0",
+            "naming": {
+              "make": "Abarth",
+              "model": "500e",
+              "chargetrip_version": "Hatchback"
+            },
+            "drivetrain": {
+              "type": "BEV"
+            },
+            "connectors": [
+              {
+                "standard": "IEC_62196_T2",
+                "power": 11
+              },
+              {
+                "standard": "IEC_62196_T2_COMBO",
+                "power": 67
+              }
+            ],
+            "adapters": [],
+            "battery": {
+              "full_kwh": 42.2,
+              "usable_kwh": 37.8,
+              "type": "lithium_ion"
+            },
+            "body": {
+              "seats": 4
+            },
+            "availability": {
+              "status": "available"
+            },
+            "range": {
+              "chargetrip_range": {
+                "worst": 199,
+                "best": 224
+              }
+            },
+            "media": {
+              "image": {
+                "url": "https://cars.chargetrip.io/646cad57090bbf205ced291b.png",
+                "thumbnail_url": "https://cars.chargetrip.io/646cad57090bbf205ced291b-188880bbb3365522700ed0b30bcabd14e9aa825b.png"
+              }
+            },
+            "routing": {
+              "fast_charging_support": true
+            },
+            "connect": {
+              "providers": []
+            },
+            "region": ["EU", "OC", "AS"],
+            "purpose": "passenger",
+            "type": "car"
+          },
+          {
+            "id": "638157687592b0f2c57fc08f",
+            "naming": {
+              "make": "Abarth",
+              "model": "500e",
+              "chargetrip_version": "Scorpionissima"
+            },
+            "drivetrain": {
+              "type": "BEV"
+            },
+            "connectors": [
+              {
+                "standard": "IEC_62196_T2",
+                "power": 11
+              },
+              {
+                "standard": "IEC_62196_T2_COMBO",
+                "power": 67
+              }
+            ],
+            "adapters": [],
+            "battery": {
+              "full_kwh": 42.2,
+              "usable_kwh": 37.8,
+              "type": "lithium_ion"
+            },
+            "body": {
+              "seats": 4
+            },
+            "availability": {
+              "status": "no_longer_available"
+            },
+            "range": {
+              "chargetrip_range": {
+                "worst": 181,
+                "best": 203
+              }
+            },
+            "media": {
+              "image": {
+                "url": "https://cars.chargetrip.io/6385be4b150257d93e72d848.png",
+                "thumbnail_url": "https://cars.chargetrip.io/6385be4b150257d93e72d848-f0e2178714a873acb2f18d8301694359e3b53ab1.png"
+              }
+            },
+            "routing": {
+              "fast_charging_support": true
+            },
+            "connect": {
+              "providers": []
+            },
+            "region": ["EU", "OC", "AS"],
+            "purpose": "passenger",
+            "type": "car"
+          },
+          {
+            "id": "6731c0d440e03449fc079914",
+            "naming": {
+              "make": "Abarth",
+              "model": "600e",
+              "chargetrip_version": "Scorpionissima"
+            },
+            "drivetrain": {
+              "type": "BEV"
+            },
+            "connectors": [
+              {
+                "standard": "IEC_62196_T2",
+                "power": 11
+              },
+              {
+                "standard": "IEC_62196_T2_COMBO",
+                "power": 79
+              }
+            ],
+            "adapters": [],
+            "battery": {
+              "full_kwh": 54,
+              "usable_kwh": 50.8,
+              "type": "lithium_ion"
+            },
+            "body": {
+              "seats": 5
+            },
+            "availability": {
+              "status": "available"
+            },
+            "range": {
+              "chargetrip_range": {
+                "worst": 232,
+                "best": 261
+              }
+            },
+            "media": {
+              "image": {
+                "url": "https://cars.chargetrip.io/673317fd1fe8b017cf6a8663.png",
+                "thumbnail_url": "https://cars.chargetrip.io/673317fd1fe8b017cf6a8663-894d84db13cea8481c7c00021a4eebd781b7eff2.png"
+              }
+            },
+            "routing": {
+              "fast_charging_support": true
+            },
+            "connect": {
+              "providers": []
+            },
+            "region": ["EU"],
+            "purpose": "passenger",
+            "type": "car"
+          },
+          {
+            "id": "6731c0d20e68fb49fcfcfc43",
+            "naming": {
+              "make": "Abarth",
+              "model": "600e",
+              "chargetrip_version": "Turismo"
+            },
+            "drivetrain": {
+              "type": "BEV"
+            },
+            "connectors": [
+              {
+                "standard": "IEC_62196_T2",
+                "power": 11
+              },
+              {
+                "standard": "IEC_62196_T2_COMBO",
+                "power": 79
+              }
+            ],
+            "adapters": [],
+            "battery": {
+              "full_kwh": 54,
+              "usable_kwh": 50.8,
+              "type": "lithium_ion"
+            },
+            "body": {
+              "seats": 5
+            },
+            "availability": {
+              "status": "available"
+            },
+            "range": {
+              "chargetrip_range": {
+                "worst": 232,
+                "best": 261
+              }
+            },
+            "media": {
+              "image": {
+                "url": "https://cars.chargetrip.io/67331802c3c63317cfc3de13.png",
+                "thumbnail_url": "https://cars.chargetrip.io/67331802c3c63317cfc3de13-0cbbc812360c4a390c56daaf1c60fb5e28f300b3.png"
+              }
+            },
+            "routing": {
+              "fast_charging_support": true
+            },
+            "connect": {
+              "providers": []
+            },
+            "region": ["EU"],
+            "purpose": "passenger",
+            "type": "car"
+          },
+          {
+            "id": "6707980511eb0435fbf01724",
+            "naming": {
+              "make": "Acura",
+              "model": "ZDX",
+              "chargetrip_version": "A-Spec AWD"
+            },
+            "drivetrain": {
+              "type": "BEV"
+            },
+            "connectors": [
+              {
+                "standard": "IEC_62196_T2",
+                "power": 11
+              },
+              {
+                "standard": "IEC_62196_T2_COMBO",
+                "power": 190
+              }
+            ],
+            "adapters": [],
+            "battery": {
+              "full_kwh": 102,
+              "usable_kwh": 98,
+              "type": null
+            },
+            "body": {
+              "seats": 5
+            },
+            "availability": {
+              "status": "available"
+            },
+            "range": {
+              "chargetrip_range": {
+                "worst": 387,
+                "best": 432
+              }
+            },
+            "media": {
+              "image": {
+                "url": "https://cars.chargetrip.io/6707b8f54a41b9560469f7e5.png",
+                "thumbnail_url": "https://cars.chargetrip.io/6707b8f54a41b9560469f7e5-9945e59f6698b1ed13477fc817bdbefe8270a041.png"
+              }
+            },
+            "routing": {
+              "fast_charging_support": true
+            },
+            "connect": {
+              "providers": []
+            },
+            "region": ["NA", "AS"],
+            "purpose": "passenger",
+            "type": "car"
+          },
+          {
+            "id": "670797fe2131fb35fb683c82",
+            "naming": {
+              "make": "Acura",
+              "model": "ZDX",
+              "chargetrip_version": "A-Spec RWD"
+            },
+            "drivetrain": {
+              "type": "BEV"
+            },
+            "connectors": [
+              {
+                "standard": "IEC_62196_T2",
+                "power": 11
+              },
+              {
+                "standard": "IEC_62196_T2_COMBO",
+                "power": 190
+              }
+            ],
+            "adapters": [],
+            "battery": {
+              "full_kwh": 102,
+              "usable_kwh": 98,
+              "type": null
+            },
+            "body": {
+              "seats": 5
+            },
+            "availability": {
+              "status": "available"
+            },
+            "range": {
+              "chargetrip_range": {
+                "worst": 384,
+                "best": 428
+              }
+            },
+            "media": {
+              "image": {
+                "url": "https://cars.chargetrip.io/6707b8ec2a272d560458c0c6.png",
+                "thumbnail_url": "https://cars.chargetrip.io/6707b8ec2a272d560458c0c6-54e040d64df7582111c0a27ac6b43c7696dd3f8e.png"
+              }
+            },
+            "routing": {
+              "fast_charging_support": true
+            },
+            "connect": {
+              "providers": []
+            },
+            "region": ["NA", "AS"],
+            "purpose": "passenger",
+            "type": "car"
+          },
+          {
+            "id": "6707980ecf084e35fb8236f0",
+            "naming": {
+              "make": "Acura",
+              "model": "ZDX",
+              "chargetrip_version": "Type S"
+            },
+            "drivetrain": {
+              "type": "BEV"
+            },
+            "connectors": [
+              {
+                "standard": "IEC_62196_T2",
+                "power": 11
+              },
+              {
+                "standard": "IEC_62196_T2_COMBO",
+                "power": 190
+              }
+            ],
+            "adapters": [],
+            "battery": {
+              "full_kwh": 102,
+              "usable_kwh": 98,
+              "type": null
+            },
+            "body": {
+              "seats": 5
+            },
+            "availability": {
+              "status": "available"
+            },
+            "range": {
+              "chargetrip_range": {
+                "worst": 339,
+                "best": 376
+              }
+            },
+            "media": {
+              "image": {
+                "url": "https://cars.chargetrip.io/6707b8fbe40ff9560ed5a123.png",
+                "thumbnail_url": "https://cars.chargetrip.io/6707b8fbe40ff9560ed5a123-4065c16ae18acaa32ec6704b10b63ccac052de14.png"
+              }
+            },
+            "routing": {
+              "fast_charging_support": true
+            },
+            "connect": {
+              "providers": []
+            },
+            "region": ["NA", "AS"],
+            "purpose": "passenger",
+            "type": "car"
+          },
+          {
+            "id": "5f043da2bc262f1627fc0333",
+            "naming": {
+              "make": "Aiways",
+              "model": "U5",
+              "chargetrip_version": "63 kWh (2020 - 2022)"
+            },
+            "drivetrain": {
+              "type": "BEV"
+            },
+            "connectors": [
+              {
+                "standard": "IEC_62196_T2",
+                "power": 6.6
+              },
+              {
+                "standard": "IEC_62196_T2_COMBO",
+                "power": 78
+              }
+            ],
+            "adapters": [],
+            "battery": {
+              "full_kwh": 63,
+              "usable_kwh": 60,
+              "type": "lithium_ion"
+            },
+            "body": {
+              "seats": 5
+            },
+            "availability": {
+              "status": "no_longer_available"
+            },
+            "range": {
+              "chargetrip_range": {
+                "worst": 280,
+                "best": 314
+              }
+            },
+            "media": {
+              "image": {
+                "url": "https://cars.chargetrip.io/642d1f78b401be28fae31ff4.png",
+                "thumbnail_url": "https://cars.chargetrip.io/642d1f78b401be28fae31ff4-b23533754d1063ca7c975f9edaf6b3265f2e4b33.png"
+              }
+            },
+            "routing": {
+              "fast_charging_support": true
+            },
+            "connect": {
+              "providers": []
+            },
+            "region": ["AS", "EU"],
+            "purpose": "passenger",
+            "type": "car"
+          },
+          {
+            "id": "6261f0371b50697eb77bf4cd",
+            "naming": {
+              "make": "Aiways",
+              "model": "U5",
+              "chargetrip_version": "63 kWh (2022 - present)"
+            },
+            "drivetrain": {
+              "type": "BEV"
+            },
+            "connectors": [
+              {
+                "standard": "IEC_62196_T2",
+                "power": 11
+              },
+              {
+                "standard": "IEC_62196_T2_COMBO",
+                "power": 78
+              }
+            ],
+            "adapters": [],
+            "battery": {
+              "full_kwh": 63,
+              "usable_kwh": 60,
+              "type": "lithium_ion"
+            },
+            "body": {
+              "seats": 5
+            },
+            "availability": {
+              "status": "available"
+            },
+            "range": {
+              "chargetrip_range": {
+                "worst": 280,
+                "best": 314
+              }
+            },
+            "media": {
+              "image": {
+                "url": "https://cars.chargetrip.io/627492cbbf2e2c73dbc9bf72.png",
+                "thumbnail_url": "https://cars.chargetrip.io/627492cbbf2e2c73dbc9bf72-052a1ecdf9acd75a9644a3737630bb9196c10585.png"
+              }
+            },
+            "routing": {
+              "fast_charging_support": true
+            },
+            "connect": {
+              "providers": []
+            },
+            "region": ["EU", "AS"],
+            "purpose": "passenger",
+            "type": "car"
+          }
+        ]
+      }
+    }
+  }
+}

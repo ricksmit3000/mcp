@@ -1,0 +1,59 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`Chargetrip MCP -> emissions should return all emissions data for route with id \`e4568f10-7da1-11f0-880d-28eb7d82c15b\` and details id \`e5918010-7da1-11f0-9504-6371214e66f0\`: emission_by_route_id 1`] = `
+{
+  "content": [
+    {
+      "text": "Here is the response of the API for the emissions:",
+      "type": "text",
+    },
+    {
+      "text": "Emissions for route with ID **e4568f10-7da1-11f0-880d-28eb7d82c15b** (details ID e5918010-7da1-11f0-9504-6371214e66f0) has the following details:
+- **CO2e Saved**: 12002 gram
+- **Gasoline Vehicle Emissions**:
+	- Total: 177063.99604909596 gram
+	- ISO 14083: 124364.83428392265 gram
+- **Diesel Vehicle Emissions**:
+	- Total: 198549.96556264814 gram
+	- ISO 14083: 145850.80379747483 gram
+- **Route Vehicle Emissions**:
+	- Total: 165062.371595838 gram
+	- ISO 14083: 53022.8772 gram",
+      "type": "text",
+    },
+    {
+      "text": "Here is the query that was used to fetch the emissions:",
+      "type": "text",
+    },
+    {
+      "text": "Query: "query EmissionsById(
+  $routeId: ID!
+  $routeDetailsId: ID!
+  $emissionUnit: EmissionUnit
+) {
+  item: getRouteEmissions(route_id: $routeId route_details_id: $routeDetailsId) {
+    co2e_saved(unit: $emissionUnit)
+    gasoline_vehicle: internal_combustion_vehicle(fuel_type: gasoline) {
+      total(unit: $emissionUnit)
+      iso_14083_2023(unit: $emissionUnit)
+    }
+    diesel_vehicle: internal_combustion_vehicle(fuel_type: diesel) {
+      total(unit: $emissionUnit)
+      iso_14083_2023(unit: $emissionUnit)
+    }
+    route_vehicle {
+      total(unit: $emissionUnit)
+      iso_14083_2023(unit: $emissionUnit)
+    }
+  }
+}"
+Variables: "{
+  "routeId": "e4568f10-7da1-11f0-880d-28eb7d82c15b",
+  "routeDetailsId": "e5918010-7da1-11f0-9504-6371214e66f0",
+  "emissionUnit": "gram"
+}"",
+      "type": "text",
+    },
+  ],
+}
+`;

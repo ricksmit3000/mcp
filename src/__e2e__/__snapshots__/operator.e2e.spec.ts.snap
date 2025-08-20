@@ -1,0 +1,190 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`Chargetrip MCP -> operators should return a list of 10 operators: operator_list 1`] = `
+{
+  "content": [
+    {
+      "text": "Here is the response of the API for the list:",
+      "type": "text",
+    },
+    {
+      "text": "- **Digital Energy Solutions GmbH & Co. KG** (with operator ID: 5e9a78a0bf761c224116c535) has the following details
+	- **Name**: Digital Energy Solutions GmbH & Co. KG
+	- **Countries**: DE
+	- **Ranking Levels**:
+		- **Low**: None
+		- **Medium**: None
+		- **High**: None
+	- **Excluded Countries**: None
+- **Engströms Bil** (with operator ID: 5e9a761dbf761cf27116ad20) has the following details
+	- **Name**: Engströms Bil
+	- **Countries**: SE
+	- **Ranking Levels**:
+		- **Low**: None
+		- **Medium**: None
+		- **High**: None
+	- **Excluded Countries**: None
+- **BKK** (with operator ID: 5e9a756ebf761cd75e16a69d) has the following details
+	- **Name**: BKK
+	- **Countries**: NO
+	- **Ranking Levels**:
+		- **Low**: None
+		- **Medium**: None
+		- **High**: None
+	- **Excluded Countries**: None
+- **Stadtwerke Ausburg Energie GmbH** (with operator ID: 5e9a789bbf761c067816c500) has the following details
+	- **Name**: Stadtwerke Ausburg Energie GmbH
+	- **Countries**: Not specified
+	- **Ranking Levels**:
+		- **Low**: None
+		- **Medium**: None
+		- **High**: None
+	- **Excluded Countries**: None
+- **Stadtwerke Waldshut-Tiengen GmbH** (with operator ID: 5e9a789bbf761c9c0916c4fe) has the following details
+	- **Name**: Stadtwerke Waldshut-Tiengen GmbH
+	- **Countries**: CH, DE
+	- **Ranking Levels**:
+		- **Low**: None
+		- **Medium**: None
+		- **High**: None
+	- **Excluded Countries**: None
+- **Stadtwerke Dreieich GmbH** (with operator ID: 5e9a79d6bf761c4f1816d021) has the following details
+	- **Name**: Stadtwerke Dreieich GmbH
+	- **Countries**: DE
+	- **Ranking Levels**:
+		- **Low**: None
+		- **Medium**: None
+		- **High**: None
+	- **Excluded Countries**: None
+- **Energie- und Wasserversorgung Bonn/Rhein-Sieg GmbH** (with operator ID: 5e9a79f2bf761c15ca16d11a) has the following details
+	- **Name**: Energie- und Wasserversorgung Bonn/Rhein-Sieg GmbH
+	- **Countries**: DE
+	- **Ranking Levels**:
+		- **Low**: None
+		- **Medium**: None
+		- **High**: None
+	- **Excluded Countries**: None
+- **Stadtwerke Menden GmbH** (with operator ID: 5e9a7980bf761c60dd16cd09) has the following details
+	- **Name**: Stadtwerke Menden GmbH
+	- **Countries**: DE
+	- **Ranking Levels**:
+		- **Low**: None
+		- **Medium**: None
+		- **High**: None
+	- **Excluded Countries**: None
+- **Etelä-Savon Energia** (with operator ID: 5e9a75cabf761c836716aa1f) has the following details
+	- **Name**: Etelä-Savon Energia
+	- **Countries**: FI
+	- **Ranking Levels**:
+		- **Low**: None
+		- **Medium**: None
+		- **High**: None
+	- **Excluded Countries**: None
+- **BELKAW GmbH** (with operator ID: 5e9a7918bf761c5d6a16c97c) has the following details
+	- **Name**: BELKAW GmbH
+	- **Countries**: DE
+	- **Ranking Levels**:
+		- **Low**: None
+		- **Medium**: None
+		- **High**: None
+	- **Excluded Countries**: None",
+      "type": "text",
+    },
+    {
+      "text": "Here is the query that was used to fetch the list:",
+      "type": "text",
+    },
+    {
+      "text": "Query: "query OperatorList(
+  $size: Int
+  $page: Int
+  $search: String
+	$filter: OperatorListFilter 
+) {
+  list: operatorList(
+    size: $size
+    page: $page
+    search: $search
+    filter: $filter
+  ) {
+    id
+    name
+    countries
+    ranking_levels {
+      high
+      low
+      medium
+    }
+    excluded_countries
+  }
+}"
+Variables: "{
+  "size": 10
+}"",
+      "type": "text",
+    },
+  ],
+}
+`;
+
+exports[`Chargetrip MCP -> operators should return all details for operator with id \`5e9a78a0bf761c224116c535\`: operator_by_id 1`] = `
+{
+  "content": [
+    {
+      "text": "Here is the response of the API for the operator:",
+      "type": "text",
+    },
+    {
+      "text": "**Digital Energy Solutions GmbH & Co. KG** (with operator ID: 5e9a78a0bf761c224116c535) has the following details
+- **Name**: Digital Energy Solutions GmbH & Co. KG
+- **Countries**: DE
+- **Ranking Levels**:
+	- **Low**: None
+	- **Medium**: None
+	- **High**: None
+- **Excluded Countries**: None
+- **Contact**:
+	- **Website**: https://www.digital-energysolutions.de/",
+      "type": "text",
+    },
+    {
+      "text": "Here is the query that was used to fetch the operator:",
+      "type": "text",
+    },
+    {
+      "text": "Query: "query OperatorById(
+  $id:ID! 
+) {
+  item: operator(id: $id) {
+    id
+    name
+    logo {
+      thumbnail
+      url
+    }
+    contact {
+      email
+      facebook
+      phone
+      properties
+      twitter
+      website
+    }
+    website
+    countries
+    excluded_countries
+    ranking_levels {
+      high
+      low
+      medium
+    }
+  }
+}"
+Variables: "{
+  "id": "5e9a78a0bf761c224116c535"
+}"",
+      "type": "text",
+    },
+  ],
+}
+`;

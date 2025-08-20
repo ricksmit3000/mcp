@@ -1,0 +1,216 @@
+{
+  "request": {
+    "method": "POST",
+    "url": "/graphql",
+    "bodyPatterns": [{ "contains": "getRoute(" }]
+  },
+  "response": {
+    "status": 200,
+    "jsonBody": {
+      "data": {
+        "item": {
+          "id": "e4568f10-7da1-11f0-880d-28eb7d82c15b",
+          "status": "done",
+          "recommended": {
+            "id": "e5918010-7da1-11f0-9504-6371214e66f0",
+            "alternative_stations": [],
+            "charges": 2,
+            "consumption": 151.841,
+            "distance": 660374,
+            "durations": {
+              "charging": 2272,
+              "driving": 23689,
+              "ferry": 0,
+              "stopover": 0,
+              "total": 25961
+            },
+            "elevation": {
+              "down": 323584,
+              "maximum": 601,
+              "minimum": 4,
+              "up": 323584
+            },
+            "legs": [
+              {
+                "consumption": 63.871,
+                "destination": {
+                  "geometry": {
+                    "coordinates": [13.79669569, 51.91111111],
+                    "type": "Point"
+                  },
+                  "properties": {
+                    "air_pressure": 1013.25,
+                    "duration": null,
+                    "external_station_id": null,
+                    "name": "Aral pulse Autobahn 13 Luckau",
+                    "occupants": 1,
+                    "solar_irradiance": 400,
+                    "station_id": "6694f85470c91a7a56f3deec",
+                    "temperature": 25,
+                    "total_cargo_weight": null,
+                    "total_occupant_weight": 80
+                  },
+                  "type": "Feature"
+                },
+                "distance": 269122,
+                "durations": {
+                  "charging": 1305,
+                  "driving": 9581,
+                  "ferry": 0,
+                  "stopover": 0,
+                  "total": 10886
+                },
+                "origin": {
+                  "geometry": {
+                    "coordinates": [14.4167, 50.0833],
+                    "type": "Point"
+                  },
+                  "properties": {
+                    "air_pressure": 1013.25,
+                    "duration": null,
+                    "external_station_id": null,
+                    "name": "Prague, Czech",
+                    "occupants": 1,
+                    "solar_irradiance": 400,
+                    "station_id": null,
+                    "temperature": 25,
+                    "total_cargo_weight": null,
+                    "total_occupant_weight": 80
+                  },
+                  "type": "Feature"
+                },
+                "range_after_charge": 59.569,
+                "range_at_destination": 10.129,
+                "range_at_origin": 74,
+                "station": {
+                  "connector_id": "33ce18c1-7e7c-459d-901d-c5b5aa9b5080",
+                  "evse_id": "DE*BPE*E0FC61*02*06",
+                  "station_id": "6694f85470c91a7a56f3deec"
+                },
+                "tags": ["highway", "toll", "crossborder", "road"],
+                "type": "station"
+              },
+              {
+                "consumption": 44.646,
+                "destination": {
+                  "geometry": {
+                    "coordinates": [12.53336536, 53.06794094],
+                    "type": "Point"
+                  },
+                  "properties": {
+                    "air_pressure": 1013.25,
+                    "duration": 0,
+                    "external_station_id": null,
+                    "name": "Shell Recharge Fretzdorfer Steinstraße 9",
+                    "occupants": 1,
+                    "solar_irradiance": 400,
+                    "station_id": "626ff0af24ff5ebcb046883a",
+                    "temperature": 25,
+                    "total_cargo_weight": null,
+                    "total_occupant_weight": 80
+                  },
+                  "type": "Feature"
+                },
+                "distance": 199915,
+                "durations": {
+                  "charging": 967,
+                  "driving": 7098,
+                  "ferry": 0,
+                  "stopover": 0,
+                  "total": 8065
+                },
+                "origin": {
+                  "geometry": {
+                    "coordinates": [13.79669569, 51.91111111],
+                    "type": "Point"
+                  },
+                  "properties": {
+                    "air_pressure": 1013.25,
+                    "duration": null,
+                    "external_station_id": null,
+                    "name": "Aral pulse Autobahn 13 Luckau",
+                    "occupants": 1,
+                    "solar_irradiance": 400,
+                    "station_id": "6694f85470c91a7a56f3deec",
+                    "temperature": 25,
+                    "total_cargo_weight": null,
+                    "total_occupant_weight": 80
+                  },
+                  "type": "Feature"
+                },
+                "range_after_charge": 50.724,
+                "range_at_destination": 14.923,
+                "range_at_origin": 59.569,
+                "station": {
+                  "connector_id": "3605",
+                  "evse_id": "DE*TNM*EGL49*01*9179*02*1",
+                  "station_id": "626ff0af24ff5ebcb046883a"
+                },
+                "tags": ["highway", "road"],
+                "type": "station"
+              },
+              {
+                "consumption": 43.324,
+                "destination": {
+                  "geometry": {
+                    "coordinates": [10, 53.55],
+                    "type": "Point"
+                  },
+                  "properties": {
+                    "air_pressure": 1013.25,
+                    "duration": null,
+                    "external_station_id": null,
+                    "name": "Hamburg, Germany",
+                    "occupants": 1,
+                    "solar_irradiance": 400,
+                    "station_id": null,
+                    "temperature": 25,
+                    "total_cargo_weight": null,
+                    "total_occupant_weight": 80
+                  },
+                  "type": "Feature"
+                },
+                "distance": 191337,
+                "durations": {
+                  "charging": 0,
+                  "driving": 7010,
+                  "ferry": 0,
+                  "stopover": 0,
+                  "total": 7010
+                },
+                "origin": {
+                  "geometry": {
+                    "coordinates": [12.53336536, 53.06794094],
+                    "type": "Point"
+                  },
+                  "properties": {
+                    "air_pressure": 1013.25,
+                    "duration": 0,
+                    "external_station_id": null,
+                    "name": "Shell Recharge Fretzdorfer Steinstraße 9",
+                    "occupants": 1,
+                    "solar_irradiance": 400,
+                    "station_id": "626ff0af24ff5ebcb046883a",
+                    "temperature": 25,
+                    "total_cargo_weight": null,
+                    "total_occupant_weight": 80
+                  },
+                  "type": "Feature"
+                },
+                "range_after_charge": null,
+                "range_at_destination": 7.4,
+                "range_at_origin": 50.724,
+                "station": null,
+                "tags": ["highway", "road"],
+                "type": "final"
+              }
+            ],
+            "range_at_destination": 7.4,
+            "range_at_origin": 74,
+            "tags": ["highway", "toll", "crossborder", "road"]
+          }
+        }
+      }
+    }
+  }
+}

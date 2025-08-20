@@ -1,0 +1,339 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`Chargetrip MCP -> route should return all details for route with id \`e4568f10-7da1-11f0-880d-28eb7d82c15b\`: route_by_id 1`] = `
+{
+  "content": [
+    {
+      "text": "Here is the response of the API for the route:",
+      "type": "text",
+    },
+    {
+      "text": "Route with ID **e4568f10-7da1-11f0-880d-28eb7d82c15b** has the following details:
+	- **Status**: done
+	- **Recommended Alternative**:
+		- **ID**: e5918010-7da1-11f0-9504-6371214e66f0
+		- **Number of charging stop**: 2
+		- **Energy consumption**: 151.841 kW
+		- **Distance**: 660374 kilometer
+		- **Duration**:
+			- **Total duration of the trip**: 25961 seconds
+			- **While driving**: 23689 seconds
+			- **While charging**: 2272 seconds
+		- **Elevation**:
+			- **Going up**: 323584 kilometer
+			- **Doing down**: 323584 kilometer
+			- **Maximum elevation height**: 601 kilometer
+			- **Minimum elevation height**: 4 kilometer
+		- **Legs**:
+			- Leg from Prague, Czech [14.4167,50.0833] to Aral pulse Autobahn 13 Luckau [13.79669569, 51.91111111]:
+				- **Type of the leg**: station
+				- **Energy consumption**: 63.871 kWh
+				- **Distance**: 269122 kilometer
+				- **Duration**:
+					- **Total duration of the trip**: 10886 seconds
+					- **While driving**: 9581 seconds
+					- **While charging**: 1305 seconds
+				- **Tags**: highway, toll, crossborder, road
+				- **Station**:
+					- **Station ID**: 6694f85470c91a7a56f3deec
+					- **EVSE ID**: DE*BPE*E0FC61*02*06
+					- **Connector ID**: 33ce18c1-7e7c-459d-901d-c5b5aa9b5080
+				- **Range after charge at the end of the leg**: 59.569 kilometer
+				- **Range at Origin**: 74 kilometer
+				- **Range at Destination**: 10.129 kilometer
+				- **Origin**:
+					- **Name**: Prague, Czech
+					- **Coordinates**: [14.4167, 50.0833]
+					- **Temperature**: 25 Celsius
+					- **Air pressure**: 1013.25 Pa
+					- **Solar irradiance**: 400
+					- **Total Cargo Weight**: 0 kilogram
+					- **Total Occupant Weight**: 80 kilogram
+				- **Destination**:
+					- **Name**: Aral pulse Autobahn 13 Luckau
+					- **Coordinates**: [13.79669569, 51.91111111]
+					- **Temperature**: 25 Celsius
+					- **Air pressure**: 1013.25 Pa
+					- **Solar irradiance**: 400
+					- **Total Cargo Weight**: 0 kilogram
+					- **Total Occupant Weight**: 80 kilogram
+			- Leg from Aral pulse Autobahn 13 Luckau [13.79669569,51.91111111] to Shell Recharge Fretzdorfer Steinstraße 9 [12.53336536, 53.06794094]:
+				- **Type of the leg**: station
+				- **Energy consumption**: 44.646 kWh
+				- **Distance**: 199915 kilometer
+				- **Duration**:
+					- **Total duration of the trip**: 8065 seconds
+					- **While driving**: 7098 seconds
+					- **While charging**: 967 seconds
+				- **Tags**: highway, road
+				- **Station**:
+					- **Station ID**: 626ff0af24ff5ebcb046883a
+					- **EVSE ID**: DE*TNM*EGL49*01*9179*02*1
+					- **Connector ID**: 3605
+				- **Range after charge at the end of the leg**: 50.724 kilometer
+				- **Range at Origin**: 59.569 kilometer
+				- **Range at Destination**: 14.923 kilometer
+				- **Origin**:
+					- **Name**: Aral pulse Autobahn 13 Luckau
+					- **Coordinates**: [13.79669569, 51.91111111]
+					- **Temperature**: 25 Celsius
+					- **Air pressure**: 1013.25 Pa
+					- **Solar irradiance**: 400
+					- **Total Cargo Weight**: 0 kilogram
+					- **Total Occupant Weight**: 80 kilogram
+				- **Destination**:
+					- **Name**: Shell Recharge Fretzdorfer Steinstraße 9
+					- **Coordinates**: [12.53336536, 53.06794094]
+					- **Temperature**: 25 Celsius
+					- **Air pressure**: 1013.25 Pa
+					- **Solar irradiance**: 400
+					- **Total Cargo Weight**: 0 kilogram
+					- **Total Occupant Weight**: 80 kilogram
+			- Leg from Shell Recharge Fretzdorfer Steinstraße 9 [12.53336536,53.06794094] to Hamburg, Germany [10, 53.55]:
+				- **Type of the leg**: final
+				- **Energy consumption**: 43.324 kWh
+				- **Distance**: 191337 kilometer
+				- **Duration**:
+					- **Total duration of the trip**: 7010 seconds
+					- **While driving**: 7010 seconds
+					- **While charging**: 0 seconds
+				- **Tags**: highway, road
+				- **Range at Origin**: 50.724 kilometer
+				- **Range at Destination**: 7.4 kilometer
+				- **Origin**:
+					- **Name**: Shell Recharge Fretzdorfer Steinstraße 9
+					- **Coordinates**: [12.53336536, 53.06794094]
+					- **Temperature**: 25 Celsius
+					- **Air pressure**: 1013.25 Pa
+					- **Solar irradiance**: 400
+					- **Total Cargo Weight**: 0 kilogram
+					- **Total Occupant Weight**: 80 kilogram
+				- **Destination**:
+					- **Name**: Hamburg, Germany
+					- **Coordinates**: [10, 53.55]
+					- **Temperature**: 25 Celsius
+					- **Air pressure**: 1013.25 Pa
+					- **Solar irradiance**: 400
+					- **Total Cargo Weight**: 0 kilogram
+					- **Total Occupant Weight**: 80 kilogram
+		- **Range at Origin**: 74 kilometer
+		- **Range at Destination**: 7.4 kilometer
+		- **Tags**: highway, toll, crossborder, road",
+      "type": "text",
+    },
+    {
+      "text": "Here is the query that was used to fetch the route:",
+      "type": "text",
+    },
+    {
+      "text": "Query: "query RouteById(
+  $id: ID!
+  $distanceUnit: DistanceUnit
+  $temperatureUnit: TemperatureUnit
+  $weightUnit: WeightUnit
+  $stateOfChargeUnit: StateOfChargeUnit
+) {
+  item: getRoute(id: $id) {
+    id
+    status
+    recommended {
+      id
+      alternative_stations {
+        location {
+          coordinates
+          type
+        }
+        operator_ranking
+        speed
+        status
+      }
+      charges
+      consumption
+      distance(unit: $distanceUnit)
+      durations {
+        charging
+        driving
+        ferry
+        stopover
+        total
+      }
+      elevation {
+        down(unit: $distanceUnit)
+        maximum(unit: $distanceUnit)
+        minimum(unit: $distanceUnit)
+        up(unit: $distanceUnit)
+      }
+      legs {
+        consumption
+        destination {
+          geometry {
+            coordinates
+            type
+          }
+          properties {
+            air_pressure
+            duration
+            external_station_id
+            name
+            occupants
+            solar_irradiance
+            station_id
+            temperature(unit: $temperatureUnit)
+            total_cargo_weight(unit: $weightUnit)
+            total_occupant_weight(unit: $weightUnit)
+          }
+          type
+        }
+        distance(unit: $distanceUnit)
+        durations {
+          charging
+          driving
+          ferry
+          stopover
+          total
+        }
+        origin {
+          geometry {
+            coordinates
+            type
+          }
+          properties {
+            air_pressure
+            duration
+            external_station_id
+            name
+            occupants
+            solar_irradiance
+            station_id
+            temperature(unit: $temperatureUnit)
+            total_cargo_weight(unit: $weightUnit)
+            total_occupant_weight(unit: $weightUnit)
+          }
+          type
+        }
+        range_after_charge(unit: $stateOfChargeUnit)
+        range_at_destination(unit: $stateOfChargeUnit)
+        range_at_origin(unit: $stateOfChargeUnit)
+        station {
+          connector_id
+          evse_id
+          station_id
+        }
+        tags
+        type
+      }
+      range_at_destination(unit: $stateOfChargeUnit)
+      range_at_origin(unit: $stateOfChargeUnit)
+      tags
+    }
+  }
+}"
+Variables: "{
+  "id": "e4568f10-7da1-11f0-880d-28eb7d82c15b",
+  "distanceUnit": "kilometer",
+  "temperatureUnit": "Celsius",
+  "weightUnit": "kilogram",
+  "stateOfChargeUnit": "kilometer"
+}"",
+      "type": "text",
+    },
+  ],
+}
+`;
+
+exports[`Chargetrip MCP -> route should return the ID of a new route which was requested: create_route 1`] = `
+{
+  "content": [
+    {
+      "text": "Here is the response of the API for the create route:",
+      "type": "text",
+    },
+    {
+      "text": "We started computing a new create route with ID "e4568f10-7da1-11f0-880d-28eb7d82c15b". You should wait for the route to get computed using the \`wait_for_route\` tool.",
+      "type": "text",
+    },
+    {
+      "text": "Here is the query that was used to fetch the create route:",
+      "type": "text",
+    },
+    {
+      "text": "Query: "mutation CreateRoute($createRouteInput: CreateRouteInput!) {
+  item: createRoute(input: $createRouteInput)
+}"
+Variables: "{
+  "createRouteInput": {
+    "vehicle": {
+      "id": "6063bb9da4db000aa404ae02",
+      "battery": {
+        "capacity": {
+          "value": 74,
+          "type": "kilowatt_hour"
+        },
+        "state_of_charge": {
+          "value": 100,
+          "type": "percentage"
+        },
+        "final_state_of_charge": {
+          "value": 0,
+          "type": "kilowatt_hour"
+        }
+      },
+      "charging": {
+        "mode": "ALWAYS_TO_MAX_CHARGE",
+        "minimum_power": 43,
+        "risk_margin": 10
+      },
+      "climate": true,
+      "cabin": {
+        "is_preconditioned": false,
+        "desired_temperature": {
+          "value": 20,
+          "type": "Celsius"
+        }
+      }
+    },
+    "origin": {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.4167,
+          50.0833
+        ]
+      },
+      "properties": {
+        "location": {
+          "name": "Prague, Czech"
+        },
+        "vehicle": {
+          "occupants": 1,
+          "total_occupant_weight": {
+            "value": 80,
+            "type": "kilogram"
+          }
+        }
+      }
+    },
+    "destination": {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10,
+          53.55
+        ]
+      },
+      "properties": {
+        "location": {
+          "name": "Hamburg, Germany"
+        }
+      }
+    },
+    "season": "summer"
+  }
+}"",
+      "type": "text",
+    },
+  ],
+}
+`;

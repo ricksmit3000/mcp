@@ -1,0 +1,95 @@
+{
+  "request": {
+    "method": "POST",
+    "url": "/graphql",
+    "bodyPatterns": [{ "contains": "vehicle(" }]
+  },
+  "response": {
+    "status": 200,
+    "jsonBody": {
+      "data": {
+        "item": {
+          "id": "646ca73f3f6beb1fcbdbdf70",
+          "naming": {
+            "make": "Abarth",
+            "model": "500e",
+            "chargetrip_version": "Convertible"
+          },
+          "drivetrain": {
+            "type": "BEV"
+          },
+          "connectors": [
+            {
+              "standard": "IEC_62196_T2",
+              "power": 11
+            },
+            {
+              "standard": "IEC_62196_T2_COMBO",
+              "power": 67
+            }
+          ],
+          "adapters": [],
+          "battery": {
+            "full_kwh": 42.2,
+            "usable_kwh": 37.8,
+            "type": "lithium_ion"
+          },
+          "body": {
+            "seats": 4,
+            "width": 1683,
+            "height": 1518,
+            "weight": {
+              "minimum": null,
+              "nominal": 1435,
+              "maximal": null
+            }
+          },
+          "availability": {
+            "status": "available"
+          },
+          "performance": {
+            "acceleration": 7,
+            "top_speed": 155
+          },
+          "range": {
+            "provider": 225,
+            "provider_is_estimated": true,
+            "worst": {
+              "highway": 160,
+              "city": 225,
+              "combined": 190
+            },
+            "best": {
+              "highway": 205,
+              "city": 340,
+              "combined": 260
+            },
+            "chargetrip_range": {
+              "worst": 173,
+              "best": 193
+            }
+          },
+          "routing": {
+            "fast_charging_support": true
+          },
+          "connect": {
+            "providers": []
+          },
+          "region": ["EU", "OC", "AS"],
+          "purpose": "passenger",
+          "type": "car",
+          "heat_pump": {
+            "is_available": false,
+            "is_standard_equipment": null
+          },
+          "media": {
+            "image": {
+              "url": "https://cars.chargetrip.io/646cad69aaf5a9205eafdd1a.png",
+              "thumbnail_url": "https://cars.chargetrip.io/646cad69aaf5a9205eafdd1a-e09bde673cfb63561b9f0e35a2be489f30839a3e.png"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "request": {
+    "method": "POST",
+    "url": "/graphql",
+    "bodyPatterns": [{ "contains": "operatorList(" }]
+  },
+  "response": {
+    "status": 200,
+    "jsonBody": {
+      "data": {
+        "list": [
+          {
+            "id": "5e9a78a0bf761c224116c535",
+            "name": "Digital Energy Solutions GmbH & Co. KG",
+            "countries": ["DE"],
+            "ranking_levels": null,
+            "excluded_countries": null
+          },
+          {
+            "id": "5e9a761dbf761cf27116ad20",
+            "name": "Engströms Bil",
+            "countries": ["SE"],
+            "ranking_levels": null,
+            "excluded_countries": null
+          },
+          {
+            "id": "5e9a756ebf761cd75e16a69d",
+            "name": "BKK",
+            "countries": ["NO"],
+            "ranking_levels": null,
+            "excluded_countries": null
+          },
+          {
+            "id": "5e9a789bbf761c067816c500",
+            "name": "Stadtwerke Ausburg Energie GmbH",
+            "countries": [],
+            "ranking_levels": null,
+            "excluded_countries": null
+          },
+          {
+            "id": "5e9a789bbf761c9c0916c4fe",
+            "name": "Stadtwerke Waldshut-Tiengen GmbH",
+            "countries": ["CH", "DE"],
+            "ranking_levels": null,
+            "excluded_countries": null
+          },
+          {
+            "id": "5e9a79d6bf761c4f1816d021",
+            "name": "Stadtwerke Dreieich GmbH",
+            "countries": ["DE"],
+            "ranking_levels": null,
+            "excluded_countries": null
+          },
+          {
+            "id": "5e9a79f2bf761c15ca16d11a",
+            "name": "Energie- und Wasserversorgung Bonn/Rhein-Sieg GmbH",
+            "countries": ["DE"],
+            "ranking_levels": null,
+            "excluded_countries": null
+          },
+          {
+            "id": "5e9a7980bf761c60dd16cd09",
+            "name": "Stadtwerke Menden GmbH",
+            "countries": ["DE"],
+            "ranking_levels": null,
+            "excluded_countries": null
+          },
+          {
+            "id": "5e9a75cabf761c836716aa1f",
+            "name": "Etelä-Savon Energia",
+            "countries": ["FI"],
+            "ranking_levels": null,
+            "excluded_countries": null
+          },
+          {
+            "id": "5e9a7918bf761c5d6a16c97c",
+            "name": "BELKAW GmbH",
+            "countries": ["DE"],
+            "ranking_levels": null,
+            "excluded_countries": null
+          }
+        ]
+      }
+    }
+  }
+}

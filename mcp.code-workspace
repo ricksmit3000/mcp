@@ -1,0 +1,49 @@
+{
+  "folders": [
+    {
+      "name": "MCP",
+      "path": "."
+    }
+  ],
+  "extensions": {
+    "recommendations": [
+      "oxc.oxc-vscode",
+      "mikestead.dotenv",
+      "dbaeumer.vscode-eslint",
+      "eamodio.gitlens",
+      "orta.vscode-jest",
+      "naumovs.node-modules-resolve",
+      "esbenp.prettier-vscode",
+      "gruntfuggly.todo-tree",
+      "visualstudioexptteam.vscodeintellicode"
+    ]
+  },
+  "files.watcherExclude": {
+    "**/.git/**": true,
+    "**/var/**": true,
+    "**/volumes/**": true,
+    "**/node_modules/*/**": true
+  },
+  "settings": {
+    "editor.formatOnSave": true,
+    "editor.formatOnType": false,
+    "editor.formatOnPaste": false,
+    "editor.formatOnSaveMode": "file",
+    "javascript.format.insertSpaceBeforeFunctionParenthesis": true,
+    "javascript.format.insertSpaceAfterFunctionKeywordForAnonymousFunctions": true,
+    "javascript.format.enable": true,
+    "typescript.format.insertSpaceBeforeFunctionParenthesis": true,
+    "typescript.format.insertSpaceAfterFunctionKeywordForAnonymousFunctions": true,
+    "typescript.format.enable": true,
+    "typescript.tsdk": "node_modules/typescript/lib",
+    "files.insertFinalNewline": true,
+    "editor.codeActionsOnSave": {
+      "source.fixAll.eslint": "explicit"
+    },
+    "eslint.validate": ["javascript", "typescript"],
+    "jest.jestCommandLine": "node --unhandled-rejections=none jest -c ./jest.config.js --forceExit",
+    "cSpell.words": [
+    ],
+    "js/ts.implicitProjectConfig.experimentalDecorators": true
+  }
+}
