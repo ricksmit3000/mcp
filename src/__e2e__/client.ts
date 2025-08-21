@@ -6,6 +6,8 @@ import { StdioClientTransport } from '@modelcontextprotocol/sdk/client/stdio.js'
  */
 export async function getMcpClient() {
   const mcpIndexFile = process.cwd() + '/dist/index.js';
+  console.log(`CWD: ${process.cwd()}`);
+  console.log(`Using MCP index file: ${mcpIndexFile}`);
 
   const env: Record<string, string> = {
     CLIENT_ID: process.env.CLIENT_ID!,
@@ -20,6 +22,8 @@ export async function getMcpClient() {
   if (process.env.APP_FINGERPRINT) {
     env.APP_FINGERPRINT = process.env.APP_FINGERPRINT!;
   }
+
+  console.log(JSON.stringify(env, null, 2));
 
   const transport = new StdioClientTransport({
     command: 'node',
