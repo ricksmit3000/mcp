@@ -1,12 +1,12 @@
 {
   "name": "@chargetrip/mcp",
-  "version": "0.1.0",
-  "description": "Chargetrip MCP server",
-  "main": "dist/index.js",
+  "version": "0.0.1",
+  "description": "Chargetrip MCP server ",
+  "main": "dist/index.cjs",
   "types": "dist/index.d.ts",
-  "type": "commonjs",
+  "type": "module",
   "bin": {
-    "chargetrip-mcp": "./bin/chargetrip-mcp.js"
+    "chargetrip-mcp": "./bin/chargetrip-mcp.mjs"
   },
   "files": [
     "dist/",
@@ -15,20 +15,23 @@
   ],
   "packageManager": "npm@10.0.0",
   "scripts": {
-    "dev": "webpack --watch --config ./webpack.config.js",
-    "build": "webpack --config ./webpack.config.js",
+    "dev": "webpack --watch --config ./webpack.config.mjs",
+    "build": "webpack --config ./webpack.config.mjs",
     "lint": "oxlint -c .oxlintrc ./src",
-    "test": "node --expose-gc ./node_modules/.bin/jest -c ./jest.config.js --forceExit --maxWorkers=50% --unhandled-rejections=none",
-    "test:e2e": "node --unhandled-rejections=none --expose-gc ./node_modules/.bin/jest -c ./jest.e2e.config.js --forceExit --runInBand",
+    "test": "node --expose-gc ./node_modules/.bin/jest -c ./jest.config.cjs --forceExit --maxWorkers=50% --unhandled-rejections=none",
+    "test:e2e": "node --unhandled-rejections=none --expose-gc ./node_modules/.bin/jest -c ./jest.e2e.config.cjs --forceExit --runInBand",
     "type-check": "tsc --noEmit",
+    "semantic-release": "semantic-release",
     "prepare": "husky",
     "prettier": "prettier -w ./src/**/*.ts",
-    "commitlint": "commitlint --edit"
+    "commitlint": "commitlint --config commitlint.config.cjs --edit"
   },
   "keywords": [
     "chargetrip",
     "mcp"
   ],
+  "repository": "https://github.com/chargetrip/mcp",
+  "bugs": "https://github.com/chargetrip/mcp/issues",
   "author": "Chargetrip Developer Team <dev@chargetrip.com>",
   "homepage": "https://chargetrip.com/",
   "license": "MIT",
@@ -40,6 +43,7 @@
     "dotenv": "^17.2.1",
     "graphql-tag": "^2.12.6",
     "graphql-ws": "^6.0.6",
+    "husky": "^9.1.7",
     "winston": "^3.17.0",
     "ws": "^8.18.3",
     "zod": "^3.25.76"
@@ -64,7 +68,6 @@
     "@types/ws": "^8.18.1",
     "babel-loader": "^10.0.0",
     "eslint-plugin-oxlint": "^1.12.0",
-    "husky": "^9.1.7",
     "jest": "^30.0.5",
     "jest-extended": "^6.0.0",
     "os": "^0.1.2",
@@ -79,5 +82,91 @@
     "webpack": "^5.101.1",
     "webpack-cli": "^6.0.1",
     "webpack-node-externals": "^3.0.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "release": {
+    "branches": [
+      {
+        "name": "beta",
+        "prerelease": true
+      },
+      {
+        "name": "main",
+        "prerelease": false
+      }
+    ],
+    "tagFormat": "${version}",
+    "plugins": [
+      [
+        "@semantic-release/commit-analyzer",
+        {
+          "preset": "angular",
+          "releaseRules": [
+            {
+              "type": "*",
+              "scope": "*",
+              "release": false
+            },
+            {
+              "breaking": true,
+              "release": "major"
+            },
+            {
+              "type": "docs",
+              "scope": "*",
+              "release": false
+            },
+            {
+              "type": "feat",
+              "scope": "*",
+              "release": "minor"
+            },
+            {
+              "type": "fix",
+              "scope": "*",
+              "release": "patch"
+            },
+            {
+              "type": "perf",
+              "scope": "*",
+              "release": "patch"
+            },
+            {
+              "type": "refactor",
+              "scope": "*",
+              "release": false
+            }
+          ],
+          "parserOpts": {
+            "noteKeywords": [
+              "BREAKING CHANGE",
+              "BREAKING CHANGES"
+            ]
+          }
+        }
+      ],
+      "@semantic-release/release-notes-generator",
+      [
+        "@semantic-release/changelog",
+        {
+          "changelogFile": "CHANGELOG.md"
+        }
+      ],
+      [
+        "@semantic-release/git",
+        {
+          "assets": [
+            "CHANGELOG.md",
+            "package.json",
+            "package-lock.json"
+          ],
+          "message": "chore: release version ${nextRelease.version}"
+        }
+      ],
+      "@semantic-release/github",
+      "@semantic-release/npm"
+    ]
   }
 }

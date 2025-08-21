@@ -1,19 +1,21 @@
-const path = require("path");
-const webpack = require("webpack");
-const nodeExternals = require('webpack-node-externals');
+import path from 'path';
+import webpack from 'webpack';
+import nodeExternals from 'webpack-node-externals';
+import dotenv from 'dotenv';
 
 const util = {
-  env: require("dotenv").config(),
-  isProduction: process.env.NODE_ENV === 'production',
-};
+    env: dotenv.config(),
+    isProduction: process.env.NODE_ENV === 'production',
+  },
+  __dirname = path.resolve();
 
-module.exports = {
-  mode: util.isProduction ? "production" : "development",
+export default {
+  mode: util.isProduction ? 'production' : 'development',
   devtool: util.isProduction ? false : 'inline-source-map',
-  entry: "./src/index.ts",
+  entry: './src/index.ts',
   output: {
-    filename: "index.js",
-    path: path.resolve(__dirname, "dist"),
+    filename: 'index.cjs',
+    path: path.resolve(__dirname, 'dist'),
   },
   plugins: [],
   externals: [
@@ -28,17 +30,17 @@ module.exports = {
     rules: [
       {
         test: /\.ts$/,
-        use: "ts-loader",
+        use: 'ts-loader',
         exclude: /node_modules/,
       },
       {
         test: /\.js$/,
-        include: [path.resolve(__dirname, "src")],
-        loader: "babel-loader",
+        include: [path.resolve(__dirname, 'src')],
+        loader: 'babel-loader',
         options: {
           presets: [
             [
-              "@babel/preset-env",
+              '@babel/preset-env',
               {
                 modules: false,
               },
@@ -49,9 +51,8 @@ module.exports = {
     ],
   },
   resolve: {
-    extensions: [".ts", ".js"],
-    alias: {
-    },
+    extensions: ['.ts', '.js'],
+    alias: {},
     fallback: {
       crypto: false,
       util: false,

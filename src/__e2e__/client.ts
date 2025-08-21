@@ -5,7 +5,7 @@ import { StdioClientTransport } from '@modelcontextprotocol/sdk/client/stdio.js'
  * @description Setting up the MCP client and transport for the E2E tests
  */
 export async function getMcpClient() {
-  const mcpIndexFile = process.cwd() + '/dist/index.js';
+  const mcpIndexFile = process.cwd() + '/dist/index.cjs';
 
   const env: Record<string, string> = {
     CLIENT_ID: process.env.CLIENT_ID!,

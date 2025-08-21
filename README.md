@@ -41,7 +41,7 @@ You can use this directly in the [GitHub Copilot](https://docs.github.com/en/cop
 You can use this directly in the [Claude Code](https://docs.anthropic.com/en/docs/claude-code/mcp), by running:
 
 ```bash
-claude mcp add airtable --env CLIENT_ID=YOUR_CLIENT_ID --env APP_ID=YOUR_APP_ID -- npx -y @chargetrip/mcp
+claude mcp add chargetrip --env CLIENT_ID=YOUR_CLIENT_ID --env APP_ID=YOUR_APP_ID -- npx -y @chargetrip/mcp
 ```
 
 ### Other AI agents

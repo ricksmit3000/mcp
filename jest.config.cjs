@@ -21,12 +21,12 @@ module.exports = {
   },
   moduleFileExtensions: ['ts', 'js', 'json'],
   moduleNameMapper: {
-    'graceful-fs': '<rootDir>/test/jest/fs.js',
-    'fs/promises': '<rootDir>/test/jest/fs.js',
+    'graceful-fs': '<rootDir>/test/jest/fs.cjs',
+    'fs/promises': '<rootDir>/test/jest/fs.cjs',
   },
   testEnvironment: 'node',
   setupFilesAfterEnv: ['jest-extended/all', './test/jest/matchers.ts'],
-  testSequencer: './test/jest/sequencer.js',
+  testSequencer: './test/jest/sequencer.cjs',
 
   testTimeout: 20000,
   testMatch: [
