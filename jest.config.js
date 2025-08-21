@@ -36,6 +36,7 @@ module.exports = {
   collectCoverage: true,
   collectCoverageFrom: [
     'src/**/*.ts', //
+    '!**/__e2e__/**/*.ts',
     '!**/__tests__/**/*.ts',
     '!**/constants/**/*.ts',
     '!**/interfaces/**/*.ts',
