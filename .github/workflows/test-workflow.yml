@@ -5,10 +5,14 @@ on:
       - '**.js'
       - '**.mjs'
       - '**.ts'
-      - src/**.js'
-      - src/**.mjs'
-      - src/**.ts'
+      - 'src/**.js'
+      - 'src/**.mjs'
+      - 'src/**.ts'
+      - 'src/**/**.js'
+      - 'src/**/**.mjs'
+      - 'src/**/**.ts'
       - 'patches/**.patch'
+      - '.github/**'
   workflow_dispatch:
 
 jobs:
