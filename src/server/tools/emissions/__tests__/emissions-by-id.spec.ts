@@ -64,6 +64,7 @@ describe('registerEmissionsById', () => {
     expect(FetchAndProcessUtil.getItem).toHaveBeenCalledWith({
       itemName: 'emissions',
       query: emissionsQuery,
+      operationType: 'query',
       variables: {
         routeId: 'route123',
         routeDetailsId: 'details456',
@@ -87,6 +88,7 @@ describe('registerEmissionsById', () => {
     expect(FetchAndProcessUtil.getItem).toHaveBeenCalledWith({
       itemName: 'emissions',
       query: emissionsQuery,
+      operationType: 'query',
       variables: {
         routeId: 'route789',
         routeDetailsId: 'details101',

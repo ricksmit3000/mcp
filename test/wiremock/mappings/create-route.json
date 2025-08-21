@@ -2,7 +2,7 @@
   "request": {
     "method": "POST",
     "url": "/graphql",
-    "bodyPatterns": [{ "contains": "createRoute(" }]
+    "bodyPatterns": [{ "contains": "item: createRoute(" }]
   },
   "response": {
     "status": 200,

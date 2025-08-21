@@ -2,7 +2,7 @@
   "request": {
     "method": "POST",
     "url": "/graphql",
-    "bodyPatterns": [{ "contains": "getRouteEmissions(" }]
+    "bodyPatterns": [{ "contains": "item: getRouteEmissions(" }]
   },
   "response": {
     "status": 200,

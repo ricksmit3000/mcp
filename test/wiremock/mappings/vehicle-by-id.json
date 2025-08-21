@@ -2,7 +2,7 @@
   "request": {
     "method": "POST",
     "url": "/graphql",
-    "bodyPatterns": [{ "contains": "vehicle(" }]
+    "bodyPatterns": [{ "contains": "item: vehicle(" }]
   },
   "response": {
     "status": 200,

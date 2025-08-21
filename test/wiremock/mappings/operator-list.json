@@ -2,7 +2,7 @@
   "request": {
     "method": "POST",
     "url": "/graphql",
-    "bodyPatterns": [{ "contains": "operatorList(" }]
+    "bodyPatterns": [{ "contains": "list: operatorList(" }]
   },
   "response": {
     "status": 200,

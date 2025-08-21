@@ -43,6 +43,7 @@ export function registerEmissionsById(server: McpServer): void {
         itemName: 'emissions',
         query: emissionsQuery,
         variables,
+        operationType: 'query',
         mapFunction: emissions =>
           MappingEmissionsUtil.mapEmissions({
             routeId: input.routeId,
