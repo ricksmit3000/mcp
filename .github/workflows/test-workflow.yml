@@ -5,6 +5,9 @@ on:
       - '**.js'
       - '**.mjs'
       - '**.ts'
+      - src/**.js'
+      - src/**.mjs'
+      - src/**.ts'
       - 'patches/**.patch'
   workflow_dispatch:
 
@@ -17,9 +20,7 @@ jobs:
       group: ${{ github.workflow }}-${{ github.ref }}
       cancel-in-progress: ${{ github.ref != 'refs/heads/main' }}
 
-    env:
-      CLIENT_ID: ${{ secrets.CLIENT_ID }}
-      APP_ID: ${{ secrets.APP_ID }}
+    environment: test
 
     steps:
       - uses: actions/checkout@v4
@@ -43,11 +44,15 @@ jobs:
         run: npm run test:e2e
         env:
           CI: true
+          CLIENT_ID: ${{ secrets.CLIENT_ID }}
+          APP_ID: ${{ secrets.APP_ID }}
       - id: unit_tests
         name: Run unit tests
         run: npm test
         env:
           CI: true
+          CLIENT_ID: ${{ secrets.CLIENT_ID }}
+          APP_ID: ${{ secrets.APP_ID }}
       - name: Post Set up Docker
         if: always()
         run: |
