@@ -27,12 +27,23 @@ You can use this directly in the [GitHub Copilot](https://docs.github.com/en/cop
       "command": "npx",
       "args": ["@chargetrip/mcp"],
       "env": {
-        "CLIENT_ID": "*** YOUR CLIENT ID HERE ***",
-        "APP_ID": "*** YOUR APP ID HERE ***"
+        "CLIENT_ID": "${input:chargetrip_client_id}",
+        "APP_ID": "${input:chargetrip_app_id}"
       }
     }
   },
-  "inputs": []
+  "inputs": [
+    {
+      "id": "chargetrip_client_id",
+      "type": "promptString",
+      "description": "Chargetrip Client ID (x-client-id)"
+    },
+    {
+      "id": "chargetrip_app_id",
+      "type": "promptString",
+      "description": "Chargetrip App ID (x-app-id)"
+    }
+  ]
 }
 ```
 
